@@ -7,9 +7,21 @@
 </head>
 <body>
 <section id="cat-rtl">
-  <div class="section-title"><span class="icon">⚡</span> RTL生成（121篇） <span class="line"></span></div>
+  <div class="section-title"><span class="icon">⚡</span> RTL生成（122篇） <span class="line"></span></div>
   <p style="color:var(--muted);font-size:.85rem;margin-bottom:24px;">LLM / AI 辅助 Verilog / RTL 代码生成与调试</p>
   <div class="abstracts">
+    <!-- 2611.29461 ClockGating -->
+    <div class="abs-card">
+      <span class="badge-new">NEW</span>
+      <div class="abs-title">⏱️ LLM-Assisted Verilog Code Refinement for Efficient RTL Clock Gating——LLM 辅助 Verilog 代码精化实现高效 RTL 时钟门控</div>
+      <div class="abs-meta">arXiv:2611.29461 · cs.AR · 22 Nov 2026 · Chang, Geuna, Kim, Seohyun, Shin, Youngsoo</div>
+      <div class="abs-body">RTL 时钟门控是设计早期降低时钟功耗的常用技术，但反复更新 Verilog 代码、时钟门控推断与门控效率（CGE）分析耗时且具挑战。本文提出 LLM 辅助自动精化 Verilog 以提升 CGE：因 CGE 与功耗依赖翻转活动，LLM 先生成设计的 Idle、Typical、Peak 三类工作负载，由用户择一作为优化目标；四个分别遵循特定门控技术指南的 LLM 时钟门控智能体依次精化 Verilog，聚焦所选负载下触发器门控效率（FGE）偏低的寄存器；仅当代码更新功能等价、降低综合后功耗且不违反面积与时序约束时才被接受。五个 RTL 设计实验显示：所选负载下平均 FGE 提升 12.1 个百分点、平均功耗降低 23.6%（最高 59.3%），优于商用工具（4.1%）与 LLM 基线（8.6%）。属「前端 RTL / LLM 智能体驱动的 Verilog 时钟门控自动精化」方向。</div>
+      <div class="abs-links">
+        <a href="https://arxiv.org/abs/2611.29461" target="_blank">📄 arXiv</a>
+        <a class="local" href="../dates/2611.29461_ClockGating.pdf">📥 本地PDF</a>
+        <span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">AI for EDA</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">前端RTL</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">时钟门控</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">Verilog精化</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">LLM智能体</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">功能等价</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">综合后功耗</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">FGE</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">cs.AR</span>
+      </div>
+    </div>
     <!-- 2611.33973 Kolpona -->
     <div class="abs-card">
       <span class="badge-new">NEW</span>

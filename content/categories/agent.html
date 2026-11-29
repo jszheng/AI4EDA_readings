@@ -7,9 +7,21 @@
 </head>
 <body>
 <section id="cat-agent">
-  <div class="section-title"><span class="icon">🤖</span> AI Agent（56篇） <span class="line"></span></div>
+  <div class="section-title"><span class="icon">🤖</span> AI Agent（57篇） <span class="line"></span></div>
   <p style="color:var(--muted);font-size:.85rem;margin-bottom:24px;">智能体框架、多智能体、EDA 自动化流水线</p>
   <div class="abstracts">
+    <!-- 2611.30422 HWREBench -->
+    <div class="abs-card">
+      <span class="badge-new">NEW</span>
+      <div class="abs-title">🔍 HWRE-Bench: Can LLM Agents Understand Hardware They Did Not Design?——HWRE-Bench：LLM 智能体能否理解非其所设计的硬件</div>
+      <div class="abs-meta">arXiv:2611.30422 · cs.AI · 23 Nov 2026 · Zhou, Peilong, Li, Cangyuan, Chang, Kaiyan, Wang, Ying</div>
+      <div class="abs-body">面向 LLM 智能体的硬件基准都在正向跑设计流程（从规格到 RTL、版图或 Bug 修复），本文反问逆向问题：给定已实现的产物（版图、门级网表或受保护仿真模型），智能体能否弄清其功能并据此行动？HWRE-Bench 是智能体式硬件逆向工程基准，基于一个观察——正向流程每一步都会丢弃信息（名称、层次、字级结构、生成器参数、编程模型），逆向任务要求智能体恢复所失之物并用产物本身无法提供的可执行交付物证明。因版图提取已机械化、正确网表本身即周期精确模型，每个任务都带强制「复制网表」对照且必须得 0 分。基准含 Extract / Abstract / Audit / Interoperate / Modify 五条赛道、四个信息丢失层级及白盒/黑盒访问，均基于原创设计。两智能体在 4 个种子任务、16 种条件下 148 次 rollout 的先导实验：智能体自建版图提取器，审计净化版图与审计网表同样可靠但多耗约 27% 轮次；无密钥保等价混淆既不改变通过率也不改变缺陷修复分；是否读取结构取决于任务措辞而非必要性，故通过率本身不能说明理解；某服务商安全过滤拦截了一个智能体 16% 的审计任务运行。结论主张超越等价性的交付物并显式报告运行有效性。属「AI Agent / 智能体硬件逆向工程基准」方向。</div>
+      <div class="abs-links">
+        <a href="https://arxiv.org/abs/2611.30422" target="_blank">📄 arXiv</a>
+        <a class="local" href="../dates/2611.30422_HWREBench.pdf">📥 本地PDF</a>
+        <span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">AI for EDA</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">AI Agent</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">硬件逆向工程</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">基准评测</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">LLM智能体</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">门级网表</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">版图</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">可执行交付物</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">cs.AI</span>
+      </div>
+    </div>
     <!-- 2611.31082 ChiProgramBench -->
     <div class="abs-card">
       <span class="badge-new">NEW</span>

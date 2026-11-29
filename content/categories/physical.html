@@ -7,9 +7,21 @@
 </head>
 <body>
 <section id="cat-physical">
-  <div class="section-title"><span class="icon">📐</span> 物理设计（112篇） <span class="line"></span></div>
+  <div class="section-title"><span class="icon">📐</span> 物理设计（113篇） <span class="line"></span></div>
   <p style="color:var(--muted);font-size:.85rem;margin-bottom:24px;">布局布线、PPA 优化、3D-IC、逻辑综合、布图规划、逆光刻</p>
   <div class="abstracts">
+    <!-- 2611.31986 NAMSI -->
+    <div class="abs-card">
+      <span class="badge-new">NEW</span>
+      <div class="abs-title">🔧 Network-Guided Automated Synthesis of MAC Units for Neural Network Inference——NAMSI：面向神经推理的网络感知 MAC 单元自动综合</div>
+      <div class="abs-meta">arXiv:2611.31986 · cs.AR · 24 Nov 2026 · Wu, Zhouyang, Pan, Hongyang, Wang, Chuyu, Zhuang, Ji, Zhu, Keren, Zhao, Xin, Zeng, Xuan</div>
+      <div class="abs-body">在神经推理加速器中，乘加（MAC）数据通路占电路面积与关键路径延迟的大部分，而算子级数值格式同时决定硬件开销与量化误差；然而硬件成本与端到端网络精度之间没有直接映射——逻辑综合以高度非线性方式变换数据通路，数值误差则跨层传播耦合。NAMSI 提出面向神经推理的自动化网络感知 MAC 综合框架：用格式分布表示（FD）刻画异构数据格式，以拓扑感知的精度与硬件成本建模（TaH，用真实综合后面积-延迟积 ADP 标定）联合估计耦合的全网络精度与电路成本，并引入可逆格搜索（RLS）在指数级设计空间中高效导航。ImageNet-1K 上五个网络评测显示：训练后量化（PTQ）下，NAMSI 相对 FP32 把综合后 MAC ADP 降低 54.2%~60.4%，同时保持至少 99% 的全精度 Top-1 准确率，在硬件效率与精度保持上均超越基线。属「后端物理设计 / 网络感知 MAC 单元自动综合」方向。</div>
+      <div class="abs-links">
+        <a href="https://arxiv.org/abs/2611.31986" target="_blank">📄 arXiv</a>
+        <a class="local" href="../dates/2611.31986_NAMSI.pdf">📥 本地PDF</a>
+        <span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">AI for EDA</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">后端物理设计</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">MAC单元</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">自动综合</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">网络感知</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">格式分布</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">拓扑感知建模</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">可逆格搜索</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">cs.AR</span>
+      </div>
+    </div>
     <!-- 2611.34472 DiversePlace -->
     <div class="abs-card">
       <span class="badge-new">NEW</span>

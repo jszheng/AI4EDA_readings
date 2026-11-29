@@ -521,3 +521,7 @@
 ## 2026-11-26 执行摘要（论文段 scope=paper，高层记录）
 
 > 论文 +4：DiversePlace(2611.34472)、Kolpona(2611.33973)、REFORGE(2611.33748)、AIChipBench(2611.33093)。四篇均经 arxiv.org/abs 逐字核验标题/作者/摘要/分类/提交日期一致，PDF 由 arxiv.org/pdf 真实下载并校验 %PDF-1.7 头与 %%EOF（DiversePlace 首次下载截断，经备用节点续传补全后复位）；复用已存在的 11-26 date/latest 页（仅 4 论文卡），papers/index 跳转改指 11-26；分类 rtl 119→121/verify 56→57/physical 111→112；manifest.papers 449→453、batches 147→148、dates[11-26].count=4、lastUpdate 11-26。显式路径 git add → commit/push origin/main。联网正常、无幻觉；详细索引见精简版 .workbuddy/automations/ai4eda/memory.md。
+
+## 2026-11-27 执行摘要（论文段 scope=paper，高层记录）
+
+> 论文 +4：NEVA(2611.33346)、ClockGating(2611.29461)、HWRE-Bench(2611.30422)、NAMSI(2611.31986)。四篇均经 arxiv.org/abs 逐字核验标题/作者/摘要/分类/提交日期一致，PDF 由 arxiv.org/pdf 真实下载并校验 %PDF-1.7 头与 %%EOF（0.86–1.43MB 非占位，断点续传补全）。当日 date/latest 页已由新闻段创建（2 新闻卡）→ 各追加 4 论文卡（共 6 卡）；分类 analog 74→75/rtl 121→122/agent 56→57/physical 112→113；manifest.papers 453→457、batches 148→149、dates[11-27].count 2→6；papers/index 跳转已指 11-27 无需重做。显式路径 git add → commit/push origin/main。联网正常、无幻觉；详细索引见精简版 .workbuddy/automations/ai4eda/memory.md。
