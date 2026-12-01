@@ -7,9 +7,22 @@
 </head>
 <body>
 <section id="cat-rtl">
-  <div class="section-title"><span class="icon">⚡</span> RTL生成（122篇） <span class="line"></span></div>
+  <div class="section-title"><span class="icon">⚡</span> RTL生成（123篇） <span class="line"></span></div>
   <p style="color:var(--muted);font-size:.85rem;margin-bottom:24px;">LLM / AI 辅助 Verilog / RTL 代码生成与调试</p>
   <div class="abstracts">
+    <!-- 2611 2611.37679 ChipArc -->
+    <div class="abs-card">
+      <span class="badge-new">NEW</span>
+      <div class="abs-title">🧩 ChipArc: Auditable Multi-Agent RTL Generation, Repair and Optimization with Verifier-Gated Memory——ChipArc：验证器门控记忆驱动的可审计多智能体 RTL 生成、修复与优化</div>
+      <div class="abs-meta">arXiv:2611.37679 · cs.AR / cs.AI / cs.MA · 27 Nov 2026 · Wang, Kaili, Stoffelen, Ben, Gomez, Alejandra Lopez de Aberasturi, Roijers, Diederik M., Denoyer, Ludovic, Kundu, Joyjit</div>
+      <div class="abs-body">LLM RTL 智能体往往只给出看似合理的设计，既无法自证正确性，也难以可靠引导修复。ChipArc 提出可审计多智能体框架：模型负责提出 RTL 与诊断失败，确定性控制器逐一验证候选、只提升严格验证通过的改进，并记录每次决策以供离线审计。核心设计是并发智能体共享单一「验证器门控全局记忆」——每条记录限定为一次已评估修复（假设、改动、验证器实测结果），使跨任务复用他人已验证经验，同时排除当前任务与隐藏资产（如 golden reference）。使用 Kimi K3，在 CVDP 非商用智能体代码生成子集 92 题中解决 89 题且每次通过的平均模型成本最低；ChipBench 43 个验证器有效任务平均解决 38 题（ACE-RTL 34、MAGE 27）；消融显示共享记忆把修复覆盖率提高约 12%。同一验证器受控流程延伸至 GCD/RSA 加速器物理优化，面积/延迟/能量均下降；有界形式门还暴露出功能测试台与 24 项回归均漏掉的协议 Bug。属「前端 RTL / 可审计多智能体生成修复与验证器门控记忆」方向。</div>
+      <div class="abs-links">
+        <a href="https://arxiv.org/abs/2611.37679" target="_blank">📄 arXiv</a>
+        <a class="local" href="../dates/2611.37679_ChipArc.pdf">📥 本地PDF</a>
+        <span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">AI for EDA</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">前端RTL</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">多智能体</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">RTL生成</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">RTL修复</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">验证器门控</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">全局记忆</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">可审计</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">Kimi K3</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">CVDP</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">ChipBench</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">cs.AR</span>
+      </div>
+    </div>
+
     <!-- 2611.29461 ClockGating -->
     <div class="abs-card">
       <span class="badge-new">NEW</span>

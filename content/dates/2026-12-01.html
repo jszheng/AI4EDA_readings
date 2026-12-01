@@ -19,7 +19,7 @@
 <body>
 <header>
   <h1>📅 2026-12-01 动态</h1>
-  <p class="subtitle">共 3 条行业动态 · 均经 URL HTTP 200 可达性核验且页面内容吻合，非 arXiv 论文通知 / 学术征稿；同公司同事件已去重。论文段当日未产出，故本页仅含新闻。</p>
+  <p class="subtitle">共 7 条（4 篇论文 + 3 条行业动态）· 论文均经 arxiv.org/abs 逐篇核验标题/作者/摘要/分类/提交日期一致，PDF 来自 arxiv.org/pdf 真实下载并校验 %PDF 头与 %%EOF；行业动态经 URL HTTP 200 核验且内容吻合，非 arXiv 通知 / 学术征稿。</p>
 </header>
 <section>
   <div class="abstracts">
@@ -55,6 +55,53 @@
         <span class="tag">Synopsys</span><span class="tag">新思科技</span><span class="tag">NVIDIA</span><span class="tag">GTC DC 2026</span><span class="tag">Autopilot</span><span class="tag">AgentEngineer</span><span class="tag">Nemotron</span><span class="tag">Verification AgentEngineer</span><span class="tag">UVM</span><span class="tag">NeMo Eval Author</span><span class="tag">AMS</span><span class="tag">PrimeSim</span><span class="tag">OpenShell</span><span class="tag">2026-12-01</span>
       </div>
       <a href="https://news.synopsys.com/2026-12-01-Synopsys-Showcases-Engineering-and-Design-Achievements-on-Anniversary-of-Strategic-Partnership-with-NVIDIA" target="_blank">📰 Synopsys 官方新闻室（news.synopsys.com，已核验 HTTP 200 且页面含所述内容）</a>
+    </div>
+    <!-- 2611 2611.37679 ChipArc -->
+    <div class="abs-card">
+      <div class="src"><span class="dot"></span>arXiv · cs.AR / cs.AI / cs.MA · 27 Nov 2026 · Wang, Kaili, Stoffelen, Ben, Gomez, Alejandra Lopez de Aberasturi, Roijers, Diederik M., Denoyer, Ludovic, Kundu, Joyjit</div>
+      <h4>🧩 ChipArc: Auditable Multi-Agent RTL Generation, Repair and Optimization with Verifier-Gated Memory——ChipArc：验证器门控记忆驱动的可审计多智能体 RTL 生成、修复与优化</h4>
+      <p>LLM RTL 智能体往往只给出看似合理的设计，既无法自证正确性，也难以可靠引导修复。ChipArc 提出可审计多智能体框架：模型负责提出 RTL 与诊断失败，确定性控制器逐一验证候选、只提升严格验证通过的改进，并记录每次决策以供离线审计。核心设计是并发智能体共享单一「验证器门控全局记忆」——每条记录限定为一次已评估修复（假设、改动、验证器实测结果），使跨任务复用他人已验证经验，同时排除当前任务与隐藏资产（如 golden reference）。使用 Kimi K3，在 CVDP 非商用智能体代码生成子集 92 题中解决 89 题且每次通过的平均模型成本最低；ChipBench 43 个验证器有效任务平均解决 38 题（ACE-RTL 34、MAGE 27）；消融显示共享记忆把修复覆盖率提高约 12%。同一验证器受控流程延伸至 GCD/RSA 加速器物理优化，面积/延迟/能量均下降；有界形式门还暴露出功能测试台与 24 项回归均漏掉的协议 Bug。属「前端 RTL / 可审计多智能体生成修复与验证器门控记忆」方向。</p>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+        <span class="tag">AI for EDA</span><span class="tag">前端RTL</span><span class="tag">多智能体</span><span class="tag">RTL生成</span><span class="tag">RTL修复</span><span class="tag">验证器门控</span><span class="tag">全局记忆</span><span class="tag">可审计</span><span class="tag">Kimi K3</span><span class="tag">CVDP</span><span class="tag">ChipBench</span><span class="tag">cs.AR</span>
+      </div>
+      <a href="https://arxiv.org/abs/2611.37679" target="_blank">📄 arXiv</a>
+      &nbsp;<a class="local" href="../dates/2611.37679_ChipArc.pdf">📥 本地PDF</a>
+    </div>
+
+    <!-- 2611 2611.37032 PILOTAgent -->
+    <div class="abs-card">
+      <div class="src"><span class="dot"></span>arXiv · cs.AR / cs.LG · 27 Nov 2026 · Yoon, Jongho, Choi, Jeonghyun, Seo, Jaemin, Kang, Seokhyeong</div>
+      <h4>🎯 Phase-Aware Monte Carlo Tree Search with LLM-Guided Proposal for Multi-Objective Physical Design Tuning——PILOT-Agent：LLM 引导提案的相位感知 MCTS 多目标物理设计调参</h4>
+      <p>物理设计调参要在昂贵的全流程执行预算内搜索巨大参数空间，难点在于设计决策跨阶段耦合、失败可能到后续阶段才暴露，且须在干净可行解上权衡多项 PPA 目标。PILOT-Agent 把问题建模为沿设计流程有序阶段对齐的配置前缀上的蒙特卡洛树搜索：每个前缀由 LLM 提案智能体生成上下文相关的下一阶段候选，代理筛选策略预测哪些候选值得真实执行，归档感知树策略把评估预算分配给有望改进 Pareto 前沿的候选。相同预算下，其恢复干净可行 Pareto 前沿的精度优于贝叶斯优化与 LLM 智能体基线，相对最强基线把超体积误差与覆盖误差分别降低 31% 与 52%，并稳定找到只改善单一 PPA 目标而不劣化其余目标的设计点。属「后端物理设计 / LLM 引导相位感知 MCTS 多目标调参」方向。</p>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+        <span class="tag">AI for EDA</span><span class="tag">后端物理设计</span><span class="tag">PILOT-Agent</span><span class="tag">蒙特卡洛树搜索</span><span class="tag">LLM引导</span><span class="tag">多目标PPA</span><span class="tag">代理筛选</span><span class="tag">Pareto前沿</span><span class="tag">cs.AR</span>
+      </div>
+      <a href="https://arxiv.org/abs/2611.37032" target="_blank">📄 arXiv</a>
+      &nbsp;<a class="local" href="../dates/2611.37032_PILOTAgent.pdf">📥 本地PDF</a>
+    </div>
+
+    <!-- 2611 2611.36857 TheoremV -->
+    <div class="abs-card">
+      <div class="src"><span class="dot"></span>arXiv · cs.AR / cs.AI / cs.LO · 27 Nov 2026 · Cao, Chenrui, Li, Chongxiao, Wu, Yutong, Lyu, Hongqin, Huang, Di, Wang, Chuanhao, Zhang, Lei, Wang, Chao, Zhi, Tian, Zhang, Rui, Du, Zidong, Guo, Qi, Hu, Xing, Chen, Yunji</div>
+      <h4>📐 QiMeng-TheoremV: Agentic Theorem Proving with Speculated IRs for Large-Scale RTL Formal Verification——QiMeng-TheoremV：以推测 IR 实现大规模 RTL 形式验证的智能体定理证明</h4>
+      <p>LLM 加速 RTL 生成后，验证生成设计是否满足规格成为瓶颈。TheoremV 用 Lean 4 定理证明自动构造大规模 RTL 与高层参考模型之间端到端功能等价的完整证明，弥合两类鸿沟：① 抽象鸿沟——引入 Speculated IR，由 LLM 智能体提出候选中间模型，用差分仿真快速剔除错误候选，再依据证明反馈修订，把跨抽象层级的端到端证明拆为等价引理链；② 表示鸿沟——基于 Yosys 的 RTL-to-Lean 编译器在保持工业前端覆盖率的同时保留字级信号与模块层次，端口级依赖分析消除模块接口处的伪组合环。在商用高层等价检查器超时、既有自动证明器失败的任务上，TheoremV 证明了已流片的浮点与矩阵单元（香山 Fudian、NVDLA CMAC）相对高层参考模型的功能等价，以及 PicoRV32 相对官方 RISC-V Sail 规格的等价性，并发现 PicoRV32 中 FENCE 指令的一处真实 RISC-V 规格 Bug。属「功能验证 / 智能体 Lean 4 定理证明与推测 IR 等价性桥接」方向。</p>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+        <span class="tag">AI for EDA</span><span class="tag">功能验证</span><span class="tag">定理证明</span><span class="tag">Lean 4</span><span class="tag">Speculated IR</span><span class="tag">等价性检查</span><span class="tag">Yosys</span><span class="tag">香山Fudian</span><span class="tag">NVDLA</span><span class="tag">PicoRV32</span><span class="tag">RISC-V Sail</span><span class="tag">cs.AR</span>
+      </div>
+      <a href="https://arxiv.org/abs/2611.36857" target="_blank">📄 arXiv</a>
+      &nbsp;<a class="local" href="../dates/2611.36857_TheoremV.pdf">📥 本地PDF</a>
+    </div>
+
+    <!-- 2611 2611.35437 SecRTLBench -->
+    <div class="abs-card">
+      <div class="src"><span class="dot"></span>arXiv · cs.CR / cs.AI / cs.AR · 26 Nov 2026 · Peng, Qian, Guo, Zhenwei, Ma, Sibo, Kuang, Li</div>
+      <h4>🔐 SecRTL-Bench: Benchmarking LLMs on IP-Level RTL Vulnerability Detection, Localization, and Repair——SecRTL-Bench：IP 级 RTL 漏洞检测、定位与修复的 LLM 统一基准</h4>
+      <p>既有 RTL 安全基准常缺少真实设计复杂度、可复现的安全违例证据，以及检测/定位/修复的统一评测。SecRTL-Bench 以真实开源 IP 级设计为基础、通过多智能体框架构建统一 RTL 安全基准：识别安全资产与保护机制，生成有源码依据的安全合约以引导漏洞注入，并用自动校准的验证环境与 EDA 仿真确认真实安全违例；再经执行反馈与独立修复产出可复现漏洞实例，附带功能/安全验证包、真值标注与违例证据。基准含覆盖 31 类硬件 CWE 的 413 个漏洞实例，以 CWE 识别准确率、行级定位准确率以及修复补丁的功能正确性与安全性联合评分评测九个先进 LLM，最佳模型总分仅 59.83/100。分析还显示安全验证通过率始终低于功能通过率，凸显同时满足功能与安全要求的可靠补丁之难。属「功能验证 / RTL 安全漏洞检测定位修复基准」方向。</p>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+        <span class="tag">AI for EDA</span><span class="tag">功能验证</span><span class="tag">RTL安全</span><span class="tag">基准评测</span><span class="tag">多智能体</span><span class="tag">漏洞注入</span><span class="tag">CWE</span><span class="tag">EDA仿真</span><span class="tag">漏洞修复</span><span class="tag">LLM评测</span><span class="tag">cs.CR</span>
+      </div>
+      <a href="https://arxiv.org/abs/2611.35437" target="_blank">📄 arXiv</a>
+      &nbsp;<a class="local" href="../dates/2611.35437_SecRTLBench.pdf">📥 本地PDF</a>
     </div>
   </div>
 </section>

@@ -7,9 +7,22 @@
 </head>
 <body>
 <section id="cat-physical">
-  <div class="section-title"><span class="icon">📐</span> 物理设计（113篇） <span class="line"></span></div>
+  <div class="section-title"><span class="icon">📐</span> 物理设计（114篇） <span class="line"></span></div>
   <p style="color:var(--muted);font-size:.85rem;margin-bottom:24px;">布局布线、PPA 优化、3D-IC、逻辑综合、布图规划、逆光刻</p>
   <div class="abstracts">
+    <!-- 2611 2611.37032 PILOTAgent -->
+    <div class="abs-card">
+      <span class="badge-new">NEW</span>
+      <div class="abs-title">🎯 Phase-Aware Monte Carlo Tree Search with LLM-Guided Proposal for Multi-Objective Physical Design Tuning——PILOT-Agent：LLM 引导提案的相位感知 MCTS 多目标物理设计调参</div>
+      <div class="abs-meta">arXiv:2611.37032 · cs.AR / cs.LG · 27 Nov 2026 · Yoon, Jongho, Choi, Jeonghyun, Seo, Jaemin, Kang, Seokhyeong</div>
+      <div class="abs-body">物理设计调参要在昂贵的全流程执行预算内搜索巨大参数空间，难点在于设计决策跨阶段耦合、失败可能到后续阶段才暴露，且须在干净可行解上权衡多项 PPA 目标。PILOT-Agent 把问题建模为沿设计流程有序阶段对齐的配置前缀上的蒙特卡洛树搜索：每个前缀由 LLM 提案智能体生成上下文相关的下一阶段候选，代理筛选策略预测哪些候选值得真实执行，归档感知树策略把评估预算分配给有望改进 Pareto 前沿的候选。相同预算下，其恢复干净可行 Pareto 前沿的精度优于贝叶斯优化与 LLM 智能体基线，相对最强基线把超体积误差与覆盖误差分别降低 31% 与 52%，并稳定找到只改善单一 PPA 目标而不劣化其余目标的设计点。属「后端物理设计 / LLM 引导相位感知 MCTS 多目标调参」方向。</div>
+      <div class="abs-links">
+        <a href="https://arxiv.org/abs/2611.37032" target="_blank">📄 arXiv</a>
+        <a class="local" href="../dates/2611.37032_PILOTAgent.pdf">📥 本地PDF</a>
+        <span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">AI for EDA</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">后端物理设计</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">PILOT-Agent</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">蒙特卡洛树搜索</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">LLM引导</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">多目标PPA</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">代理筛选</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">Pareto前沿</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">cs.AR</span>
+      </div>
+    </div>
+
     <!-- 2611.31986 NAMSI -->
     <div class="abs-card">
       <span class="badge-new">NEW</span>

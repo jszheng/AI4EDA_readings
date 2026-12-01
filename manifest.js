@@ -4,8 +4,8 @@
  */
 window.SITE_MANIFEST = {
   stats: {
-    papers: 457,
-    batches: 149,
+    papers: 461,
+    batches: 150,
     news: 255,
     lastUpdate: "2026-12-01"
   },
@@ -152,7 +152,7 @@ window.SITE_MANIFEST = {
   ],
 
   dates: [
-    { date: "2026-12-01", title: "2026-12-01", count: 3, file: "content/dates/2026-12-01.html" },
+    { date: "2026-12-01", title: "2026-12-01", count: 7, file: "content/dates/2026-12-01.html" },
     { date: "2026-11-27", title: "2026-11-27", count: 6, file: "content/dates/2026-11-27.html" },
     { date: "2026-11-26", title: "2026-11-26", count: 4, file: "content/dates/2026-11-26.html" },
     { date: "2026-11-25", title: "2026-11-25", count: 6, file: "content/dates/2026-11-25.html" },

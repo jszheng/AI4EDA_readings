@@ -7,9 +7,35 @@
 </head>
 <body>
 <section id="cat-verify">
-  <div class="section-title"><span class="icon">✅</span> 功能验证（57篇） <span class="line"></span></div>
+  <div class="section-title"><span class="icon">✅</span> 功能验证（59篇） <span class="line"></span></div>
   <p style="color:var(--muted);font-size:.85rem;margin-bottom:24px;">形式验证、UVM、断言生成、测试生成、覆盖率</p>
   <div class="abstracts">
+    <!-- 2611 2611.36857 TheoremV -->
+    <div class="abs-card">
+      <span class="badge-new">NEW</span>
+      <div class="abs-title">📐 QiMeng-TheoremV: Agentic Theorem Proving with Speculated IRs for Large-Scale RTL Formal Verification——QiMeng-TheoremV：以推测 IR 实现大规模 RTL 形式验证的智能体定理证明</div>
+      <div class="abs-meta">arXiv:2611.36857 · cs.AR / cs.AI / cs.LO · 27 Nov 2026 · Cao, Chenrui, Li, Chongxiao, Wu, Yutong, Lyu, Hongqin, Huang, Di, Wang, Chuanhao, Zhang, Lei, Wang, Chao, Zhi, Tian, Zhang, Rui, Du, Zidong, Guo, Qi, Hu, Xing, Chen, Yunji</div>
+      <div class="abs-body">LLM 加速 RTL 生成后，验证生成设计是否满足规格成为瓶颈。TheoremV 用 Lean 4 定理证明自动构造大规模 RTL 与高层参考模型之间端到端功能等价的完整证明，弥合两类鸿沟：① 抽象鸿沟——引入 Speculated IR，由 LLM 智能体提出候选中间模型，用差分仿真快速剔除错误候选，再依据证明反馈修订，把跨抽象层级的端到端证明拆为等价引理链；② 表示鸿沟——基于 Yosys 的 RTL-to-Lean 编译器在保持工业前端覆盖率的同时保留字级信号与模块层次，端口级依赖分析消除模块接口处的伪组合环。在商用高层等价检查器超时、既有自动证明器失败的任务上，TheoremV 证明了已流片的浮点与矩阵单元（香山 Fudian、NVDLA CMAC）相对高层参考模型的功能等价，以及 PicoRV32 相对官方 RISC-V Sail 规格的等价性，并发现 PicoRV32 中 FENCE 指令的一处真实 RISC-V 规格 Bug。属「功能验证 / 智能体 Lean 4 定理证明与推测 IR 等价性桥接」方向。</div>
+      <div class="abs-links">
+        <a href="https://arxiv.org/abs/2611.36857" target="_blank">📄 arXiv</a>
+        <a class="local" href="../dates/2611.36857_TheoremV.pdf">📥 本地PDF</a>
+        <span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">AI for EDA</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">功能验证</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">定理证明</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">Lean 4</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">Speculated IR</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">等价性检查</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">Yosys</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">香山Fudian</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">NVDLA</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">PicoRV32</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">RISC-V Sail</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">cs.AR</span>
+      </div>
+    </div>
+
+    <!-- 2611 2611.35437 SecRTLBench -->
+    <div class="abs-card">
+      <span class="badge-new">NEW</span>
+      <div class="abs-title">🔐 SecRTL-Bench: Benchmarking LLMs on IP-Level RTL Vulnerability Detection, Localization, and Repair——SecRTL-Bench：IP 级 RTL 漏洞检测、定位与修复的 LLM 统一基准</div>
+      <div class="abs-meta">arXiv:2611.35437 · cs.CR / cs.AI / cs.AR · 26 Nov 2026 · Peng, Qian, Guo, Zhenwei, Ma, Sibo, Kuang, Li</div>
+      <div class="abs-body">既有 RTL 安全基准常缺少真实设计复杂度、可复现的安全违例证据，以及检测/定位/修复的统一评测。SecRTL-Bench 以真实开源 IP 级设计为基础、通过多智能体框架构建统一 RTL 安全基准：识别安全资产与保护机制，生成有源码依据的安全合约以引导漏洞注入，并用自动校准的验证环境与 EDA 仿真确认真实安全违例；再经执行反馈与独立修复产出可复现漏洞实例，附带功能/安全验证包、真值标注与违例证据。基准含覆盖 31 类硬件 CWE 的 413 个漏洞实例，以 CWE 识别准确率、行级定位准确率以及修复补丁的功能正确性与安全性联合评分评测九个先进 LLM，最佳模型总分仅 59.83/100。分析还显示安全验证通过率始终低于功能通过率，凸显同时满足功能与安全要求的可靠补丁之难。属「功能验证 / RTL 安全漏洞检测定位修复基准」方向。</div>
+      <div class="abs-links">
+        <a href="https://arxiv.org/abs/2611.35437" target="_blank">📄 arXiv</a>
+        <a class="local" href="../dates/2611.35437_SecRTLBench.pdf">📥 本地PDF</a>
+        <span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">AI for EDA</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">功能验证</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">RTL安全</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">基准评测</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">多智能体</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">漏洞注入</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">CWE</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">EDA仿真</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">漏洞修复</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">LLM评测</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">cs.CR</span>
+      </div>
+    </div>
+
     <!-- 2611.33748 REFORGE -->
     <div class="abs-card">
       <span class="badge-new">NEW</span>
