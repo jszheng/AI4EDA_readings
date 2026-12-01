@@ -1,8 +1,45 @@
 {
-  "lastUpdate": "2026-11-27",
+  "lastUpdate": "2026-12-01",
   "cutoffDate": "2026-05-08",
-  "totalItems": 211,
+  "totalItems": 213,
   "items": [
+    {
+      "date": "2026-12-01",
+      "company": "华大九天（Empyrean）",
+      "title": "🤝 华大九天与国产头部大模型企业开展「AI+EDA」战略合作：共推 EDA Agent 与行业模型落地，探索开发 Agentic EDA 平台，深化大模型 API 服务",
+      "link": "https://news.qq.com/rain/a/20261201A0ABV000",
+      "keywords": [
+        "华大九天",
+        "Empyrean",
+        "AI+EDA",
+        "战略合作",
+        "EDA Agent",
+        "Agentic EDA",
+        "行业模型",
+        "大模型API",
+        "国产EDA",
+        "2026-12-01"
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "company": "芯流微澜（ChipFlux）",
+      "title": "🔬 芯流微澜披露 Physics-Informed AI 芯片设计路线：FluxData / Wavelet / Orbit 三层栈，测试芯片面积 -4.03%、功耗 -33.24%，客户 Timing ECO 3~4 天→约 1 天",
+      "link": "http://www.semi-insights.com/s/EDA/24/51174.shtml",
+      "keywords": [
+        "芯流微澜",
+        "ChipFlux",
+        "AI4IC",
+        "Physics-Informed AI",
+        "FluxData",
+        "Wavelet",
+        "Orbit",
+        "多智能体",
+        "Timing ECO",
+        "流片验证",
+        "2026-11-26"
+      ]
+    },
     {
       "date": "2026-11-27",
       "company": "TSMC（台积电）/ Cadence / Synopsys",
