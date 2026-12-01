@@ -1,8 +1,15 @@
 {
   "lastUpdate": "2026-12-01",
   "cutoffDate": "2026-05-08",
-  "totalItems": 213,
+  "totalItems": 214,
   "items": [
+    {
+      "date": "2026-12-01",
+      "company": "Synopsys / NVIDIA",
+      "title": "🧠 Synopsys @ NVIDIA GTC DC 2026 披露合作一周年成果：后训练 Nemotron 驱动验证智能体 token 效率 11×、UVM 覆盖率通过率 +11%，AMS AgentEngineer 完成率 +25%",
+      "link": "https://news.synopsys.com/2026-12-01-Synopsys-Showcases-Engineering-and-Design-Achievements-on-Anniversary-of-Strategic-Partnership-with-NVIDIA",
+      "keywords": ["Synopsys", "新思科技", "NVIDIA", "GTC DC 2026", "战略合作一周年", "Autopilot", "AgentEngineer", "Nemotron", "Verification AgentEngineer", "UVM", "NeMo Eval Author", "AMS", "PrimeSim", "OpenShell", "CUDA-X", "数字孪生", "2026-12-01"]
+    },
     {
       "date": "2026-12-01",
       "company": "华大九天（Empyrean）",
