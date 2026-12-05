@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="../style.css" />
+  <script src="../toggle.js"></script>  <style>
+    .abstracts { display: flex; flex-direction: column; gap: 14px; margin-top: 4px; }
+    .abs-card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 18px 20px; position: relative; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,.06), 0 1px 2px rgba(0,0,0,.04); margin-bottom: 14px; transition: box-shadow .25s; }
+    .abs-card:hover { box-shadow: 0 4px 12px rgba(0,0,0,.08); }
+    .abs-card .src { font-size: .75rem; color: #94a3b8; margin-bottom: 5px; display: flex; align-items: center; gap: 6px; }
+    .abs-card .dot { width: 6px; height: 6px; border-radius: 50%; background: #0ea5e9; flex-shrink: 0; }
+    .abs-card h4 { font-size: .92rem; font-weight: 600; margin-bottom: 7px; line-height: 1.45; color: #1e293b; }
+    .abs-card p { font-size: .84rem; color: #334155; line-height: 1.6; margin-bottom: 10px; }
+    .abs-card a { color: #0ea5e9; text-decoration: none; font-size: .8rem; font-weight: 500; }
+    .abs-card a:hover { opacity: .75; }
+    .tag { display: inline-block; background: #f1f5f9; color: #475569; font-size: .7rem; padding: 2px 8px; border-radius: 4px; margin-right: 4px; }
+  </style>
+</head>
+<body>
+<header>
+  <h1>📅 2026-12-05 动态</h1>
+  <p class="subtitle">共 2 条（2 条行业动态；论文段补跑进行中）· 行业动态经 URL HTTP 200 核验且内容吻合，非 arXiv 通知 / 学术征稿。</p>
+</header>
+<section>
+  <div class="abstracts">
+
+    <!-- NEWS: SemiEngineering WIR #166（12-04）—— MIT SLIC 小语言模型做模拟电路设计 -->
+    <div class="abs-card">
+      <div class="src"><span class="dot"></span>SemiEngineering · Chip Industry Week In Review #166 · 2026-12-04 发布（来源：semiengineering.com/chip-industry-week-in-review-166/，经核验 HTTP 200 且页面含所述内容，发布日期 2026-12-04T08:01Z；注意编号与日期脱钩，#166 实为 12-04 当期）</div>
+      <h4>📰 SemiEngineering WIR #166：MIT 提出小语言模型 SLIC 做模拟电路设计（速度/成本/数据隐私优于前沿 LLM），Synopsys/NVIDIA 后训练验证 token 效率 11×、GPU SPICE 仿真最高 18×</h4>
+      <p>SemiEngineering 于 12 月 4 日发布 Chip Industry Week In Review #166（周报综述），AI 辅助芯片设计相关要点：① MIT 研究人员开发出一种训练<strong>小语言模型</strong>做模拟电路设计的方法 Small LM Iterating on Circuits（SLIC），相对前沿大语言模型在速度、成本与数据隐私方面具备潜在优势——呼应「领域小模型替代通用大模型做 EDA」的路线；② Synopsys 与 NVIDIA 报告 AI 驱动验证进展——经定制后训练的 Nemotron 模型相对某前沿 LLM 取得 token 效率 11× 与 UVM 覆盖率通过率 +11%（该成果已于 12-01 作为独立事件收录，此处为周报复述），GPU 加速 SPICE 电路仿真较 CPU 最高快 18×；③ Renesas（瑞萨）扩大对 ChipAgents 智能体芯片设计平台的采用（已于 11-24 独立收录），聚焦 PPA 优化的 RTL 收敛与模拟设计；④ 其他半导体产业动态包括 Rapidus 推迟 2nm 量产、TSMC 亚利桑那新厂、Intel Foundry 完成三大存储供应商 HBM 验证（9 倍光罩尺寸超大 AI 封装）、Amazon Trainium3SR 推理系统、Cerebras×NVIDIA 多年合作，以及 WSTS 预测 2026 年芯片市场达 1.8 万亿美元。此为 EDA/芯片行业周报综述类动态（与已收录 WIR #163/#164/#165 为不同期次），其中多数子项已单独收录、本次新增重点为 MIT SLIC；非 arXiv 论文通知 / 学术征稿。</p>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+        <span class="tag">SemiEngineering</span><span class="tag">WIR#166</span><span class="tag">MIT</span><span class="tag">SLIC</span><span class="tag">小语言模型</span><span class="tag">模拟电路设计</span><span class="tag">Synopsys</span><span class="tag">NVIDIA</span><span class="tag">Nemotron</span><span class="tag">ChipAgents</span><span class="tag">周报综述</span><span class="tag">2026-12-04</span>
+      </div>
+      <a href="https://semiengineering.com/chip-industry-week-in-review-166/" target="_blank">📰 SemiEngineering 官方（semiengineering.com，已核验 HTTP 200 且页面含所述内容）</a>
+    </div>
+
+    <!-- NEWS: 汤谷智能董事长刘丹专访——AI 给国产 EDA 的导入机会 -->
+    <div class="abs-card">
+      <div class="src"><span class="dot"></span>汤谷智能（Tanggu Intelligent） · 董事长刘丹专访 / 国产 EDA 的技术路线与产品披露 · 2026-12-03 发布（来源：腾讯新闻 news.qq.com 转载《中国电子报》专访，链接经核验 HTTP 200 且页面含所述内容，发布时间 2026-12-03 15:42）</div>
+      <h4>🇨🇳 汤谷智能董事长刘丹：AI 给国产 EDA 提供千载难逢导入机会，已自研 32B 参数行业专用模型用于 RTL 生成/注释/补齐，物理实现形成技术闭环</h4>
+      <p>《中国电子报》专访汤谷智能董事长刘丹，围绕 AI for Chip 路径下的成果与国产 EDA 发展方向。要点：① AI EDA 三阶段论——第一阶段（约十年前）用启发式与机器学习算法增强 EDA 工具内生能力，应对晶体管规模翻番下的穷举瓶颈；第二阶段（2020 年至今）大模型走向前台，已能完成 Block 级 RTL 自动生成、Test Bench 自动生成、测试向量自动生成，但后端物理实现仍难由基础大模型直接完成；第三阶段将具备自主学习与自我递归能力；② 自研行业模型——自 2020 年 6 月（GPT-3 发布）起自训模型并标注高质量数据，完成一款 <strong>32B 参数行业专用模型</strong>用于 RTL 生成、注释与补齐，2023 年在北京亦庄发布；③ 现阶段以决策大模型 + 基础大模型配合、对多智能体统一并发管理并迭代至帕累托最优，解决后端物理实现；④ 对标海外 Ricursive Intelligence 的自学习芯片设计路线，称汤谷在物理实现上已形成技术闭环且进展更快。需注意：全文为公司董事长的观点与路线披露，32B 模型发布于 2023 年、并非当期新产品，量化成效与「技术闭环」均未公布独立验证，属公司自述。此为国产 EDA 公司技术路线与产品能力披露类行业动态（与已收录华大九天 AI+EDA 战略合作、芯流微澜 Physics-Informed AI 平台、新禹思 HSCompile.aix 等为不同公司/事件），非 arXiv 论文通知 / 学术征稿。</p>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+        <span class="tag">汤谷智能</span><span class="tag">中国电子报</span><span class="tag">刘丹</span><span class="tag">国产EDA</span><span class="tag">AI+EDA</span><span class="tag">Agentic EDA</span><span class="tag">32B行业模型</span><span class="tag">RTL生成</span><span class="tag">多智能体</span><span class="tag">物理实现</span><span class="tag">自我递归</span><span class="tag">2026-12-03</span>
+      </div>
+      <a href="https://news.qq.com/rain/a/20261203A0BAQC00" target="_blank">📰 腾讯新闻（news.qq.com，已核验 HTTP 200 且页面含所述内容）</a>
+    </div>
+  </div>
+</section>
+</body>
+</html>

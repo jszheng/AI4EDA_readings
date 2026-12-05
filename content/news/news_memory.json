@@ -1,14 +1,77 @@
 {
-  "lastUpdate": "2026-12-01",
+  "lastUpdate": "2026-12-05",
   "cutoffDate": "2026-05-08",
-  "totalItems": 214,
+  "totalItems": 216,
   "items": [
+    {
+      "date": "2026-12-04",
+      "company": "SemiEngineering / MIT / Synopsys / NVIDIA",
+      "title": "📰 SemiEngineering WIR #166：MIT 提出小语言模型 SLIC 做模拟电路设计（速度/成本/数据隐私优于前沿 LLM），Synopsys/NVIDIA 后训练验证 token 效率 11×、GPU SPICE 仿真最高 18×",
+      "link": "https://semiengineering.com/chip-industry-week-in-review-166/",
+      "keywords": [
+        "SemiEngineering",
+        "WIR#166",
+        "MIT",
+        "SLIC",
+        "Small LM Iterating on Circuits",
+        "小语言模型",
+        "模拟电路设计",
+        "Synopsys",
+        "NVIDIA",
+        "Nemotron",
+        "UVM",
+        "SPICE",
+        "ChipAgents",
+        "Renesas",
+        "周报",
+        "2026-12-04"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "company": "汤谷智能 / 中国电子报",
+      "title": "🇨🇳 汤谷智能董事长刘丹：AI 给国产 EDA 提供千载难逢导入机会，已自研 32B 参数行业专用模型用于 RTL 生成/注释/补齐，物理实现形成技术闭环",
+      "link": "https://news.qq.com/rain/a/20261203A0BAQC00",
+      "keywords": [
+        "汤谷智能",
+        "中国电子报",
+        "刘丹",
+        "国产EDA",
+        "AI+EDA",
+        "Agentic EDA",
+        "32B行业模型",
+        "RTL生成",
+        "多智能体",
+        "物理实现",
+        "自我递归",
+        "Ricursive Intelligence",
+        "2026-12-03"
+      ]
+    },
     {
       "date": "2026-12-01",
       "company": "Synopsys / NVIDIA",
       "title": "🧠 Synopsys @ NVIDIA GTC DC 2026 披露合作一周年成果：后训练 Nemotron 驱动验证智能体 token 效率 11×、UVM 覆盖率通过率 +11%，AMS AgentEngineer 完成率 +25%",
       "link": "https://news.synopsys.com/2026-12-01-Synopsys-Showcases-Engineering-and-Design-Achievements-on-Anniversary-of-Strategic-Partnership-with-NVIDIA",
-      "keywords": ["Synopsys", "新思科技", "NVIDIA", "GTC DC 2026", "战略合作一周年", "Autopilot", "AgentEngineer", "Nemotron", "Verification AgentEngineer", "UVM", "NeMo Eval Author", "AMS", "PrimeSim", "OpenShell", "CUDA-X", "数字孪生", "2026-12-01"]
+      "keywords": [
+        "Synopsys",
+        "新思科技",
+        "NVIDIA",
+        "GTC DC 2026",
+        "战略合作一周年",
+        "Autopilot",
+        "AgentEngineer",
+        "Nemotron",
+        "Verification AgentEngineer",
+        "UVM",
+        "NeMo Eval Author",
+        "AMS",
+        "PrimeSim",
+        "OpenShell",
+        "CUDA-X",
+        "数字孪生",
+        "2026-12-01"
+      ]
     },
     {
       "date": "2026-12-01",
@@ -108,14 +171,43 @@
       "company": "华为 / 行芯科技（Phlexing Technology）",
       "title": "🏗️ 华为×行芯科技披露「韦(τ)EDA」进展：3D-Native τ-Aware Signoff 工具 GloryEX / GloryBolt，实现行业首次国产 EDA 工具串链成功",
       "link": "https://www.ithome.com/1/032/480.htm",
-      "keywords": ["华为", "行芯科技", "Phlexing", "韦EDA", "τ定律", "3D-Native", "τ-Aware Signoff", "GloryEX", "GloryBolt", "国产EDA", "工具串链", "IT之家", "2026-11-24", "2026-11-25"]
+      "keywords": [
+        "华为",
+        "行芯科技",
+        "Phlexing",
+        "韦EDA",
+        "τ定律",
+        "3D-Native",
+        "τ-Aware Signoff",
+        "GloryEX",
+        "GloryBolt",
+        "国产EDA",
+        "工具串链",
+        "IT之家",
+        "2026-11-24",
+        "2026-11-25"
+      ]
     },
     {
       "date": "2026-11-25",
       "company": "Synopsys（新思科技）",
       "title": "🧭 新思科技官方博客：四十年 EDA 自动化经验谈 AI 智能体落地——按「犯错成本」分级授权、信任逐步建立、通用智能≠领域判断",
       "link": "https://www.synopsys.com/blogs/chip-design/ai-agents-chip-design-automation.html",
-      "keywords": ["Synopsys", "新思科技", "Thomas Andersen", "Agentic AI", "AI Agent", "芯片设计", "信任", "领域判断", "人工复核", "EDA自动化", "官方博客", "2026-11-24", "2026-11-25"]
+      "keywords": [
+        "Synopsys",
+        "新思科技",
+        "Thomas Andersen",
+        "Agentic AI",
+        "AI Agent",
+        "芯片设计",
+        "信任",
+        "领域判断",
+        "人工复核",
+        "EDA自动化",
+        "官方博客",
+        "2026-11-24",
+        "2026-11-25"
+      ]
     },
     {
       "date": "2026-11-24",
