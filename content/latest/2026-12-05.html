@@ -19,7 +19,7 @@
 <body>
 <header>
   <h1>📅 2026-12-05 动态</h1>
-  <p class="subtitle">共 2 条（2 条行业动态；论文段补跑进行中）· 行业动态经 URL HTTP 200 核验且内容吻合，非 arXiv 通知 / 学术征稿。</p>
+  <p class="subtitle">共 6 条（4 篇论文 + 2 条行业动态）· 论文均经 arxiv.org/abs 逐篇核验标题/作者/摘要/分类/提交日期一致，PDF 来自 arxiv.org/pdf 真实下载并校验 %PDF 头与 %%EOF；行业动态经 URL HTTP 200 核验且内容吻合，非 arXiv 通知 / 学术征稿。</p>
 </header>
 <section>
   <div class="abstracts">
@@ -44,6 +44,50 @@
         <span class="tag">汤谷智能</span><span class="tag">中国电子报</span><span class="tag">刘丹</span><span class="tag">国产EDA</span><span class="tag">AI+EDA</span><span class="tag">Agentic EDA</span><span class="tag">32B行业模型</span><span class="tag">RTL生成</span><span class="tag">多智能体</span><span class="tag">物理实现</span><span class="tag">自我递归</span><span class="tag">2026-12-03</span>
       </div>
       <a href="https://news.qq.com/rain/a/20261203A0BAQC00" target="_blank">📰 腾讯新闻（news.qq.com，已核验 HTTP 200 且页面含所述内容）</a>
+    </div>
+    <!-- 2612 2612.03056 TSUMIKI -->
+    <div class="abs-card">
+      <div class="src"><span class="dot"></span>arXiv · cs.AR · 2 Dec 2026 · Yoshioka, Kentaro</div>
+      <h4>🏭 TSUMIKI: Local Open-Weight LLMs for Analog IC Layout Behind the Foundry Firewall——TSUMIKI：代工防火墙后用于模拟 IC 版图的本地开放权重 LLM</h4>
+      <p>代工 PDK 保密使模拟版图 LLM 必须在本地开放权重模型上运行，但直接用 27B 开放模型编写原始掩膜多边形脚本在 20 个 SKY130 电路上通过 0 例。TSUMIKI 的关键改造是让 LLM 不直接画多边形：它写一段表达「版图意图」的简短 Python 程序，由确定性编译器与路由器产出 GDS，再由独立验证器只针对该 GDS 评分（DRC、LVS、模拟约束、版图后仿真）。在 3,428 个已验证 SKY130 版图与修复样本上微调后，一个运行于两张消费级 GPU 的 27B 模型在 4 轮验证器引导内解决 164 个留出叶单元中的 155 个（单轮 66–76%），与两个前沿闭源模型（157、154）统计上无显著差异，并大幅领先非 LLM 布局器（54–55）。属「模拟与架构 / 本地开放权重 LLM + 确定性版图编译 + 验证器闭环」方向。</p>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+        <span class="tag">AI for EDA</span>        <span class="tag">模拟与架构</span>        <span class="tag">模拟IC版图</span>        <span class="tag">开放权重LLM</span>        <span class="tag">本地部署</span>        <span class="tag">版图意图编程</span>        <span class="tag">确定性编译</span>        <span class="tag">DRC/LVS</span>        <span class="tag">验证器闭环</span>        <span class="tag">SKY130</span>        <span class="tag">cs.AR</span>
+      </div>
+      <a href="https://arxiv.org/abs/2612.03056" target="_blank">📄 arXiv</a>
+      &nbsp;<a class="local" href="../dates/2612.03056_TSUMIKI.pdf">📥 本地PDF</a>
+    </div>
+    <!-- 2612 2612.03410 Gradus -->
+    <div class="abs-card">
+      <div class="src"><span class="dot"></span>arXiv · cs.AR · 2 Dec 2026 · Li, Nanbing, Xu, Yansong, Liang, Yun</div>
+      <h4>🎯 Gradus: Reaching Hard-to-Hit Functional Coverage Targets via Contract-Guided Waypoints——Gradus：以契约引导路点达成难命中功能覆盖率目标</h4>
+      <p>RTL 验证的功能覆盖率收敛常被长尾的难命中交叉覆盖率目标卡住：达成这些目标需要耦合的配置状态、时序前置条件与周期精确事件在同一采样时刻对齐，仿真与模糊测试极少命中这类强约束组合，而有界模型检验（BMC）在深时序界又面临状态空间爆炸。Gradus 提出半形式化 LLM 智能体框架，用「契约引导路点」把难命中目标拆为可分段达成的中间状态：先从验证契约中抽取目标条件与前置依赖，再由 LLM 规划把系统逐步引导到各路点、并用形式化/仿真手段逐段确认，从而绕开深界 BMC 的爆炸问题。属「功能验证 / 半形式化 LLM 智能体 + 契约路点引导覆盖率收敛」方向。</p>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+        <span class="tag">AI for EDA</span>        <span class="tag">功能验证</span>        <span class="tag">覆盖率收敛</span>        <span class="tag">半形式化</span>        <span class="tag">LLM智能体</span>        <span class="tag">契约引导</span>        <span class="tag">路点</span>        <span class="tag">BMC</span>        <span class="tag">交叉覆盖率</span>        <span class="tag">cs.AR</span>
+      </div>
+      <a href="https://arxiv.org/abs/2612.03410" target="_blank">📄 arXiv</a>
+      &nbsp;<a class="local" href="../dates/2612.03410_Gradus.pdf">📥 本地PDF</a>
+    </div>
+    <!-- 2612 2612.03431 svlangSDK -->
+    <div class="abs-card">
+      <div class="src"><span class="dot"></span>arXiv · cs.AR / cs.PL / cs.SE · 2 Dec 2026 · Kubavat, Mayur, Kubavat, Milan, Kubavat, Yash</div>
+      <h4>🧰 svlang-sdk: A Zero-Dependency Multi-Domain Compiler SDK for Modular VLSI Frontend Verification and EDA——svlang-sdk：面向模块化 VLSI 前端验证与 EDA 的零依赖多领域编译器 SDK</h4>
+      <p>VLSI 前端流程把同一颗芯片在 SystemVerilog、UPF、SDC、SystemRDL/IP-XACT 与 SystemC 上解析五遍；彼此割裂的工具维护各自的细化图、缓存陈旧状态、暴露不稳定的 C++ ABI 或文本转储，迫使脆弱的胶水脚本，IDE 与 AI 智能体在全芯片重细化与兆字节 JSON 负载前停滞。svlang-sdk 给出一个 73,892 行、零依赖的 C++23（关闭异常与 RTTI）硬件编译器主干与冻结的 C11 SDK（libsvlang_sdk_c）：五个无环层把增量查询宿主（Salsa 风格 AnalysisHost）、多领域前端、统一细化图与稳定的 C 接口分离，使工具与智能体可复用同一份权威设计表示、按增量方式查询而不必反复全量解析。属「功能验证 / VLSI 前端多领域统一编译器基础设施与 AI 友好 SDK」方向。</p>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+        <span class="tag">AI for EDA</span>        <span class="tag">功能验证</span>        <span class="tag">EDA基础设施</span>        <span class="tag">编译器SDK</span>        <span class="tag">SystemVerilog</span>        <span class="tag">增量细化</span>        <span class="tag">C11接口</span>        <span class="tag">AI智能体</span>        <span class="tag">零依赖</span>        <span class="tag">cs.AR</span>
+      </div>
+      <a href="https://arxiv.org/abs/2612.03431" target="_blank">📄 arXiv</a>
+      &nbsp;<a class="local" href="../dates/2612.03431_svlangSDK.pdf">📥 本地PDF</a>
+    </div>
+    <!-- 2612 2612.05355 LeanHardware -->
+    <div class="abs-card">
+      <div class="src"><span class="dot"></span>arXiv · cs.AR · 3 Dec 2026 · Fang, Wenji, Yang, Ziyi, Xie, Peichen, Zhang, Xian, Tang, Ruize, Chen, Tianyu, Yang, Fan, Wang, Jing, Lu, Yao, Li, Mengming, Li, Wenkai, Yan, Zhiyuan</div>
+      <h4>📐 LeanHardware: Bringing Formal Assurance to Vibe Hardware Development from Intent to RTL via Lean 4——LeanHardware：用 Lean 4 为「氛围式」硬件开发从意图到 RTL 带来形式化保障</h4>
+      <p>随着 LLM 生成 RTL 能力增强，确保 AI 生成的硬件忠实实现设计者意图成为根本挑战，需弥合两类正确性鸿沟：自然语言规格可能未准确捕捉期望行为，生成的 RTL 又可能不满足由此产生的规格。LeanHardware 提出基于形式化方法的端到端保障框架，分两阶段：阶段一用可执行的 LeanSpec 模型通过具体执行识别规格中的不确定性，并借设计者反馈澄清期望行为；阶段二把澄清后的规格与生成 RTL 在 Lean 4 中建立机器可检查的等价/满足证明，把「氛围式（vibe）硬件开发」从凭感觉的提示生成推向可证明的正确性。属「功能验证 / 意图到 RTL 的 Lean 4 形式化保障与规格消歧」方向，延续本站 Rtl2lean / TheoremV / CircuitProver 的形式化验证主线。</p>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+        <span class="tag">AI for EDA</span>        <span class="tag">功能验证</span>        <span class="tag">形式化验证</span>        <span class="tag">Lean 4</span>        <span class="tag">规格消歧</span>        <span class="tag">意图到RTL</span>        <span class="tag">vibe hardware</span>        <span class="tag">机器可检查证明</span>        <span class="tag">RTL生成</span>        <span class="tag">cs.AR</span>
+      </div>
+      <a href="https://arxiv.org/abs/2612.05355" target="_blank">📄 arXiv</a>
+      &nbsp;<a class="local" href="../dates/2612.05355_LeanHardware.pdf">📥 本地PDF</a>
     </div>
   </div>
 </section>

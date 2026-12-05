@@ -7,9 +7,45 @@
 </head>
 <body>
 <section id="cat-verify">
-  <div class="section-title"><span class="icon">✅</span> 功能验证（59篇） <span class="line"></span></div>
+  <div class="section-title"><span class="icon">✅</span> 功能验证（62篇） <span class="line"></span></div>
   <p style="color:var(--muted);font-size:.85rem;margin-bottom:24px;">形式验证、UVM、断言生成、测试生成、覆盖率</p>
   <div class="abstracts">
+    <!-- 2612 2612.05355 LeanHardware -->
+    <div class="abs-card">
+      <span class="badge-new">NEW</span>
+      <div class="abs-title">📐 LeanHardware: Bringing Formal Assurance to Vibe Hardware Development from Intent to RTL via Lean 4——LeanHardware：用 Lean 4 为「氛围式」硬件开发从意图到 RTL 带来形式化保障</div>
+      <div class="abs-meta">arXiv:2612.05355 · cs.AR · 3 Dec 2026 · Fang, Wenji, Yang, Ziyi, Xie, Peichen, Zhang, Xian, Tang, Ruize, Chen, Tianyu, Yang, Fan, Wang, Jing, Lu, Yao, Li, Mengming, Li, Wenkai, Yan, Zhiyuan</div>
+      <div class="abs-body">随着 LLM 生成 RTL 能力增强，确保 AI 生成的硬件忠实实现设计者意图成为根本挑战，需弥合两类正确性鸿沟：自然语言规格可能未准确捕捉期望行为，生成的 RTL 又可能不满足由此产生的规格。LeanHardware 提出基于形式化方法的端到端保障框架，分两阶段：阶段一用可执行的 LeanSpec 模型通过具体执行识别规格中的不确定性，并借设计者反馈澄清期望行为；阶段二把澄清后的规格与生成 RTL 在 Lean 4 中建立机器可检查的等价/满足证明，把「氛围式（vibe）硬件开发」从凭感觉的提示生成推向可证明的正确性。属「功能验证 / 意图到 RTL 的 Lean 4 形式化保障与规格消歧」方向，延续本站 Rtl2lean / TheoremV / CircuitProver 的形式化验证主线。</div>
+      <div class="abs-links">
+        <a href="https://arxiv.org/abs/2612.05355" target="_blank">📄 arXiv</a>
+        <a class="local" href="../dates/2612.05355_LeanHardware.pdf">📥 本地PDF</a>
+<span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">AI for EDA</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">功能验证</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">形式化验证</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">Lean 4</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">规格消歧</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">意图到RTL</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">vibe hardware</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">机器可检查证明</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">RTL生成</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">cs.AR</span>
+      </div>
+    </div>
+    <!-- 2612 2612.03431 svlangSDK -->
+    <div class="abs-card">
+      <span class="badge-new">NEW</span>
+      <div class="abs-title">🧰 svlang-sdk: A Zero-Dependency Multi-Domain Compiler SDK for Modular VLSI Frontend Verification and EDA——svlang-sdk：面向模块化 VLSI 前端验证与 EDA 的零依赖多领域编译器 SDK</div>
+      <div class="abs-meta">arXiv:2612.03431 · cs.AR / cs.PL / cs.SE · 2 Dec 2026 · Kubavat, Mayur, Kubavat, Milan, Kubavat, Yash</div>
+      <div class="abs-body">VLSI 前端流程把同一颗芯片在 SystemVerilog、UPF、SDC、SystemRDL/IP-XACT 与 SystemC 上解析五遍；彼此割裂的工具维护各自的细化图、缓存陈旧状态、暴露不稳定的 C++ ABI 或文本转储，迫使脆弱的胶水脚本，IDE 与 AI 智能体在全芯片重细化与兆字节 JSON 负载前停滞。svlang-sdk 给出一个 73,892 行、零依赖的 C++23（关闭异常与 RTTI）硬件编译器主干与冻结的 C11 SDK（libsvlang_sdk_c）：五个无环层把增量查询宿主（Salsa 风格 AnalysisHost）、多领域前端、统一细化图与稳定的 C 接口分离，使工具与智能体可复用同一份权威设计表示、按增量方式查询而不必反复全量解析。属「功能验证 / VLSI 前端多领域统一编译器基础设施与 AI 友好 SDK」方向。</div>
+      <div class="abs-links">
+        <a href="https://arxiv.org/abs/2612.03431" target="_blank">📄 arXiv</a>
+        <a class="local" href="../dates/2612.03431_svlangSDK.pdf">📥 本地PDF</a>
+<span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">AI for EDA</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">功能验证</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">EDA基础设施</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">编译器SDK</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">SystemVerilog</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">增量细化</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">C11接口</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">AI智能体</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">零依赖</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">cs.AR</span>
+      </div>
+    </div>
+    <!-- 2612 2612.03410 Gradus -->
+    <div class="abs-card">
+      <span class="badge-new">NEW</span>
+      <div class="abs-title">🎯 Gradus: Reaching Hard-to-Hit Functional Coverage Targets via Contract-Guided Waypoints——Gradus：以契约引导路点达成难命中功能覆盖率目标</div>
+      <div class="abs-meta">arXiv:2612.03410 · cs.AR · 2 Dec 2026 · Li, Nanbing, Xu, Yansong, Liang, Yun</div>
+      <div class="abs-body">RTL 验证的功能覆盖率收敛常被长尾的难命中交叉覆盖率目标卡住：达成这些目标需要耦合的配置状态、时序前置条件与周期精确事件在同一采样时刻对齐，仿真与模糊测试极少命中这类强约束组合，而有界模型检验（BMC）在深时序界又面临状态空间爆炸。Gradus 提出半形式化 LLM 智能体框架，用「契约引导路点」把难命中目标拆为可分段达成的中间状态：先从验证契约中抽取目标条件与前置依赖，再由 LLM 规划把系统逐步引导到各路点、并用形式化/仿真手段逐段确认，从而绕开深界 BMC 的爆炸问题。属「功能验证 / 半形式化 LLM 智能体 + 契约路点引导覆盖率收敛」方向。</div>
+      <div class="abs-links">
+        <a href="https://arxiv.org/abs/2612.03410" target="_blank">📄 arXiv</a>
+        <a class="local" href="../dates/2612.03410_Gradus.pdf">📥 本地PDF</a>
+<span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">AI for EDA</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">功能验证</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">覆盖率收敛</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">半形式化</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">LLM智能体</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">契约引导</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">路点</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">BMC</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">交叉覆盖率</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">cs.AR</span>
+      </div>
+    </div>
     <!-- 2611 2611.36857 TheoremV -->
     <div class="abs-card">
       <span class="badge-new">NEW</span>

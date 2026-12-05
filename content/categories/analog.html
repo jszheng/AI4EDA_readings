@@ -7,9 +7,21 @@
 </head>
 <body>
 <section id="cat-analog">
-  <div class="section-title"><span class="icon">🔬</span> 模拟与架构（75篇） <span class="line"></span></div>
+  <div class="section-title"><span class="icon">🔬</span> 模拟与架构（76篇） <span class="line"></span></div>
   <p style="color:var(--muted);font-size:.85rem;margin-bottom:24px;">模拟 IC、FPGA、体系结构、电路仿真、多物理场</p>
   <div class="abstracts">
+    <!-- 2612 2612.03056 TSUMIKI -->
+    <div class="abs-card">
+      <span class="badge-new">NEW</span>
+      <div class="abs-title">🏭 TSUMIKI: Local Open-Weight LLMs for Analog IC Layout Behind the Foundry Firewall——TSUMIKI：代工防火墙后用于模拟 IC 版图的本地开放权重 LLM</div>
+      <div class="abs-meta">arXiv:2612.03056 · cs.AR · 2 Dec 2026 · Yoshioka, Kentaro</div>
+      <div class="abs-body">代工 PDK 保密使模拟版图 LLM 必须在本地开放权重模型上运行，但直接用 27B 开放模型编写原始掩膜多边形脚本在 20 个 SKY130 电路上通过 0 例。TSUMIKI 的关键改造是让 LLM 不直接画多边形：它写一段表达「版图意图」的简短 Python 程序，由确定性编译器与路由器产出 GDS，再由独立验证器只针对该 GDS 评分（DRC、LVS、模拟约束、版图后仿真）。在 3,428 个已验证 SKY130 版图与修复样本上微调后，一个运行于两张消费级 GPU 的 27B 模型在 4 轮验证器引导内解决 164 个留出叶单元中的 155 个（单轮 66–76%），与两个前沿闭源模型（157、154）统计上无显著差异，并大幅领先非 LLM 布局器（54–55）。属「模拟与架构 / 本地开放权重 LLM + 确定性版图编译 + 验证器闭环」方向。</div>
+      <div class="abs-links">
+        <a href="https://arxiv.org/abs/2612.03056" target="_blank">📄 arXiv</a>
+        <a class="local" href="../dates/2612.03056_TSUMIKI.pdf">📥 本地PDF</a>
+<span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">AI for EDA</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">模拟与架构</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">模拟IC版图</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">开放权重LLM</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">本地部署</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">版图意图编程</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">确定性编译</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">DRC/LVS</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">验证器闭环</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">SKY130</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">cs.AR</span>
+      </div>
+    </div>
     <!-- 2611.33346 NEVA -->
     <div class="abs-card">
       <span class="badge-new">NEW</span>
