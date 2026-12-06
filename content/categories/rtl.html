@@ -7,9 +7,21 @@
 </head>
 <body>
 <section id="cat-rtl">
-  <div class="section-title"><span class="icon">⚡</span> RTL生成（123篇） <span class="line"></span></div>
+  <div class="section-title"><span class="icon">⚡</span> RTL生成（124篇） <span class="line"></span></div>
   <p style="color:var(--muted);font-size:.85rem;margin-bottom:24px;">LLM / AI 辅助 Verilog / RTL 代码生成与调试</p>
   <div class="abstracts">
+    <!-- 2612 2612.04389 MonteBianco -->
+    <div class="abs-card">
+      <span class="badge-new">NEW</span>
+      <div class="abs-title">🏔️ MonteBianco: MonteBianco: an LLM pipeline to translate the Xiangshan CPU from Chisel to readable SystemVerilog——MonteBianco：用验证门控 LLM 流水线把香山 CPU 从 Chisel 翻译为可读 SystemVerilog</div>
+      <div class="abs-meta">arXiv:2612.04389 · cs.AR · 30 Nov 2026 · Davide, Schiavone Pasquale, Conti, Francesco, Rossi, Davide, Benini, Luca</div>
+      <div class="abs-body">香山等开源 RISC-V 核以 Chisel 编写，其 firtool 后端最终输出的 SystemVerilog 是展平、单态化的，难读难维护，也不适合硬件所有权。MonteBianco 用 Claude Code 构建验证门控的 LLM 流水线，把香山昆明湖（MinimalConfig，commit 8604d87ff）翻译为可读、可综合的 SV：724 个 Chisel 类与 1,842 个 FIRRTL 模块转为 695 个设计 SV 模块、30 个验证伴侣与 480 个 package（规模缩小 6.2 倍）；1,617 条无界时序等价检查（SEC）零失败。Cheshire 集成与 Spike lock-step RVA23 验证活动（表达式覆盖率 88.88%，7,600 对零分歧）确认翻译保真度，并发现设计中已存在的 55 个 bug。属「RTL 生成 / 生产级开源 CPU 的 Chisel→可读 SV LLM 翻译与 SEC 门控」方向。</div>
+      <div class="abs-links">
+        <a href="https://arxiv.org/abs/2612.04389" target="_blank">📄 arXiv</a>
+        <a class="local" href="../dates/2612.04389_MonteBianco.pdf">📥 本地PDF</a>
+<span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">AI for EDA</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">RTL生成</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">Chisel</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">SystemVerilog</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">LLM翻译</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">香山</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">RISC-V</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">SEC</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">验证门控</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">cs.AR</span>
+      </div>
+    </div>
     <!-- 2611 2611.37679 ChipArc -->
     <div class="abs-card">
       <span class="badge-new">NEW</span>

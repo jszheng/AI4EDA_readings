@@ -89,6 +89,72 @@
       <a href="https://arxiv.org/abs/2612.05355" target="_blank">📄 arXiv</a>
       &nbsp;<a class="local" href="../dates/2612.05355_LeanHardware.pdf">📥 本地PDF</a>
     </div>
+    <!-- 2612 2612.03273 SynerPart -->
+    <div class="abs-card">
+      <div class="src"><span class="dot"></span>arXiv · cs.AR · 2 Dec 2026 · Huang, Jinhong, Song, Boxiang, Zhu, Chengkai, Zhao, Yiyang, Wu, Liangji, Tian, Xiao, Zhu, Keren, Fu, Rongliang</div>
+      <h4>🧩 SynerPart: SynerPart: System-Performance- and Physical-Design-Guided SoC Partitioning for 2.5D Integration——SynerPart：系统性能与物理设计联合引导的 2.5D 集成 SoC 分区</h4>
+      <p>面向 2.5D 集成的闭环 SoC 分区框架，把物理规划与架构仿真纳入分区优化，联合决定 chiplet 数量与模块归属。关键是通过自动 RTL→gem5 映射识别跨 chiplet 通信，并依据宏-chiplet 共置把 die-to-die（D2D）延迟配置到相应一致链路，再由架构仿真评估各分区及其物理实现对负载执行时间的影响，打通物理设计与系统性能的闭环。为在昂贵评估下高效搜索，提出 CO-SIGNBO：基于标签不变的共同分配矩阵，在不同 chiplet 数量间复用评估同时保留各自特性。实验显示生成的 gem5 模型与 RTL 周期数相关性达 0.979；四个多芯片基准上相对既有 chiplet 框架，D2D 引发的周期开销几何平均降低 65.5–77.1%，估算生产成本降低 7.5–11.7%。属「物理设计 / 性能与物理协同的 2.5D Chiplet 分区」方向。</p>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+        <span class="tag">AI for EDA</span><span class="tag">物理设计</span><span class="tag">2.5D集成</span><span class="tag">Chiplet分区</span><span class="tag">RTL-gem5映射</span><span class="tag">架构仿真</span><span class="tag">D2D延迟</span><span class="tag">贝叶斯优化</span><span class="tag">CO-SIGNBO</span><span class="tag">cs.AR</span>
+      </div>
+      <a href="https://arxiv.org/abs/2612.03273" target="_blank">📄 arXiv</a>
+      &nbsp;<a class="local" href="../dates/2612.03273_SynerPart.pdf">📥 本地PDF</a>
+    </div>
+    <!-- 2612 2612.05220 DRCGraphAgents -->
+    <div class="abs-card">
+      <div class="src"><span class="dot"></span>arXiv · cs.AR · 3 Dec 2026 · Zeng, Zihao, Du, Xiaoyang, Liu, Haiyang, He, Qing, Ye, Yuyang</div>
+      <h4>🕸️ DRCGraphAgents: Physics-Grounded Graph Agents for Coordinated DRC Closure——物理感知图智能体：面向协同 DRC 收敛的多智能体框架</h4>
+      <p>布线后残余 DRC 违规常跨越物理耦合区域，独立修复会通过几何、连接性与布线资源相互冲突；既有智能体 DRC 方法对跨区域依赖建模、协同动作选择与已验证修复经验复用支持有限。本文提出由三个图引导组件构成的多智能体框架：Graph State 构建智能体依赖图以捕捉物理耦合并界定协作范围；Graph Experience 从经验证的成功/失败修复中检索上下文知识；Graph Action 构建候选兼容图，在物理约束下选择可行的联合修复包，提交前执行全版图联合验证。Region Repair Engine 结合 LLM 符号规划与确定性几何执行，产出可由工具验证的修复。在 DAC26 DRC Benchmark 上实现 91.0% 的设计规则违规（DRV）削减且保持连通性，代码与数据已开放。属「物理设计 / 图建模驱动的多智能体 DRC 收敛」方向。</p>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+        <span class="tag">AI for EDA</span><span class="tag">物理设计</span><span class="tag">DRC收敛</span><span class="tag">多智能体</span><span class="tag">图智能体</span><span class="tag">物理感知</span><span class="tag">区域修复</span><span class="tag">LLM规划</span><span class="tag">DAC26</span><span class="tag">cs.AR</span>
+      </div>
+      <a href="https://arxiv.org/abs/2612.05220" target="_blank">📄 arXiv</a>
+      &nbsp;<a class="local" href="../dates/2612.05220_DRCGraphAgents.pdf">📥 本地PDF</a>
+    </div>
+    <!-- 2612 2612.05161 InFormal -->
+    <div class="abs-card">
+      <div class="src"><span class="dot"></span>arXiv · cs.LO / cs.AR / cs.SE · 3 Dec 2026 · Kubavat, Mayur</div>
+      <h4>🔎 InFormal: InFormal: An Open-Source Formal Verifier for SystemVerilog——InFormal：SystemVerilog 的开源形式化属性验证器与开放试验台</h4>
+      <p>商业 FPV 工具禁止公开引擎比较、隐藏网表变换并阻断自定义求解器集成；既有开源工具要么只读取位级模型而无 SystemVerilog 前端，要么依赖会静默猜测的综合前端。InFormal 是 Rust 编写的 Apache-2.0 形式化属性验证器：通过 svlang 把 IEEE 1800-2023 SystemVerilog 与 SVA 编译为字级 Btor2，在 JasperGold / VC Formal 风格 Tcl 8.6 shell、桌面工作台与审阅门控 MCP server 之后运行并行引擎组合。两条健全性规则约束流程：前端拒绝未建模结构而非猜测，配套显式两态/复位规则与 proven/cex/vacuous/not modeled 四态契约；预处理与位级求解置于可信计算基之外，每个自研 SAFE/UNSAFE 结论都在未预处理模型的新编码上复核，并检查冲突假设与不可达前件。基于 29-crate workspace 链接 svlang-sdk v1.0.0；固定基线下 svlang 通过 1,024/1,024 非仿真 sv-tests，严格降低 1,096/1,567（69.9%）开源 RTL 模块（含豁免 87.0%）；167 个设计的 936 条属性上读入 162 个（97.0%）、判定 782 条（SymbiYosys 467、EBMC 134），与 SymbiYosys 467/467（100%）一致、总体 599/602（99.5%）。属「功能验证 / 开源 SV 形式化验证器与可信引擎组合」方向。</p>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+        <span class="tag">AI for EDA</span><span class="tag">功能验证</span><span class="tag">形式化验证</span><span class="tag">FPV</span><span class="tag">SystemVerilog</span><span class="tag">SVA</span><span class="tag">Btor2</span><span class="tag">开源工具</span><span class="tag">MCP</span><span class="tag">cs.AR</span>
+      </div>
+      <a href="https://arxiv.org/abs/2612.05161" target="_blank">📄 arXiv</a>
+      &nbsp;<a class="local" href="../dates/2612.05161_InFormal.pdf">📥 本地PDF</a>
+    </div>
+    <!-- 2612 2612.01783 TaskLevelVerify -->
+    <div class="abs-card">
+      <div class="src"><span class="dot"></span>arXiv · cs.AR / cs.AI · 1 Dec 2026 · Arnold, Felix, Amaudruz, Ryan, Andri, Renzo, Cavigelli, Lukas</div>
+      <h4>🔓 TaskLevelVerify: Beyond Equivalence: Task-Level Verification Unlocks Architectural Optimizations by LLM Agents——超越等价：任务级验证解锁 LLM 智能体的架构优化空间</h4>
+      <p>自动化 RTL 优化通常用逻辑等价验证：优化设计必须逐周期复现参考设计的 I/O 行为，从而锁定调度与访存模式。本文将验证契约放宽到任务级——只要求给定输入下输出数据正确，周期调度、访存顺序与内部架构均可自由改变。在从矩阵乘法到 RISC-V ALU 的六个基准上，LLM 优化智能体在两种表述下都改进了基线；以固定负载上的面积-运行时间积及其能量加权扩展为目标，等价约束优化最多降低 62%，任务级自由最多降低 82%。但胜出设计可能比基线更耗电：在出现该情况的矩阵乘法上，能量引导优化得到比基线少 28% 能耗且面积-运行时间积仍有竞争力的设计。进一步按数据搬运次数加权成本显示，搬运项上的指数成为加速器设计空间的调节旋钮，可把最优架构从单乘法器经操作数复用瓦片一路推向全缓冲并行阵列。属「功能验证 / 验证契约放宽驱动 LLM 架构优化」方向。</p>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+        <span class="tag">AI for EDA</span><span class="tag">功能验证</span><span class="tag">任务级验证</span><span class="tag">LLM优化</span><span class="tag">RTL优化</span><span class="tag">等价检查</span><span class="tag">架构探索</span><span class="tag">能效优化</span><span class="tag">RISC-V</span><span class="tag">cs.AR</span>
+      </div>
+      <a href="https://arxiv.org/abs/2612.01783" target="_blank">📄 arXiv</a>
+      &nbsp;<a class="local" href="../dates/2612.01783_TaskLevelVerify.pdf">📥 本地PDF</a>
+    </div>
+    <!-- 2612 2612.01084 VeriPower -->
+    <div class="abs-card">
+      <div class="src"><span class="dot"></span>arXiv · cs.AR / cs.AI / cs.SE · 1 Dec 2026 · Ma, Haocheng, Chen, Guanyuan, Jin, Yier</div>
+      <h4>🌀 VeriPower: VeriPower: A Spiral Approach to Agentic Chip Design and Verification——VeriPower：面向智能体芯片设计与验证的螺旋式方法</h4>
+      <p>面向编码智能体（coding agent）的芯片前端开发方法，实现为通用智能体框架的插件。基于对芯片前端开发的形式化模型与分析，VeriPower 采用螺旋式流程：设计与检查在共享需求下跨迭代共同演进；领域专用技能指导设计、验证与 PPA（功耗/性能/面积）评估，用扎根于原始需求的早期检查反馈支撑设计精化，并通过诊断与变更影响评估引导修订；工作流引擎按制品依赖协调受影响工作，维护检查结论与当前制品的对应关系，支撑后续迭代与本轮交付的完成度判断。在三个任务上评测：Transformer 推理核 gateGPT、FlashAttention 核 FSA、Coral-NPU 处理器子系统——使用 VeriPower 时编码智能体在两项任务上完整通过验收，单独运行时为零；Coral-NPU 上两者均未完整通过，但 VeriPower 下通过 19 项独立功能检查中的 12 项（单独为 6 项），代码已开放。属「AI Agent / 智能体前端设计与验证的螺旋式工作流」方向。</p>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+        <span class="tag">AI for EDA</span><span class="tag">AI Agent</span><span class="tag">智能体EDA</span><span class="tag">芯片前端</span><span class="tag">螺旋式开发</span><span class="tag">领域技能</span><span class="tag">PPA评估</span><span class="tag">验证闭环</span><span class="tag">制品依赖</span><span class="tag">cs.AR</span>
+      </div>
+      <a href="https://arxiv.org/abs/2612.01084" target="_blank">📄 arXiv</a>
+      &nbsp;<a class="local" href="../dates/2612.01084_VeriPower.pdf">📥 本地PDF</a>
+    </div>
+    <!-- 2612 2612.04389 MonteBianco -->
+    <div class="abs-card">
+      <div class="src"><span class="dot"></span>arXiv · cs.AR · 30 Nov 2026 · Davide, Schiavone Pasquale, Conti, Francesco, Rossi, Davide, Benini, Luca</div>
+      <h4>🏔️ MonteBianco: MonteBianco: an LLM pipeline to translate the Xiangshan CPU from Chisel to readable SystemVerilog——MonteBianco：用验证门控 LLM 流水线把香山 CPU 从 Chisel 翻译为可读 SystemVerilog</h4>
+      <p>香山等开源 RISC-V 核以 Chisel 编写，其 firtool 后端最终输出的 SystemVerilog 是展平、单态化的，难读难维护，也不适合硬件所有权。MonteBianco 用 Claude Code 构建验证门控的 LLM 流水线，把香山昆明湖（MinimalConfig，commit 8604d87ff）翻译为可读、可综合的 SV：724 个 Chisel 类与 1,842 个 FIRRTL 模块转为 695 个设计 SV 模块、30 个验证伴侣与 480 个 package（规模缩小 6.2 倍）；1,617 条无界时序等价检查（SEC）零失败。Cheshire 集成与 Spike lock-step RVA23 验证活动（表达式覆盖率 88.88%，7,600 对零分歧）确认翻译保真度，并发现设计中已存在的 55 个 bug。属「RTL 生成 / 生产级开源 CPU 的 Chisel→可读 SV LLM 翻译与 SEC 门控」方向。</p>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+        <span class="tag">AI for EDA</span><span class="tag">RTL生成</span><span class="tag">Chisel</span><span class="tag">SystemVerilog</span><span class="tag">LLM翻译</span><span class="tag">香山</span><span class="tag">RISC-V</span><span class="tag">SEC</span><span class="tag">验证门控</span><span class="tag">cs.AR</span>
+      </div>
+      <a href="https://arxiv.org/abs/2612.04389" target="_blank">📄 arXiv</a>
+      &nbsp;<a class="local" href="../dates/2612.04389_MonteBianco.pdf">📥 本地PDF</a>
+    </div>
   </div>
 </section>
 </body>

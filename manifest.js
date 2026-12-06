@@ -4,7 +4,7 @@
  */
 window.SITE_MANIFEST = {
   stats: {
-    papers: 465,
+    papers: 471,
     batches: 151,
     news: 257,
     lastUpdate: "2026-12-05"

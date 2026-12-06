@@ -7,9 +7,33 @@
 </head>
 <body>
 <section id="cat-physical">
-  <div class="section-title"><span class="icon">📐</span> 物理设计（114篇） <span class="line"></span></div>
+  <div class="section-title"><span class="icon">📐</span> 物理设计（116篇） <span class="line"></span></div>
   <p style="color:var(--muted);font-size:.85rem;margin-bottom:24px;">布局布线、PPA 优化、3D-IC、逻辑综合、布图规划、逆光刻</p>
   <div class="abstracts">
+    <!-- 2612 2612.03273 SynerPart -->
+    <div class="abs-card">
+      <span class="badge-new">NEW</span>
+      <div class="abs-title">🧩 SynerPart: SynerPart: System-Performance- and Physical-Design-Guided SoC Partitioning for 2.5D Integration——SynerPart：系统性能与物理设计联合引导的 2.5D 集成 SoC 分区</div>
+      <div class="abs-meta">arXiv:2612.03273 · cs.AR · 2 Dec 2026 · Huang, Jinhong, Song, Boxiang, Zhu, Chengkai, Zhao, Yiyang, Wu, Liangji, Tian, Xiao, Zhu, Keren, Fu, Rongliang</div>
+      <div class="abs-body">面向 2.5D 集成的闭环 SoC 分区框架，把物理规划与架构仿真纳入分区优化，联合决定 chiplet 数量与模块归属。关键是通过自动 RTL→gem5 映射识别跨 chiplet 通信，并依据宏-chiplet 共置把 die-to-die（D2D）延迟配置到相应一致链路，再由架构仿真评估各分区及其物理实现对负载执行时间的影响，打通物理设计与系统性能的闭环。为在昂贵评估下高效搜索，提出 CO-SIGNBO：基于标签不变的共同分配矩阵，在不同 chiplet 数量间复用评估同时保留各自特性。实验显示生成的 gem5 模型与 RTL 周期数相关性达 0.979；四个多芯片基准上相对既有 chiplet 框架，D2D 引发的周期开销几何平均降低 65.5–77.1%，估算生产成本降低 7.5–11.7%。属「物理设计 / 性能与物理协同的 2.5D Chiplet 分区」方向。</div>
+      <div class="abs-links">
+        <a href="https://arxiv.org/abs/2612.03273" target="_blank">📄 arXiv</a>
+        <a class="local" href="../dates/2612.03273_SynerPart.pdf">📥 本地PDF</a>
+<span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">AI for EDA</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">物理设计</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">2.5D集成</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">Chiplet分区</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">RTL-gem5映射</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">架构仿真</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">D2D延迟</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">贝叶斯优化</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">CO-SIGNBO</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">cs.AR</span>
+      </div>
+    </div>
+    <!-- 2612 2612.05220 DRCGraphAgents -->
+    <div class="abs-card">
+      <span class="badge-new">NEW</span>
+      <div class="abs-title">🕸️ DRCGraphAgents: Physics-Grounded Graph Agents for Coordinated DRC Closure——物理感知图智能体：面向协同 DRC 收敛的多智能体框架</div>
+      <div class="abs-meta">arXiv:2612.05220 · cs.AR · 3 Dec 2026 · Zeng, Zihao, Du, Xiaoyang, Liu, Haiyang, He, Qing, Ye, Yuyang</div>
+      <div class="abs-body">布线后残余 DRC 违规常跨越物理耦合区域，独立修复会通过几何、连接性与布线资源相互冲突；既有智能体 DRC 方法对跨区域依赖建模、协同动作选择与已验证修复经验复用支持有限。本文提出由三个图引导组件构成的多智能体框架：Graph State 构建智能体依赖图以捕捉物理耦合并界定协作范围；Graph Experience 从经验证的成功/失败修复中检索上下文知识；Graph Action 构建候选兼容图，在物理约束下选择可行的联合修复包，提交前执行全版图联合验证。Region Repair Engine 结合 LLM 符号规划与确定性几何执行，产出可由工具验证的修复。在 DAC26 DRC Benchmark 上实现 91.0% 的设计规则违规（DRV）削减且保持连通性，代码与数据已开放。属「物理设计 / 图建模驱动的多智能体 DRC 收敛」方向。</div>
+      <div class="abs-links">
+        <a href="https://arxiv.org/abs/2612.05220" target="_blank">📄 arXiv</a>
+        <a class="local" href="../dates/2612.05220_DRCGraphAgents.pdf">📥 本地PDF</a>
+<span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">AI for EDA</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">物理设计</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">DRC收敛</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">多智能体</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">图智能体</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">物理感知</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">区域修复</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">LLM规划</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">DAC26</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">cs.AR</span>
+      </div>
+    </div>
     <!-- 2611 2611.37032 PILOTAgent -->
     <div class="abs-card">
       <span class="badge-new">NEW</span>

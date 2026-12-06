@@ -7,9 +7,33 @@
 </head>
 <body>
 <section id="cat-verify">
-  <div class="section-title"><span class="icon">✅</span> 功能验证（62篇） <span class="line"></span></div>
+  <div class="section-title"><span class="icon">✅</span> 功能验证（64篇） <span class="line"></span></div>
   <p style="color:var(--muted);font-size:.85rem;margin-bottom:24px;">形式验证、UVM、断言生成、测试生成、覆盖率</p>
   <div class="abstracts">
+    <!-- 2612 2612.05161 InFormal -->
+    <div class="abs-card">
+      <span class="badge-new">NEW</span>
+      <div class="abs-title">🔎 InFormal: InFormal: An Open-Source Formal Verifier for SystemVerilog——InFormal：SystemVerilog 的开源形式化属性验证器与开放试验台</div>
+      <div class="abs-meta">arXiv:2612.05161 · cs.LO / cs.AR / cs.SE · 3 Dec 2026 · Kubavat, Mayur</div>
+      <div class="abs-body">商业 FPV 工具禁止公开引擎比较、隐藏网表变换并阻断自定义求解器集成；既有开源工具要么只读取位级模型而无 SystemVerilog 前端，要么依赖会静默猜测的综合前端。InFormal 是 Rust 编写的 Apache-2.0 形式化属性验证器：通过 svlang 把 IEEE 1800-2023 SystemVerilog 与 SVA 编译为字级 Btor2，在 JasperGold / VC Formal 风格 Tcl 8.6 shell、桌面工作台与审阅门控 MCP server 之后运行并行引擎组合。两条健全性规则约束流程：前端拒绝未建模结构而非猜测，配套显式两态/复位规则与 proven/cex/vacuous/not modeled 四态契约；预处理与位级求解置于可信计算基之外，每个自研 SAFE/UNSAFE 结论都在未预处理模型的新编码上复核，并检查冲突假设与不可达前件。基于 29-crate workspace 链接 svlang-sdk v1.0.0；固定基线下 svlang 通过 1,024/1,024 非仿真 sv-tests，严格降低 1,096/1,567（69.9%）开源 RTL 模块（含豁免 87.0%）；167 个设计的 936 条属性上读入 162 个（97.0%）、判定 782 条（SymbiYosys 467、EBMC 134），与 SymbiYosys 467/467（100%）一致、总体 599/602（99.5%）。属「功能验证 / 开源 SV 形式化验证器与可信引擎组合」方向。</div>
+      <div class="abs-links">
+        <a href="https://arxiv.org/abs/2612.05161" target="_blank">📄 arXiv</a>
+        <a class="local" href="../dates/2612.05161_InFormal.pdf">📥 本地PDF</a>
+<span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">AI for EDA</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">功能验证</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">形式化验证</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">FPV</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">SystemVerilog</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">SVA</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">Btor2</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">开源工具</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">MCP</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">cs.AR</span>
+      </div>
+    </div>
+    <!-- 2612 2612.01783 TaskLevelVerify -->
+    <div class="abs-card">
+      <span class="badge-new">NEW</span>
+      <div class="abs-title">🔓 TaskLevelVerify: Beyond Equivalence: Task-Level Verification Unlocks Architectural Optimizations by LLM Agents——超越等价：任务级验证解锁 LLM 智能体的架构优化空间</div>
+      <div class="abs-meta">arXiv:2612.01783 · cs.AR / cs.AI · 1 Dec 2026 · Arnold, Felix, Amaudruz, Ryan, Andri, Renzo, Cavigelli, Lukas</div>
+      <div class="abs-body">自动化 RTL 优化通常用逻辑等价验证：优化设计必须逐周期复现参考设计的 I/O 行为，从而锁定调度与访存模式。本文将验证契约放宽到任务级——只要求给定输入下输出数据正确，周期调度、访存顺序与内部架构均可自由改变。在从矩阵乘法到 RISC-V ALU 的六个基准上，LLM 优化智能体在两种表述下都改进了基线；以固定负载上的面积-运行时间积及其能量加权扩展为目标，等价约束优化最多降低 62%，任务级自由最多降低 82%。但胜出设计可能比基线更耗电：在出现该情况的矩阵乘法上，能量引导优化得到比基线少 28% 能耗且面积-运行时间积仍有竞争力的设计。进一步按数据搬运次数加权成本显示，搬运项上的指数成为加速器设计空间的调节旋钮，可把最优架构从单乘法器经操作数复用瓦片一路推向全缓冲并行阵列。属「功能验证 / 验证契约放宽驱动 LLM 架构优化」方向。</div>
+      <div class="abs-links">
+        <a href="https://arxiv.org/abs/2612.01783" target="_blank">📄 arXiv</a>
+        <a class="local" href="../dates/2612.01783_TaskLevelVerify.pdf">📥 本地PDF</a>
+<span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">AI for EDA</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">功能验证</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">任务级验证</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">LLM优化</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">RTL优化</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">等价检查</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">架构探索</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">能效优化</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">RISC-V</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">cs.AR</span>
+      </div>
+    </div>
     <!-- 2612 2612.05355 LeanHardware -->
     <div class="abs-card">
       <span class="badge-new">NEW</span>
