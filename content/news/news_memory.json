@@ -1,8 +1,29 @@
 {
   "lastUpdate": "2026-12-07",
   "cutoffDate": "2026-05-08",
-  "totalItems": 217,
+  "totalItems": 218,
   "items": [
+    {
+      "date": "2026-12-07",
+      "company": "安路科技 / 复旦大学",
+      "title": "🛠️ 安路科技开发工具链引入 AI：上线「安芯问」、推进 EDA Agent（MCP + Skills + 工具接口），复旦 Agentic ECO 35 设计 Fmax +22.30%",
+      "link": "https://www.anlogic.com/news/events/241.html",
+      "keywords": [
+        "安路科技",
+        "Anlogic",
+        "安芯问",
+        "EDA Agent",
+        "MCP",
+        "Skills",
+        "AI知识库",
+        "Agentic ECO",
+        "复旦大学",
+        "王志昂",
+        "物理设计",
+        "国产FPGA",
+        "2026-12-07"
+      ]
+    },
     {
       "date": "2026-12-07",
       "company": "Silvaco Group",
