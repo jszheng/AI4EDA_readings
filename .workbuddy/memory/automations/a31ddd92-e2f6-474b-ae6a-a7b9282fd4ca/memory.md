@@ -1,3 +1,15 @@
+# AI4EDA 新闻段自动化运行记录 — 2026-12-07
+
+## 2026-12-07 · 新闻段（scope=news，自动化触发，unattended）
+
+- 当日 date/latest 页已由论文段创建（2 论文卡）→ 各追加 2 新闻卡（共 4 卡），subtitle 更新；papers/index 跳转已指 12-07，无需重做。
+- 新增 2 条行业动态（URL HTTP 200 + 内容逐项比对 + 去重，非 arXiv/征稿）：① Silvaco 12-03 发布功率器件 EDA PowerVeris（GDSII/OASIS→die-level RDS(on)/栅阻/延迟图，SiC RDS(on) 误差 <5%、单次仿真 <2h、40× 开关速度案例 117% vs 实测 120%；官方 IR 403，采用 HTTP 200 内容一致的 wisevoter 12-07 报道页）；② 安路科技 12-07 官网披露 AEC 峰会工具链：AI 知识库助手「安芯问」+ EDA Agent（MCP/Skills/工具接口），复旦王志昂团队 Agentic ECO 35 设计 Fmax 几何均值 +22.30%（anlogic.com 200）。
+- 排除：WIR#167 404、Cadence AuraStack 社区博客 403、网易凌琳 ICCAD 稿 403、隼瞻科技融资镜像 404、中青在线行芯 τEDA 为 11-25 同事件、财联社晶合集成论坛为制造论坛非产品公告、Synopsys×NVIDIA 12-01 已收录。
+- 计数：manifest.news 257→259、dates[12-07].count 2→4；新闻页卡片 199→201、TOC 79→81；JSON totalItems 216→218、lastUpdate→12-07。180 天 cutoffDate 维持 2026-05-08（三套计数基线不一，本次仅追加）。
+- 提交：显式路径 git add（5 文件，无 git add .）→ 逐条增量 commit d5d0ca8 / 4e1f9de；首次 `git push origin/main` 报非仓库，改用 `git push origin main` 成功。已在 .workbuddy/automations/ai4eda/memory.md 顶部索引追加一行。联网正常，无幻觉。
+
+---
+
 # AI4EDA 新闻段自动化运行记录 — 2026-12-01
 
 ## 2026-12-01 · 新闻段（scope=news，自动化触发，unattended）
