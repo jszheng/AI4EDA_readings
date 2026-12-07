@@ -525,3 +525,7 @@
 ## 2026-11-27 执行摘要（论文段 scope=paper，高层记录）
 
 > 论文 +4：NEVA(2611.33346)、ClockGating(2611.29461)、HWRE-Bench(2611.30422)、NAMSI(2611.31986)。四篇均经 arxiv.org/abs 逐字核验标题/作者/摘要/分类/提交日期一致，PDF 由 arxiv.org/pdf 真实下载并校验 %PDF-1.7 头与 %%EOF（0.86–1.43MB 非占位，断点续传补全）。当日 date/latest 页已由新闻段创建（2 新闻卡）→ 各追加 4 论文卡（共 6 卡）；分类 analog 74→75/rtl 121→122/agent 56→57/physical 112→113；manifest.papers 453→457、batches 148→149、dates[11-27].count 2→6；papers/index 跳转已指 11-27 无需重做。显式路径 git add → commit/push origin/main。联网正常、无幻觉；详细索引见精简版 .workbuddy/automations/ai4eda/memory.md。
+
+## 2026-12-07 执行摘要（论文段 scope=paper，高层记录）
+
+> 论文 +2：AION(2612.07261，LLM 智能体扩展 IHP SG13G2 130nm PDK 标准单元库，确定性工具验证门控)、PINO-FeNAND(2612.07765，物理信息神经算子替代 TCAD 做 FeNAND 保持分析 + Verilog-A/SPICE)。两篇均经 arxiv.org/abs 逐字核验标题/作者/摘要/分类/提交日期一致，PDF 由 arxiv.org/pdf 真实下载并校验 %PDF-1.7 头与 %%EOF（800KB/276KB 非占位）；新建 12-07 date/latest 页（仅 2 论文卡）、papers/index 跳转改指 12-07；physical 116→117 / analog 76→77，manifest.papers 471→473、batches 151→152、dates[12-07].count=2、lastUpdate 12-07。逐篇增量提交 32a5dcd、d783dd1 均已 push origin/main；候选 2612.05197（建筑室内布局）排除，无幻觉。详细索引见精简版 .workbuddy/automations/ai4eda/memory.md。
