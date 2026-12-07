@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="../style.css" />
+  <script src="../toggle.js"></script>  <style>
+    .abstracts { display: flex; flex-direction: column; gap: 14px; margin-top: 4px; }
+    .abs-card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 18px 20px; position: relative; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,.06), 0 1px 2px rgba(0,0,0,.04); margin-bottom: 14px; transition: box-shadow .25s; }
+    .abs-card:hover { box-shadow: 0 4px 12px rgba(0,0,0,.08); }
+    .abs-card .src { font-size: .75rem; color: #94a3b8; margin-bottom: 5px; display: flex; align-items: center; gap: 6px; }
+    .abs-card .dot { width: 6px; height: 6px; border-radius: 50%; background: #0ea5e9; flex-shrink: 0; }
+    .abs-card h4 { font-size: .92rem; font-weight: 600; margin-bottom: 7px; line-height: 1.45; color: #1e293b; }
+    .abs-card p { font-size: .84rem; color: #334155; line-height: 1.6; margin-bottom: 10px; }
+    .abs-card a { color: #0ea5e9; text-decoration: none; font-size: .8rem; font-weight: 500; }
+    .abs-card a:hover { opacity: .75; }
+    .tag { display: inline-block; background: #f1f5f9; color: #475569; font-size: .7rem; padding: 2px 8px; border-radius: 4px; margin-right: 4px; }
+  </style>
+</head>
+<body>
+<header>
+  <h1>📅 2026-12-07 动态</h1>
+  <p class="subtitle">论文段：1 篇论文 · 经 arxiv.org/abs 逐篇核验标题/作者/摘要/分类/提交日期一致，PDF 来自 arxiv.org/pdf 真实下载并校验 %PDF 头与 %%EOF；行业动态由新闻段另行更新。</p>
+</header>
+<section>
+  <div class="abstracts">
+
+    <!-- 2612 2612.07261 AION -->
+    <div class="abs-card">
+      <div class="src"><span class="dot"></span>arXiv · cs.AR · 4 Dec 2026 · Quadri, Filippo, Schiavone, Davide, Mallasén, David, Atienza, David</div>
+      <h4>🧩 AION: The Model Draws, the Tools Decide: A Fully Open-Source, AI-Driven Extension of the 130nm IHP SG13G2 PDK——AION：用 AI 扩展 130nm IHP SG13G2 PDK 标准单元库的开源 RTL-to-GDS 流程</h4>
+      <p>LLM 智能体已能编写芯片设计流程中许多步骤的代码，但凡是要流片的设计都必须正确，无论模型如何自称完成。AION（AI-Optimized Netlist-to-Layout）研究「画新标准单元」这一此前必须由资深版图工程师完成的任务，提出完全开源的 RTL-to-GDS 流程：LLM 智能体为开放的 IHP SG13G2 130nm PDK 扩充由目标设计派生的标准单元。AION 把现有工具已解决得很好的步骤保持确定性，只在开放式搜索环节（画版图）使用模型：版图被建模为编程任务，智能体在「构造即正确」的原语之上编写 Python 生成器，而不是直接写原始 GDS；智能体永不获得信任——只允许改一个文件，版图必须由宿主机运行的 DRC、LVS 与可布线性检查接受，且只有优于被替换 PDK 单元的单元才入库。使用 Claude Opus 5.5 时，记录运行中每个单元首轮即通过验证，中位耗时 5.7 分钟、32k 输出 token（约 1.31 美元），而所试开放权重模型未产出任何干净单元。在 2026 年 9 月 Tiny Tapeout 流片的双精度 posit ALU 上，扩展库相对仅用 PDK 的基线把标准单元面积降低 8.37%、布线线长降低 11.50% 且签核干净；在 RISC-V 核与 SHA-256 核上面积分别降低 4.64% 与 4.68%、线长降低 5.25% 与 9.93%。属「物理设计 / LLM 智能体扩展标准单元库 + 确定性工具验证门控」方向。</p>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+        <span class="tag">AI for EDA</span><span class="tag">物理设计</span><span class="tag">标准单元库</span><span class="tag">RTL-to-GDS</span><span class="tag">LLM智能体</span><span class="tag">PDK扩展</span><span class="tag">版图生成</span><span class="tag">DRC/LVS</span><span class="tag">验证门控</span><span class="tag">IHP SG13G2</span><span class="tag">cs.AR</span>
+      </div>
+      <a href="https://arxiv.org/abs/2612.07261" target="_blank">📄 arXiv</a>
+      &nbsp;<a class="local" href="../dates/2612.07261_AION_PDK.pdf">📥 本地PDF</a>
+    </div>
+  </div>
+</section>
+</body>
+</html>

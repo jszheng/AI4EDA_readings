@@ -7,9 +7,21 @@
 </head>
 <body>
 <section id="cat-physical">
-  <div class="section-title"><span class="icon">📐</span> 物理设计（116篇） <span class="line"></span></div>
+  <div class="section-title"><span class="icon">📐</span> 物理设计（117篇） <span class="line"></span></div>
   <p style="color:var(--muted);font-size:.85rem;margin-bottom:24px;">布局布线、PPA 优化、3D-IC、逻辑综合、布图规划、逆光刻</p>
   <div class="abstracts">
+    <!-- 2612 2612.07261 AION -->
+    <div class="abs-card">
+      <span class="badge-new">NEW</span>
+      <div class="abs-title">🧩 AION: The Model Draws, the Tools Decide: A Fully Open-Source, AI-Driven Extension of the 130nm IHP SG13G2 PDK——AION：用 AI 扩展 130nm IHP SG13G2 PDK 标准单元库的开源 RTL-to-GDS 流程</div>
+      <div class="abs-meta">arXiv:2612.07261 · cs.AR · 4 Dec 2026 · Quadri, Filippo, Schiavone, Davide, Mallasén, David, Atienza, David</div>
+      <div class="abs-body">LLM 智能体编写芯片设计流程代码后，凡要流片的设计必须正确。AION 提出完全开源 RTL-to-GDS 流程，让 LLM 智能体为 IHP SG13G2 130nm PDK 扩充由目标设计派生的标准单元：现有工具解决得好的步骤保持确定性，只在开放式版图搜索环节使用模型；版图被建模为编程任务，智能体在构造即正确的原语上写 Python 生成器而非原始 GDS，且只允许改一个文件，必须由宿主机 DRC/LVS/可布线性检查门控，只有优于被替换 PDK 单元才入库。Claude Opus 5.5 下每个单元首轮即通过验证，中位 5.7 分钟/32k 输出 token（约 1.31 美元），所试开放权重模型未产出干净单元；2026 年 9 月 Tiny Tapeout 流片的双精度 posit ALU 上标准单元面积 -8.37%、布线线长 -11.50%，RISC-V/SHA-256 核面积 -4.64%/-4.68%、线长 -5.25%/-9.93%。属「物理设计 / LLM 智能体扩展标准单元库 + 确定性工具验证门控」方向。</div>
+      <div class="abs-links">
+        <a href="https://arxiv.org/abs/2612.07261" target="_blank">📄 arXiv</a>
+        <a class="local" href="../dates/2612.07261_AION_PDK.pdf">📥 本地PDF</a>
+        <span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">AI for EDA</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">物理设计</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">标准单元库</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">RTL-to-GDS</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">LLM智能体</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">PDK扩展</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">版图生成</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">DRC/LVS</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">验证门控</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">IHP SG13G2</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">cs.AR</span>
+      </div>
+    </div>
     <!-- 2612 2612.03273 SynerPart -->
     <div class="abs-card">
       <span class="badge-new">NEW</span>
