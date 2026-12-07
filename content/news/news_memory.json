@@ -1,8 +1,28 @@
 {
-  "lastUpdate": "2026-12-05",
+  "lastUpdate": "2026-12-07",
   "cutoffDate": "2026-05-08",
-  "totalItems": 216,
+  "totalItems": 217,
   "items": [
+    {
+      "date": "2026-12-07",
+      "company": "Silvaco Group",
+      "title": "⚡ Silvaco 发布功率器件 EDA 工具 PowerVeris：GDSII/OASIS 版图直出晶圆级性能图，SiC 导通电阻误差 <5%、单次版图仿真 <2 小时",
+      "link": "https://wisevoter.com/world/2026/12/07/silvaco-powerveris-power-device-design-launch",
+      "keywords": [
+        "Silvaco",
+        "PowerVeris",
+        "功率器件EDA",
+        "SiC",
+        "GaN",
+        "TCAD",
+        "GDSII",
+        "OASIS",
+        "晶圆级仿真",
+        "产品发布",
+        "2026-12-03",
+        "2026-12-07"
+      ]
+    },
     {
       "date": "2026-12-04",
       "company": "SemiEngineering / MIT / Synopsys / NVIDIA",
