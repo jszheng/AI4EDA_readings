@@ -1,8 +1,29 @@
 {
-  "lastUpdate": "2026-12-07",
+  "lastUpdate": "2026-12-08",
   "cutoffDate": "2026-05-08",
-  "totalItems": 218,
+  "totalItems": 219,
   "items": [
+    {
+      "date": "2026-12-08",
+      "company": "Cadence Design Systems",
+      "title": "🧠 Cadence 披露 Maestro 专用模型修芯片错误得分 83 vs 前沿模型 72（token 约 1/10），推出 Voltus InsightAI：签核前解决最高 95% EM/IR 违规、效率 2×",
+      "link": "https://wisevoter.com/world/2026/12/08/cadence-maestro-ai-chip-error-scores",
+      "keywords": [
+        "Cadence",
+        "Maestro",
+        "Voltus InsightAI",
+        "领域专用模型",
+        "强化学习",
+        "chip-error fixes",
+        "EM/IR",
+        "电迁移",
+        "IR压降",
+        "生成式AI",
+        "签核",
+        "产品发布",
+        "2026-12-08"
+      ]
+    },
     {
       "date": "2026-12-07",
       "company": "安路科技 / 复旦大学",
