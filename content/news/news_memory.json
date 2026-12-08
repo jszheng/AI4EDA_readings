@@ -1,8 +1,29 @@
 {
   "lastUpdate": "2026-12-08",
   "cutoffDate": "2026-05-08",
-  "totalItems": 219,
+  "totalItems": 220,
   "items": [
+    {
+      "date": "2026-12-08",
+      "company": "嘉立创科技 (JLC / EasyEDA Pro)",
+      "title": "🛠️ 嘉立创 EDA 专业版开放 CLI/API/MCP 与 .eprj3：AI 工具自然语言驱动建工程/选型/连线/DRC，启动百万奖池硬件开发生态赛",
+      "link": "https://finance.sina.com.cn/tech/roll/2026-12-08/doc-inkcmknf6727067.shtml",
+      "keywords": [
+        "嘉立创",
+        "JLC",
+        "EasyEDA Pro",
+        "嘉立创EDA",
+        "lceda-pro CLI",
+        "MCP",
+        "扩展API",
+        "eprj3",
+        "PCB EDA",
+        "AI Agent",
+        "DRC",
+        "工具生态",
+        "2026-12-08"
+      ]
+    },
     {
       "date": "2026-12-08",
       "company": "Cadence Design Systems",
