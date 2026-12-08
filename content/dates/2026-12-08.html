@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="../style.css" />
+  <script src="../toggle.js"></script>  <style>
+    .abstracts { display: flex; flex-direction: column; gap: 14px; margin-top: 4px; }
+    .abs-card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 18px 20px; position: relative; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,.06), 0 1px 2px rgba(0,0,0,.04); margin-bottom: 14px; transition: box-shadow .25s; }
+    .abs-card:hover { box-shadow: 0 4px 12px rgba(0,0,0,.08); }
+    .abs-card .src { font-size: .75rem; color: #94a3b8; margin-bottom: 5px; display: flex; align-items: center; gap: 6px; }
+    .abs-card .dot { width: 6px; height: 6px; border-radius: 50%; background: #0ea5e9; flex-shrink: 0; }
+    .abs-card h4 { font-size: .92rem; font-weight: 600; margin-bottom: 7px; line-height: 1.45; color: #1e293b; }
+    .abs-card p { font-size: .84rem; color: #334155; line-height: 1.6; margin-bottom: 10px; }
+    .abs-card a { color: #0ea5e9; text-decoration: none; font-size: .8rem; font-weight: 500; }
+    .abs-card a:hover { opacity: .75; }
+    .tag { display: inline-block; background: #f1f5f9; color: #475569; font-size: .7rem; padding: 2px 8px; border-radius: 4px; margin-right: 4px; }
+  </style>
+</head>
+<body>
+<header>
+  <h1>📅 2026-12-08 动态</h1>
+  <p class="subtitle">论文 1 篇 · 论文经 arxiv.org/abs 逐篇核验标题/作者/摘要/分类/提交日期一致，PDF 来自 arxiv.org/pdf 真实下载并校验 %PDF 头与 %%EOF；行业动态由新闻段另行追加。</p>
+</header>
+<section>
+  <div class="abstracts">
+    <!-- 2612 2612.10971 -->
+    <div class="abs-card">
+      <div class="src"><span class="dot"></span>arXiv · cs.AI / cs.AR · 7 Dec 2026 · Che, Wenbin, Zhang, Hongce</div>
+      <h4>🧬 EvoSVA: Evolutionary SVA Generation via Skill Learning from Verification Trajectories——EvoSVA：从验证轨迹中学习技能并演化生成 SystemVerilog 断言</h4>
+      <p>断言验证（ABV）广泛用于验证硬件设计的预期行为，但编写高质量 SystemVerilog 断言（SVA）费时且要求掌握 RTL 语义、时序推理与形式验证。现有基于 LLM 的方法多依赖一次性生成或局部修复，产出的断言往往语法合法、可形式证明，却存在空洞、与设计联系薄弱或对覆盖率提升贡献很小的问题。EvoSVA 提出技能学习的多智能体框架，用于演化式 SVA 生成：把 RTL 规格分解为验证义务，生成多样化的候选断言集合，用语法检查、形式验证与覆盖率反馈评估，并在演化轮次中提升最有效的候选；同时把被提升、失败与未提升的轨迹提炼为可复用技能，指导后续生成。在多个真实设计上的实验显示，该方法取得较高的语法有效率与证明成功率，并获得广泛的验证覆盖率；代码已公开。属「功能验证 / 多智能体技能学习 + 覆盖率与形式验证反馈驱动的 SVA 演化生成」方向。</p>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+        <span class="tag">AI for EDA</span><span class="tag">功能验证</span><span class="tag">SVA生成</span><span class="tag">断言验证</span><span class="tag">多智能体</span><span class="tag">技能学习</span><span class="tag">覆盖率反馈</span><span class="tag">形式验证</span><span class="tag">cs.AI</span>
+      </div>
+      <a href="https://arxiv.org/abs/2612.10971" target="_blank">📄 arXiv</a>
+      &nbsp;<a class="local" href="../dates/2612.10971_EvoSVA.pdf">📥 本地PDF</a>
+    </div>
+  </div>
+</section>
+</body>
+</html>
