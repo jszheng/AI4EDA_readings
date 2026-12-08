@@ -7,9 +7,21 @@
 </head>
 <body>
 <section id="cat-physical">
-  <div class="section-title"><span class="icon">📐</span> 物理设计（117篇） <span class="line"></span></div>
+  <div class="section-title"><span class="icon">📐</span> 物理设计（118篇） <span class="line"></span></div>
   <p style="color:var(--muted);font-size:.85rem;margin-bottom:24px;">布局布线、PPA 优化、3D-IC、逻辑综合、布图规划、逆光刻</p>
   <div class="abstracts">
+    <!-- 2612 2612.09327 -->
+    <div class="abs-card">
+      <span class="badge-new">NEW</span>
+      <div class="abs-title">🌡️ ThermoAgent: Multimodal LLM-Guided 3D Floorplanning with Distilled Thermal Strategies——ThermoAgent：多模态 LLM 引导的 3D 布图规划与可复用热策略蒸馏</div>
+      <div class="abs-meta">arXiv:2612.09327 · cs.AR · 6 Dec 2026</div>
+      <div class="abs-body">热感知布图规划是缓解三维集成电路（3D IC）热点问题的关键步骤，垂直堆叠的管芯使散热尤为困难。现有方法把仿真温度场压缩为一个或几个标量，或用热代理模型替代仿真，因而移动决策看不到热点成因，搜索会把大量仿真浪费在无效移动上、陷入局部最优，且搜索经验无法复用。ThermoAgent 用多模态大语言模型（MLLM）引导热感知 3D 布图规划，以完整空间温度场决定每一步移动，包含三个组件：① 空间热观测——把对齐的版图、功耗与温度图及精确模块测量值提供给 MLLM；② 诊断引导的探索循环——MLLM 提出有针对性的移动，热仿真器逐条验证；③ 热策略蒸馏——把已验证的搜索结果转化为可复用的自然语言设计知识。在来自 7 种系统配置的 155 个 3D IC 设计上，ThermoAgent 在每种配置的热得分与峰值温度上均优于所有基线，仅用 30 次仿真（模拟退火 SA 需 300 次），端到端挂钟时间最高比 SA 快 9.2 倍。属「物理设计 / 多模态 LLM 利用完整温度场引导 3D 热感知布图规划 + 策略蒸馏复用」方向。</div>
+      <div class="abs-links">
+        <a href="https://arxiv.org/abs/2612.09327" target="_blank">📄 arXiv</a>
+        <a class="local" href="../dates/2612.09327_ThermoAgent.pdf">📥 本地PDF</a>
+<span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">AI for EDA</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">物理设计</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">3D IC</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">布图规划</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">多模态LLM</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">热感知</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">温度场</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">策略蒸馏</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">cs.AR</span>
+      </div>
+    </div>
     <!-- 2612 2612.07261 AION -->
     <div class="abs-card">
       <span class="badge-new">NEW</span>

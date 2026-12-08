@@ -19,7 +19,7 @@
 <body>
 <header>
   <h1>📅 2026-12-08 动态</h1>
-  <p class="subtitle">论文 1 篇 · 论文经 arxiv.org/abs 逐篇核验标题/作者/摘要/分类/提交日期一致，PDF 来自 arxiv.org/pdf 真实下载并校验 %PDF 头与 %%EOF；行业动态由新闻段另行追加。</p>
+  <p class="subtitle">论文 2 篇 · 论文经 arxiv.org/abs 逐篇核验标题/作者/摘要/分类/提交日期一致，PDF 来自 arxiv.org/pdf 真实下载并校验 %PDF 头与 %%EOF；行业动态由新闻段另行追加。</p>
 </header>
 <section>
   <div class="abstracts">
@@ -33,6 +33,17 @@
       </div>
       <a href="https://arxiv.org/abs/2612.10971" target="_blank">📄 arXiv</a>
       &nbsp;<a class="local" href="../dates/2612.10971_EvoSVA.pdf">📥 本地PDF</a>
+    </div>
+    <!-- 2612 2612.09327 -->
+    <div class="abs-card">
+      <div class="src"><span class="dot"></span>arXiv · cs.AR · 6 Dec 2026 · Lu, Yao, Liu, Shang, Zhang, Qijun, Li, Wenkai, Li, Bing, Huang, Darong, Xie, Zhiyao</div>
+      <h4>🌡️ ThermoAgent: Multimodal LLM-Guided 3D Floorplanning with Distilled Thermal Strategies——ThermoAgent：多模态 LLM 引导的 3D 布图规划与可复用热策略蒸馏</h4>
+      <p>热感知布图规划是缓解三维集成电路（3D IC）热点问题的关键步骤，垂直堆叠的管芯使散热尤为困难。现有方法把仿真温度场压缩为一个或几个标量，或用热代理模型替代仿真，因而移动决策看不到热点成因，搜索会把大量仿真浪费在无效移动上、陷入局部最优，且搜索经验无法复用。ThermoAgent 用多模态大语言模型（MLLM）引导热感知 3D 布图规划，以完整空间温度场决定每一步移动，包含三个组件：① 空间热观测——把对齐的版图、功耗与温度图及精确模块测量值提供给 MLLM；② 诊断引导的探索循环——MLLM 提出有针对性的移动，热仿真器逐条验证；③ 热策略蒸馏——把已验证的搜索结果转化为可复用的自然语言设计知识。在来自 7 种系统配置的 155 个 3D IC 设计上，ThermoAgent 在每种配置的热得分与峰值温度上均优于所有基线，仅用 30 次仿真（模拟退火 SA 需 300 次），端到端挂钟时间最高比 SA 快 9.2 倍。属「物理设计 / 多模态 LLM 利用完整温度场引导 3D 热感知布图规划 + 策略蒸馏复用」方向。</p>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+        <span class="tag">AI for EDA</span><span class="tag">物理设计</span><span class="tag">3D IC</span><span class="tag">布图规划</span><span class="tag">多模态LLM</span><span class="tag">热感知</span><span class="tag">温度场</span><span class="tag">策略蒸馏</span><span class="tag">cs.AR</span>
+      </div>
+      <a href="https://arxiv.org/abs/2612.09327" target="_blank">📄 arXiv</a>
+      &nbsp;<a class="local" href="../dates/2612.09327_ThermoAgent.pdf">📥 本地PDF</a>
     </div>
   </div>
 </section>
