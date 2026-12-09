@@ -1,8 +1,28 @@
 {
-  "lastUpdate": "2026-12-08",
+  "lastUpdate": "2026-12-09",
   "cutoffDate": "2026-05-08",
-  "totalItems": 220,
+  "totalItems": 221,
   "items": [
+    {
+      "date": "2026-12-09",
+      "company": "Synopsys (新思科技)",
+      "title": "📈 新思科技 FY2026 Q4 财报：营收 $26.12 亿创纪录、全年 $97.74 亿（+39%），积压订单约 $140 亿创新高（环比 +$30 亿），AI 驱动设计与仿真需求",
+      "link": "https://news.synopsys.com/2026-12-08-Synopsys-Posts-Financial-Results-for-Fourth-Quarter-and-Fiscal-Year-2026",
+      "keywords": [
+        "Synopsys",
+        "新思科技",
+        "SNPS",
+        "FY2026",
+        "Q4财报",
+        "营收",
+        "backlog",
+        "积压订单",
+        "Ansys",
+        "AI芯片设计",
+        "EDA产业",
+        "2026-12-09"
+      ]
+    },
     {
       "date": "2026-12-08",
       "company": "嘉立创科技 (JLC / EasyEDA Pro)",
