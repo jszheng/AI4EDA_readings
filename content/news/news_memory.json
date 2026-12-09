@@ -1,8 +1,30 @@
 {
   "lastUpdate": "2026-12-09",
   "cutoffDate": "2026-05-08",
-  "totalItems": 221,
+  "totalItems": 222,
   "items": [
+    {
+      "date": "2026-12-09",
+      "company": "Cognichip / Macnica (マクニカ) Altima Company",
+      "title": "🤝 Cognichip×Macnica 日本总代理协议（12-08 官方）：ACI Enterprise 在日独家销售，Altima 提供日语 PoC/部署选型/培训，40+ 客户项目、SOC 2 Type II",
+      "link": "https://www.macnica.co.jp/public-relations/news/2026/150890/",
+      "keywords": [
+        "Cognichip",
+        "Macnica",
+        "マクニカ",
+        "Altima",
+        "ACI Enterprise",
+        "日本総代理店契約",
+        "日本市场",
+        "AI芯片设计",
+        "RTL",
+        "验证自动化",
+        "PPA",
+        "SOC 2",
+        "2026-12-08",
+        "2026-12-09"
+      ]
+    },
     {
       "date": "2026-12-09",
       "company": "Synopsys (新思科技)",
