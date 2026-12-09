@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="../style.css" />
+  <script src="../toggle.js"></script>  <style>
+    .abstracts { display: flex; flex-direction: column; gap: 14px; margin-top: 4px; }
+    .abs-card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 18px 20px; position: relative; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,.06), 0 1px 2px rgba(0,0,0,.04); margin-bottom: 14px; transition: box-shadow .25s; }
+    .abs-card:hover { box-shadow: 0 4px 12px rgba(0,0,0,.08); }
+    .abs-card .src { font-size: .75rem; color: #94a3b8; margin-bottom: 5px; display: flex; align-items: center; gap: 6px; }
+    .abs-card .dot { width: 6px; height: 6px; border-radius: 50%; background: #0ea5e9; flex-shrink: 0; }
+    .abs-card h4 { font-size: .92rem; font-weight: 600; margin-bottom: 7px; line-height: 1.45; color: #1e293b; }
+    .abs-card p { font-size: .84rem; color: #334155; line-height: 1.6; margin-bottom: 10px; }
+    .abs-card a { color: #0ea5e9; text-decoration: none; font-size: .8rem; font-weight: 500; }
+    .abs-card a:hover { opacity: .75; }
+    .tag { display: inline-block; background: #f1f5f9; color: #475569; font-size: .7rem; padding: 2px 8px; border-radius: 4px; margin-right: 4px; }
+  </style>
+</head>
+<body>
+<header>
+  <h1>📅 2026-12-09 动态</h1>
+  <p class="subtitle">论文 1 篇 · 行业动态 0 条 · 论文经 arxiv.org/abs 逐篇核验标题/作者/摘要/分类/提交日期一致，PDF 来自 arxiv.org/pdf 真实下载并校验 %PDF 头与 %%EOF。</p>
+</header>
+<section>
+  <div class="abstracts">
+    <!-- PAPER:2612.11070 -->
+    <div class="abs-card">
+      <div class="src"><span class="dot"></span>arXiv · cs.CR · 7 Dec 2026 · Iman, Mohammad Reza Heidari, Carrasco, Oscar Francisco Lopez, Di Natale, Giorgio</div>
+      <h4>🔐 ReFuzzRTL: Fuzzing RISC-V RTL with Reinforcement Learning and Mined Assertions——ReFuzzRTL：强化学习驱动的 RISC-V RTL 模糊测试与挖掘断言过滤</h4>
+      <p>随机测试难以系统性覆盖处理器设计的关键角点，形式化验证受可扩展性限制且需大量人工；已有机器学习引导的验证又受制于缺乏高质量断言数据集与智能激励生成策略。ReFuzzRTL 提出基于强化学习的 RTL 模糊测试框架，把智能变异选择与自适应断言处理/验证结合：① 多臂老虎机变异引擎（UCB1、ε-greedy）动态优化激励生成；② 系统化的断言故障标记与过滤流程，识别可能不可靠的挖掘断言，在模糊测试中提供属性级互补验证。在 Boom、Rocket、CVA6 三种 RISC-V 处理器架构上，覆盖率与差异失配检测效率均获提升，并成功检出全部 9 个注入的硬件木马；同时以自动报告与标准化数据集构建开放的 ML 辅助验证研究平台。属「功能验证 / 强化学习变异选择 + 挖掘断言可信度过滤的 RTL 模糊测试」方向。</p>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+        <span class="tag">AI for EDA</span><span class="tag">功能验证</span><span class="tag">RTL模糊测试</span><span class="tag">强化学习</span><span class="tag">多臂老虎机</span><span class="tag">断言挖掘</span><span class="tag">硬件木马</span><span class="tag">RISC-V</span><span class="tag">cs.CR</span>
+      </div>
+      <a href="https://arxiv.org/abs/2612.11070" target="_blank">📄 arXiv</a>
+      &nbsp;<a class="local" href="../dates/2612.11070_ReFuzzRTL.pdf">📥 本地PDF</a>
+    </div>
+
+  </div>
+</section>
+</body>
+</html>
