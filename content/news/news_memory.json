@@ -1,8 +1,27 @@
 {
   "lastUpdate": "2026-12-10",
   "cutoffDate": "2026-05-08",
-  "totalItems": 223,
+  "totalItems": 224,
   "items": [
+    {
+      "date": "2026-12-10",
+      "company": "Gaonchips / Nable / NVIDIA",
+      "title": "🤖 Gaonchips×Nable 闭网部署芯片设计 AI 智能体：验证/调试/报告一周→1 小时，EDA 工具执行 + 工程师复核",
+      "link": "https://www.thelec.net/news/articleView.html?idxno=16263",
+      "keywords": [
+        "Gaonchips",
+        "Nable",
+        "NVIDIA GPU",
+        "AI智能体",
+        "EDA",
+        "验证",
+        "调试",
+        "闭网部署",
+        "人机复核",
+        "ASIC",
+        "2026-12-10"
+      ]
+    },
     {
       "date": "2026-12-10",
       "company": "LongCore AI（上海龙恪恪信息科技有限公司）",
