@@ -1,8 +1,29 @@
 {
-  "lastUpdate": "2026-12-09",
+  "lastUpdate": "2026-12-10",
   "cutoffDate": "2026-05-08",
-  "totalItems": 222,
+  "totalItems": 223,
   "items": [
+    {
+      "date": "2026-12-10",
+      "company": "LongCore AI（上海龙恪恪信息科技有限公司）",
+      "title": "💰 LongCore AI 完成天使轮融资（梅花创投领投）：架构/前端/后端/模拟四大芯片设计 Agent 集群 + NPU/GPU IP 研发",
+      "link": "https://www.zhitongcaijing.com/content/detail/1536016.html",
+      "keywords": [
+        "LongCore AI",
+        "龙恪恪",
+        "天使轮",
+        "梅花创投",
+        "芯片设计Agent",
+        "EDA智能体",
+        "RTL生成",
+        "功能验证",
+        "物理实现",
+        "模拟设计",
+        "NPU",
+        "GPU IP",
+        "2026-12-10"
+      ]
+    },
     {
       "date": "2026-12-09",
       "company": "Cognichip / Macnica (マクニカ) Altima Company",
