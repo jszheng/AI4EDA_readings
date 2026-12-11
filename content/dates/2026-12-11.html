@@ -19,10 +19,22 @@
 <body>
 <header>
   <h1>📅 2026-12-11 动态</h1>
-  <p class="subtitle">论文 1 篇 · 行业动态待新闻段更新 · 论文经 arxiv.org/abs 逐篇核验标题/作者/摘要/分类/提交日期一致，PDF 来自 arxiv.org/pdf 真实下载并校验 %PDF 头。</p>
+  <p class="subtitle">论文 2 篇 · 行业动态待新闻段更新 · 论文经 arxiv.org/abs 逐篇核验标题/作者/摘要/分类/提交日期一致，PDF 来自 arxiv.org/pdf 真实下载并校验 %PDF 头与 %%EOF。</p>
 </header>
 <section>
   <div class="abstracts">
+    <!-- PAPER:2612.17179 -->
+    <div class="abs-card">
+      <div class="src"><span class="dot"></span>arXiv · cs.AR / cs.AI / cs.LG · 10 Dec 2026 · Gutierrez-Gomez, Cristian, Ayguade, Arnau, Homs, Bernat, Parisi, Emanuele, Ghorab, Razine Moundir, Kestor, Gokcen, Moreto, Miquel, Garcia-Gasulla, Dario · DATE 2027</div>
+      <h4>✅ From Coverage to Checking: A Post-Training Recipe for SystemVerilog Testbench Stimulus and Checking——从覆盖率到功能检查：SystemVerilog Testbench 激励生成与检查的后训练配方（DATE 2027）</h4>
+      <p>设计验证是硬件开发的核心，测试充分性与覆盖率收敛仍是关键挑战。已有面向 LLM 验证的后训练方法把 testbench 生成主要当作「激励生成」任务、以覆盖率为优化目标，功能检查基本被忽视：激励可用 golden 设计与覆盖率监督，功能检查却还需要大量故障设计变体来区分正确与错误行为——每个 testbench 都要对多个变体评估，带来扩展难题。本文以编程方式生成隐藏的门级网表突变群体，在此基础上提出端到端后训练配方 CheckmateRTL：把教师蒸馏与可验证奖励强化学习（RLVR）结合，在语法、激励与检查三类目标上定义六个可验证奖励。应用于 9B 与 27B 模型的 CVDP 非智能体任务，27B 模型超过 GLM-5.2-FP8（753B）与 Kimi-K2.5（1T）；尽管只做非智能体训练，仍能迁移到 CVDP Heavy Agentic。最大增益在功能检查：27B 模型在非智能体 CVDP cid013 上 pass@1 达 36.2%，领先前沿与 RTL 专用基线 12.8 个百分点。全流程仅用开源工具，并公开基准移植、数据集与训练模型。属「功能验证 / 网表突变监督 + 六奖励 RLVR 驱动的 Testbench 激励与功能检查联合训练」方向。</p>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+        <span class="tag">AI for EDA</span><span class="tag">功能验证</span><span class="tag">SystemVerilog</span><span class="tag">Testbench生成</span><span class="tag">功能检查</span><span class="tag">CheckmateRTL</span><span class="tag">网表突变</span><span class="tag">RLVR</span><span class="tag">教师蒸馏</span><span class="tag">CVDP</span><span class="tag">DATE 2027</span><span class="tag">cs.AR</span>
+      </div>
+      <a href="https://arxiv.org/abs/2612.17179" target="_blank">📄 arXiv</a>
+      &nbsp;<a class="local" href="../dates/2612.17179_CheckmateRTL.pdf">📥 本地PDF</a>
+    </div>
+
     <!-- PAPER:2612.17157 -->
     <div class="abs-card">
       <div class="src"><span class="dot"></span>arXiv · cs.AR · 10 Dec 2026 · Pagliarini, Samuel, Martins, Mayler</div>
