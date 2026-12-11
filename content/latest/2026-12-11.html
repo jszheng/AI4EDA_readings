@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="../style.css" />
+  <script src="../toggle.js"></script>  <style>
+    .abstracts { display: flex; flex-direction: column; gap: 14px; margin-top: 4px; }
+    .abs-card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 18px 20px; position: relative; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,.06), 0 1px 2px rgba(0,0,0,.04); margin-bottom: 14px; transition: box-shadow .25s; }
+    .abs-card:hover { box-shadow: 0 4px 12px rgba(0,0,0,.08); }
+    .abs-card .src { font-size: .75rem; color: #94a3b8; margin-bottom: 5px; display: flex; align-items: center; gap: 6px; }
+    .abs-card .dot { width: 6px; height: 6px; border-radius: 50%; background: #0ea5e9; flex-shrink: 0; }
+    .abs-card h4 { font-size: .92rem; font-weight: 600; margin-bottom: 7px; line-height: 1.45; color: #1e293b; }
+    .abs-card p { font-size: .84rem; color: #334155; line-height: 1.6; margin-bottom: 10px; }
+    .abs-card a { color: #0ea5e9; text-decoration: none; font-size: .8rem; font-weight: 500; }
+    .abs-card a:hover { opacity: .75; }
+    .tag { display: inline-block; background: #f1f5f9; color: #475569; font-size: .7rem; padding: 2px 8px; border-radius: 4px; margin-right: 4px; }
+  </style>
+</head>
+<body>
+<header>
+  <h1>📅 2026-12-11 动态</h1>
+  <p class="subtitle">论文 1 篇 · 行业动态待新闻段更新 · 论文经 arxiv.org/abs 逐篇核验标题/作者/摘要/分类/提交日期一致，PDF 来自 arxiv.org/pdf 真实下载并校验 %PDF 头。</p>
+</header>
+<section>
+  <div class="abstracts">
+    <!-- PAPER:2612.17157 -->
+    <div class="abs-card">
+      <div class="src"><span class="dot"></span>arXiv · cs.AR · 10 Dec 2026 · Pagliarini, Samuel, Martins, Mayler</div>
+      <h4>⚡ Do LLMs 'Speak' RTL? A Report on RTL Interpretation and Logic Synthesis Reasoning——LLM 真的「懂」RTL 吗：RTL 语义理解与逻辑综合推理能力评测</h4>
+      <p>LLM 已能生成令人印象深刻的 RTL 设计，并渗透芯片设计各环节（前端 RTL/Testbench 生成到后端 DRC 清理），但「会写 RTL」不等于理解 RTL 表示什么、以及经过逻辑综合后变成什么。本文针对 LLM 如何理解 RTL 结构这一空白，让四个不同能力层级的前沿模型在 10 个针对性反例与 8 个精选密码学核上，推理四类与综合密切相关的属性：触发器推断、时钟门控、翻转传播与复位风格，并把每个答案与 Cadence Genus 的真值逐一比对。核心发现是 LLM 并不原生「说 RTL」：对直观代码，模型与 Genus 高度一致；对语义依赖综合过程的代码，多数模型失效——GPT-5.6 Sol 在 10 个反例中 6 个与 Genus 完全一致，另外三个模型仅达到基线水平；在 2048 位 RSA 核上，四个模型中有三个把触发器数量高估 11 倍以上。所有提示、反例、精选设计与结果均已开源。属「RTL 生成 / 综合语义理解与反例驱动的 LLM RTL 推理实证评估」方向，为依赖 LLM 做 RTL 改写、优化与验证的工具划出能力边界。</p>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+        <span class="tag">AI for EDA</span><span class="tag">RTL理解</span><span class="tag">逻辑综合</span><span class="tag">Cadence Genus</span><span class="tag">触发器推断</span><span class="tag">时钟门控</span><span class="tag">翻转传播</span><span class="tag">复位风格</span><span class="tag">反例评测</span><span class="tag">密码学核</span><span class="tag">cs.AR</span>
+      </div>
+      <a href="https://arxiv.org/abs/2612.17157" target="_blank">📄 arXiv</a>
+      &nbsp;<a class="local" href="../dates/2612.17157_RTLUnderstanding.pdf">📥 本地PDF</a>
+    </div>
+
+  </div>
+</section>
+</body>
+</html>
