@@ -3,6 +3,9 @@
 自动化脚本：ai4eda 每日文献 & 新闻搜索
 运行节奏：工作日 05:00 (GMT+8)
 
+## 2026-12-11 执行摘要（scope=paper）
+> **结果状态**：✅ 论文 +2（2612.17157 RTLUnderstanding / 2612.17179 CheckmateRTL）经逐篇 abs 逐字核验 + 真实 PDF 校验，已增量 commit d5b67a4、1e9911e 并 push origin/main；OptiLean(2612.16515) 因 PDF 下载不完整跳过。详细一行索引见 `.workbuddy/automations/ai4eda/memory.md`。
+
 ## 2026-12-10 执行摘要（scope=paper，跨会话续跑）
 > **结果状态**：✅ 论文 +3 已全部 commit/push（GENIE / AssertLLM-Agent / GNNNetlistRE；逐篇 abs 核验 + 真实 PDF 校验）；第 4 篇因 PDF 下载超时跳过，未占位。详细一行索引见 `.workbuddy/automations/ai4eda/memory.md`。
 
