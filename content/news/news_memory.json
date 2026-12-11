@@ -1,8 +1,32 @@
 {
-  "lastUpdate": "2026-12-10",
+  "lastUpdate": "2026-12-11",
   "cutoffDate": "2026-05-08",
-  "totalItems": 224,
+  "totalItems": 225,
   "items": [
+    {
+      "date": "2026-12-11",
+      "company": "Synopsys / Ansys",
+      "title": "🧪 Synopsys 发布下一代 TCAD 平台 Sentaurus II：Ansys 多物理场 + 物理 AI 代理模型 + 智能体工作流，设计空间探索 100×、出结果 10×",
+      "link": "https://news.synopsys.com/2026-12-10-Synopsys-Announces-Next-Generation-TCAD-Platform-to-Advance-Semiconductor-R-D-and-Manufacturing",
+      "keywords": [
+        "Synopsys",
+        "Sentaurus II",
+        "TCAD",
+        "Ansys",
+        "多物理场",
+        "物理AI",
+        "代理模型",
+        "智能体工作流",
+        "Autopilot",
+        "GPU加速",
+        "HBM",
+        "3D堆叠",
+        "Atomera",
+        "GlobalFoundries",
+        "Samsung",
+        "2026-12-11"
+      ]
+    },
     {
       "date": "2026-12-10",
       "company": "Gaonchips / Nable / NVIDIA",
