@@ -1,8 +1,30 @@
 {
-  "lastUpdate": "2026-12-11",
+  "lastUpdate": "2026-12-14",
   "cutoffDate": "2026-05-08",
-  "totalItems": 226,
+  "totalItems": 227,
   "items": [
+    {
+      "date": "2026-12-14",
+      "company": "合见工软 / 财经网",
+      "title": "🤖 合见工软 UDA 3.0 推出「数字员工小组·Agent Manager」：Router/Worker 多智能体调度 + EDA 工具闭环，11 个 Agent 跑通 16 位 CPU 核",
+      "link": "https://tech.caijing.com.cn/20261214/5197023.shtml",
+      "keywords": [
+        "合见工软",
+        "UDA 3.0",
+        "UniVista Design Agent",
+        "Agent Manager",
+        "数字员工小组",
+        "多智能体",
+        "Router",
+        "Worker",
+        "UniVista Verification GOAT",
+        "Agentic UVS",
+        "Agentic UVD",
+        "RTL生成",
+        "验证",
+        "2026-12-14"
+      ]
+    },
     {
       "date": "2026-12-11",
       "company": "SemiEngineering / Advantest / Rapidus / Siemens",
