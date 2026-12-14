@@ -3,6 +3,9 @@
 自动化脚本：ai4eda 每日文献 & 新闻搜索
 运行节奏：工作日 05:00 (GMT+8)
 
+## 2026-12-14 执行摘要（scope=paper）
+> **结果状态**：✅ 论文 +4（2612.18509 QualityAssertions / 2612.15841 VeriTune / 2612.16515 OptiLean / 2612.14358 CoverageSoundness）经逐篇 abs 逐字核验 + 真实 PDF 校验，已增量 commit e3843e4、ba9e6dc、71dfdfa、4c8d905 + manifest 修正 d3fa4e1 并 push origin/main；候选 Axilicon(2612.18767) 因无 AI 方法排除。详细一行索引见 `.workbuddy/automations/ai4eda/memory.md`。
+
 ## 2026-12-11 执行摘要（scope=paper）
 > **结果状态**：✅ 论文 +2（2612.17157 RTLUnderstanding / 2612.17179 CheckmateRTL）经逐篇 abs 逐字核验 + 真实 PDF 校验，已增量 commit d5b67a4、1e9911e 并 push origin/main；OptiLean(2612.16515) 因 PDF 下载不完整跳过。详细一行索引见 `.workbuddy/automations/ai4eda/memory.md`。
 
