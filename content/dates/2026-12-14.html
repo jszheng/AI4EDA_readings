@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="../style.css" />
+  <script src="../toggle.js"></script>  <style>
+    .abstracts { display: flex; flex-direction: column; gap: 14px; margin-top: 4px; }
+    .abs-card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 18px 20px; position: relative; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,.06), 0 1px 2px rgba(0,0,0,.04); margin-bottom: 14px; transition: box-shadow .25s; }
+    .abs-card:hover { box-shadow: 0 4px 12px rgba(0,0,0,.08); }
+    .abs-card .src { font-size: .75rem; color: #94a3b8; margin-bottom: 5px; display: flex; align-items: center; gap: 6px; }
+    .abs-card .dot { width: 6px; height: 6px; border-radius: 50%; background: #0ea5e9; flex-shrink: 0; }
+    .abs-card h4 { font-size: .92rem; font-weight: 600; margin-bottom: 7px; line-height: 1.45; color: #1e293b; }
+    .abs-card p { font-size: .84rem; color: #334155; line-height: 1.6; margin-bottom: 10px; }
+    .abs-card a { color: #0ea5e9; text-decoration: none; font-size: .8rem; font-weight: 500; }
+    .abs-card a:hover { opacity: .75; }
+    .tag { display: inline-block; background: #f1f5f9; color: #475569; font-size: .7rem; padding: 2px 8px; border-radius: 4px; margin-right: 4px; }
+  </style>
+</head>
+<body>
+<header>
+  <h1>📅 2026-12-14 动态</h1>
+  <p class="subtitle">论文 1 篇 · 论文经 arxiv.org/abs 逐篇核验标题/作者/摘要/分类/提交日期一致，PDF 来自 arxiv.org/pdf 真实下载并校验 %PDF 头与 %%EOF。</p>
+</header>
+<section>
+  <div class="abstracts">
+    <!-- PAPER:2612.18509 -->
+    <div class="abs-card">
+      <div class="src"><span class="dot"></span>arXiv · cs.AR · 11 Dec 2026 · Krishnamurthy, Ramesh, Chitnis, Danial, Prodromakis, Themis</div>
+      <h4>✅ Quality-Aware Formal Verification of LLM-Generated RTL Assertions——LLM 生成 RTL 断言的质量感知形式验证</h4>
+      <p>LLM 能在数秒内为 RTL 设计起草断言，但形式检查通过并不能说明断言是否充分捕获了预期设计行为。本文提出为 LLM 生成断言建立信任的三组件框架：变异测试暴露断言覆盖缺口并指导精化；RTL 结构信息给出早期求解器推荐；检查失败时由 LLM 起草失败轨迹的解释，工程师再对照证据逐项核验其主张。在 SPI 控制器上，两轮 harness 修订把有效变异杀死率从 66.7% 提升到 88.9%，追加的变异还暴露出一处设计—规格不一致；在 13 个设计中，9 个在各自变异活动下达到 85% 目标；幸存者诊断可区分 harness 缺陷与变异集/验证条件的局限；求解器选择带来超过 50 倍的运行时间差异。属「功能验证 / 变异测试 + 求解器推荐 + 失败轨迹解释的 LLM 断言质量闭环」方向。</p>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+        <span class="tag">AI for EDA</span><span class="tag">功能验证</span><span class="tag">形式验证</span><span class="tag">LLM生成断言</span><span class="tag">变异测试</span><span class="tag">求解器选择</span><span class="tag">失败轨迹解释</span><span class="tag">SPI控制器</span><span class="tag">cs.AR</span>
+      </div>
+      <a href="https://arxiv.org/abs/2612.18509" target="_blank">📄 arXiv</a>
+      &nbsp;<a class="local" href="2612.18509_QualityAssertions.pdf">📥 本地PDF</a>
+    </div>
+
+  </div>
+</section>
+</body>
+</html>
