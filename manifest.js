@@ -12,6 +12,7 @@ window.SITE_MANIFEST = {
 
   /* 侧边栏「按日期」视图 */
   latest: [
+    { date: "2026-12-14", title: "🔥 12-14 最新",  file: "content/latest/2026-12-14.html" },
     { date: "2026-12-11", title: "🔥 12-11 最新",  file: "content/latest/2026-12-11.html" },
     { date: "2026-12-10", title: "🔥 12-10 最新",  file: "content/latest/2026-12-10.html" },
     { date: "2026-12-09", title: "🔥 12-09 最新",  file: "content/latest/2026-12-09.html" },
@@ -158,6 +159,7 @@ window.SITE_MANIFEST = {
   ],
 
   dates: [
+    { date: "2026-12-14", title: "2026-12-14", count: 4, file: "content/dates/2026-12-14.html" },
     { date: "2026-12-11", title: "2026-12-11", count: 4, file: "content/dates/2026-12-11.html" },
     { date: "2026-12-10", title: "2026-12-10", count: 5, file: "content/dates/2026-12-10.html" },
     { date: "2026-12-09", title: "2026-12-09", count: 6, file: "content/dates/2026-12-09.html" },
