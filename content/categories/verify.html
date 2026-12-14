@@ -7,9 +7,22 @@
 </head>
 <body>
 <section id="cat-verify">
-  <div class="section-title"><span class="icon">✅</span> 功能验证（69篇） <span class="line"></span></div>
+  <div class="section-title"><span class="icon">✅</span> 功能验证（70篇） <span class="line"></span></div>
   <p style="color:var(--muted);font-size:.85rem;margin-bottom:24px;">形式验证、UVM、断言生成、测试生成、覆盖率</p>
   <div class="abstracts">
+    <!-- 2612 2612.14358 -->
+    <div class="abs-card">
+      <span class="badge-new">NEW</span>
+      <div class="abs-title">✅ What Does 100% Functional Coverage Guarantee? Measuring and Achieving Closure Soundness in RTL Verification——100% 功能覆盖率能保证什么：RTL 验证收敛可靠性的度量与达成</div>
+      <div class="abs-meta">arXiv:2612.14358 · cs.AR · 9 Dec 2026 · Mohan, Veni</div>
+      <div class="abs-body">覆盖率收敛是 RTL 验证的签核门，也日益成为 LLM 激励生成器优化的奖励；但 100% 覆盖率只说明每个 bin 都被命中，并不说明能保证暴露哪些 bug。本文定义 closure soundness：对每个故障，covergroup 都有一个揭示 bin，使任一合法测试都能暴露该故障。作者从决定硬件行为的映射推导 bin：固件 lowering 用户描述符时的寄存器级制度 compiler pullback，以及参数直达 RTL 时 2QBF robust-kill cubes 的 kill-region 分区（KRP）。在三个开源模块的 45 个去重非平凡突变体上，1D covergroup 对留出的 axi_addr 故障毫无保证；KRP 在两个模块分别保证 92.3–100.0% 与 85.7–100.0%（第三个 54.5–63.6%），同时划分合法空间；pinned covering arrays 保证每个故障但只覆盖 1.6–11.1%。在含 135 万配置与 750 个随机缺陷的合成 tiling 编译器 StridedTile-6L 上，机械 pullback 用 1.18 万 bin 保证 62.8% 的混合寄存器缺陷，而用户空间交叉最多 44.8%（3.06 万 bin）。工业模块上两个真实 bug 均为模式级，pullback bin 在 4.8 倍规模扩展下仅增长 1.008–1.21 倍。全部代码与数据已公开。属「功能验证 / 覆盖率收敛可靠性度量与 LLM 激励奖励的可信性基础」方向。</div>
+      <div class="abs-links">
+        <a href="https://arxiv.org/abs/2612.14358" target="_blank">📄 arXiv</a>
+        <a class="local" href="../dates/2612.14358_CoverageSoundness.pdf">📥 本地PDF</a>
+      </div>
+      <span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">AI for EDA</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">功能验证</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">覆盖率收敛</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">closure soundness</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">变异测试</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">KRP分区</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">2QBF</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">compiler pullback</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">数据开源</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">cs.AR</span>
+    </div>
+
     <!-- 2612 2612.18509 -->
     <div class="abs-card">
       <span class="badge-new">NEW</span>

@@ -19,7 +19,7 @@
 <body>
 <header>
   <h1>📅 2026-12-14 动态</h1>
-  <p class="subtitle">论文 3 篇 · 论文经 arxiv.org/abs 逐篇核验标题/作者/摘要/分类/提交日期一致，PDF 来自 arxiv.org/pdf 真实下载并校验 %PDF 头与 %%EOF。</p>
+  <p class="subtitle">论文 4 篇 · 论文经 arxiv.org/abs 逐篇核验标题/作者/摘要/分类/提交日期一致，PDF 来自 arxiv.org/pdf 真实下载并校验 %PDF 头与 %%EOF。</p>
 </header>
 <section>
   <div class="abstracts">
@@ -57,6 +57,18 @@
       </div>
       <a href="https://arxiv.org/abs/2612.16515" target="_blank">📄 arXiv</a>
       &nbsp;<a class="local" href="2612.16515_OptiLean.pdf">📥 本地PDF</a>
+    </div>
+
+    <!-- PAPER:2612.14358 -->
+    <div class="abs-card">
+      <div class="src"><span class="dot"></span>arXiv · cs.AR · 9 Dec 2026 · Mohan, Veni · 代码与数据开源</div>
+      <h4>✅ What Does 100% Functional Coverage Guarantee? Measuring and Achieving Closure Soundness in RTL Verification——100% 功能覆盖率能保证什么：RTL 验证收敛可靠性（closure soundness）的度量与达成</h4>
+      <p>覆盖率收敛是 RTL 验证的签核门，也日益成为 LLM 激励生成器优化的奖励；但 100% 覆盖率只说明每个 bin 都被命中，并不说明能保证暴露哪些 bug。本文定义 closure soundness：对每个故障，covergroup 都有一个揭示 bin，使任一合法测试都能暴露该故障。作者从决定硬件行为的映射推导 bin：固件 lowering 用户描述符时的寄存器级制度compiler pullback，以及参数直达 RTL 时 2QBF robust-kill cubes 的 kill-region 分区（KRP）。在三个开源模块的 45 个去重非平凡突变体上，1D covergroup 对留出的 axi_addr 故障毫无保证；KRP 在两个模块分别保证 92.3–100.0% 与 85.7–100.0%（第三个 54.5–63.6%），同时划分合法空间；pinned covering arrays 保证每个故障但只覆盖 1.6–11.1%。在含 135 万配置与 750 个随机缺陷的合成 tiling 编译器 StridedTile-6L 上，机械 pullback 用 1.18 万 bin 保证 62.8% 的混合寄存器缺陷，而用户空间交叉最多 44.8%（3.06 万 bin）。工业模块上两个真实 bug 均为模式级，pullback bin 在 4.8 倍规模扩展下仅增长 1.008–1.21 倍。全部代码与数据已公开。属「功能验证 / 覆盖率收敛可靠性度量与 LLM 激励奖励的可信性基础」方向。</p>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+        <span class="tag">AI for EDA</span><span class="tag">功能验证</span><span class="tag">覆盖率收敛</span><span class="tag">closure soundness</span><span class="tag">变异测试</span><span class="tag">KRP分区</span><span class="tag">2QBF</span><span class="tag">compiler pullback</span><span class="tag">数据开源</span><span class="tag">cs.AR</span>
+      </div>
+      <a href="https://arxiv.org/abs/2612.14358" target="_blank">📄 arXiv</a>
+      &nbsp;<a class="local" href="2612.14358_CoverageSoundness.pdf">📥 本地PDF</a>
     </div>
 
   </div>
