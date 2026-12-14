@@ -1,8 +1,27 @@
 {
   "lastUpdate": "2026-12-14",
   "cutoffDate": "2026-05-08",
-  "totalItems": 227,
+  "totalItems": 228,
   "items": [
+    {
+      "date": "2026-12-14",
+      "company": "ChipAgents / eMemory / SemiEngineering",
+      "title": "⚡ ChipAgents 智能体工作流落地 eMemory：NeoFuse NVM IP 数据手册→UVM 验证环境，人工 4 天→5 小时（40×）、测试 Pattern +近 20%",
+      "link": "https://semiengineering.com/accelerate-semiconductor-ip-verification-with-agentic-ai",
+      "keywords": [
+        "ChipAgents",
+        "eMemory",
+        "NeoFuse",
+        "NVM IP",
+        "智能体验证",
+        "Datasheet Recognition",
+        "Datasheet Quality",
+        "UVM",
+        "功能覆盖率",
+        "SemiEngineering",
+        "2026-12-09"
+      ]
+    },
     {
       "date": "2026-12-14",
       "company": "合见工软 / 财经网",
