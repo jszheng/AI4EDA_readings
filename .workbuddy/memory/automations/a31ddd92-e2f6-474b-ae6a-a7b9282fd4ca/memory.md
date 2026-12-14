@@ -1,3 +1,27 @@
+# AI4EDA 新闻段自动化运行记录 — 2026-12-14
+
+## 2026-12-14 · 新闻段（scope=news，自动化触发，unattended）
+
+- 当日 date/latest 页已由论文段创建（4 论文卡）→ 各追加 2 新闻卡（共 6 卡），subtitle 更新；papers/index 跳转已指 12-14，无需重做。
+- 收录 2 条行业动态，均 URL HTTP 200 + 页面正文逐项比对 + 去重 + 非 arXiv/征稿：① 合见工软 UDA 3.0「数字员工小组·Agent Manager」（财经网 12-14 09:28，200）——Router/Worker 多智能体调度、事件驱动 + Watchdog、11 Agent 跑通 16 位单周期 CPU 核、失败后读日志/拉波形/改 RTL/重跑、交付 RTL/TB/SVA/证据链/覆盖率(>95% 演示目标)/Lint/Formal/PPA、本地与 Git Worktree 双模式；此前记忆仅有 UDA 2.0，属新版本动态。② ChipAgents×eMemory NeoFuse NVM IP 智能体验证部署（SemiEngineering 12-09 原文，200）——10 份手册 120 图表零不一致、注入 15 处错误全检出零误报、100 份生产手册查出 5 处问题、UVM pattern +近 20%、4 天→5 小时约 40×。
+- 排除：SemiEngineering WIR #168/#169（404）、Agentic AI Accelerates Test And Data Analytics（观点/分析非公告）、VerifAI TestGuru（二手聚合且投资人表述可疑）、Synopsys Sentaurus II / 财报电话会二次稿、LongCore AI、华大九天旧事件复盘、英诺达专访（观点）。
+- 计数：manifest.news 267→269、dates[12-14].count 4→6；新闻页卡片 209→211、TOC 89→91；JSON totalItems 226→228、lastUpdate→12-14；cutoffDate 维持 2026-05-08。
+- 提交：显式路径 git add（无 git add .）→ 逐条增量 commit 4a59b94 / 860ff88 → push origin/main 成功。约 14 分钟完成，未触发超时截断；联网正常，无幻觉。已在 .workbuddy/automations/ai4eda/memory.md 顶部索引追加一行。
+
+---
+
+# AI4EDA 新闻段自动化运行记录 — 2026-12-11
+
+## 2026-12-11 · 新闻段（scope=news，自动化触发，unattended）
+
+- 当日 date/latest 页已由论文段创建（2 论文卡）→ 各追加 2 新闻卡（共 4 卡），subtitle 更新；papers/index 跳转已指 12-11，无需重做。
+- 收录 2 条行业动态，均 URL HTTP 200 + 正文逐项比对 + 去重 + 非 arXiv/征稿：① Synopsys 12-10 官方发布 Sentaurus II 下一代 TCAD（Ansys 多物理场 + 物理 AI 代理模型 + Autopilot 智能体工作流 + GPU；100× 设计空间、10× 提速、数天→数小时，news.synopsys.com 200）；② SemiEngineering WIR #167（12-11 发布，datePublished 核实）——Advantest Grace Blackwell 边缘 AI 测试平台/智能体工作流、Rapidus AI 数字孪生、Siemens CAD/CAM 开放 MCP 与领域智能体（已与单独收录的 Sentaurus II / PowerVeris 去重）。
+- 排除：TU/e 类脑芯片（高校研究非公司动态）、Siemens Designcenter 工业 CAD 稿（非芯片 EDA）、Cognichip 融资旧事件复盘、Cadence RTL 第三方评论（10-12 已收）。
+- 计数：manifest.news 265→267、dates[12-11].count 2→4；新闻页卡片 207→209、TOC 87→89；JSON totalItems 224→226、lastUpdate→12-11；cutoffDate 维持 2026-05-08。
+- 提交：显式路径 git add（无 git add .）→ 逐条增量 commit 7607882 / 54b46fe → push origin/main 成功。约 13 分钟完成，未触发超时截断；联网正常，无幻觉。已在 .workbuddy/automations/ai4eda/memory.md 顶部索引追加一行。
+
+---
+
 # AI4EDA 新闻段自动化运行记录 — 2026-12-10
 
 ## 2026-12-10 · 新闻段（scope=news，自动化触发，unattended）
