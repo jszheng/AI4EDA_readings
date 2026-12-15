@@ -1,8 +1,30 @@
 {
-  "lastUpdate": "2026-12-14",
+  "lastUpdate": "2026-12-15",
   "cutoffDate": "2026-05-08",
-  "totalItems": 228,
+  "totalItems": 229,
   "items": [
+    {
+      "date": "2026-12-15",
+      "company": "新思科技 / Synopsys / 电子工程专辑",
+      "title": "🤖 新思科技官宣 Agentic AI Lab 实战训练营：12-23~29 北京/深圳落地，AgentEngineer + Autopilot 覆盖 DE/DV/DI/Signoff/AMS 五大领域",
+      "link": "https://www.eet-china.com/mp/a546337.html",
+      "keywords": [
+        "Synopsys",
+        "新思科技",
+        "AgentEngineer",
+        "Autopilot",
+        "Agentic AI Lab",
+        "实战训练营",
+        "长时程智能体",
+        "DE",
+        "DV",
+        "DI",
+        "Signoff",
+        "AMS",
+        "自主工程",
+        "2026-12-14"
+      ]
+    },
     {
       "date": "2026-12-14",
       "company": "ChipAgents / eMemory / SemiEngineering",
