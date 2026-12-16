@@ -1,8 +1,33 @@
 {
-  "lastUpdate": "2026-12-15",
+  "lastUpdate": "2026-12-16",
   "cutoffDate": "2026-05-08",
-  "totalItems": 229,
+  "totalItems": 230,
   "items": [
+    {
+      "date": "2026-12-16",
+      "company": "Silvaco Group",
+      "title": "🛠️ Silvaco 为 FTCO 多物理场制造平台引入 AI 智能体：经 MCP 服务器 Victory Relay 接入仿真工具，支持知识问答 / 仿真设置审查 / 逆向设计优化，2027 年 1 月底 GA",
+      "link": "https://www.silvaco.com/news/silvaco-brings-ai-agents-to-its-ftco-multi-physics-manufacturing-platform-for-first-time-right-decisions/",
+      "keywords": [
+        "Silvaco",
+        "FTCO",
+        "Fab Technology Co-Optimization",
+        "AI 智能体",
+        "MCP",
+        "Victory Relay",
+        "代理模型",
+        "surrogate model",
+        "知识问答",
+        "仿真设置审查",
+        "逆向设计",
+        "DoE",
+        "Micron",
+        "Tech-X",
+        "多物理场仿真",
+        "IEDM 2026",
+        "2026-12-15"
+      ]
+    },
     {
       "date": "2026-12-15",
       "company": "新思科技 / Synopsys / 电子工程专辑",
