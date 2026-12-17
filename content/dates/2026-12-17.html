@@ -19,7 +19,7 @@
 <body>
 <header>
   <h1>📅 2026-12-17 动态</h1>
-  <p class="subtitle">论文 2 篇 · 经 arxiv.org/abs 逐篇核验标题/作者/摘要/分类/提交日期一致，PDF 来自 arxiv.org/pdf 真实下载并校验 %PDF 头与 %%EOF</p>
+  <p class="subtitle">论文 3 篇 · 经 arxiv.org/abs 逐篇核验标题/作者/摘要/分类/提交日期一致，PDF 来自 arxiv.org/pdf 真实下载并校验 %PDF 头与 %%EOF</p>
 </header>
 <section>
   <div class="abstracts">
@@ -44,6 +44,17 @@
       </div>
       <a href="https://arxiv.org/abs/2612.23942" target="_blank">📄 arXiv</a>
       &nbsp;<a class="local" href="2612.23942_AnalogTriage.pdf">📥 本地PDF</a>
+    </div>
+    <!-- PAPER:2612.23670 -->
+    <div class="abs-card">
+      <div class="src"><span class="dot"></span>arXiv · cs.AR / cs.LG · 15 Dec 2026 · Wu, Jeffery</div>
+      <h4>✅ LeakAudit: Auditing ML-for-EDA Benchmarks for Stage Leakage, Duplicate Leakage, and Tool-Noise Floors——LeakAudit：审计 ML-for-EDA 基准的阶段泄漏、重复泄漏与工具噪声下限</h4>
+      <p>ML-for-EDA 论文报告的性能增益可能来自评测本身而非模型。LeakAudit 利用 EDA 数据流可重跑、分阶段的特点，机械检查三类伪影：阶段泄漏（特征晚于所声称的预测阶段）、重复泄漏（相同输入跨越训练/测试切分）与噪声下限违例（声称增益小于工具对微小输入扰动的响应）。工具包含流程阶段本体、可产生无暴露切分的重复聚类以及噪声下限校正的显著性检验。3,818 条 CircuitNet-N14 样本仅含 1,484 个不同输入，随机五折切分中 87.5% 的测试样本在训练集里有完全相同的副本；最近邻记忆器的拥塞结构相似度达 0.921，而重复分组时为 0.378。69 个真实旋钮改动导致的 1–3% 单次 QoR 变化中，39 个在 5% 水平上无法与 ±0.5% 时钟周期抖动区分。全局布线指标可把「布线前」线长预测器的留一设计 R² 从 0.595 抬到 0.947；七个热点预测器的九个显著 AUC 增益无一通过联合噪声下限与设计级检验。论文最后给出 12 条检查清单。属「验证 / ML-for-EDA 基准可信度审计」方向。</p>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+        <span class="tag">AI for EDA</span><span class="tag">基准审计</span><span class="tag">阶段泄漏</span><span class="tag">重复泄漏</span><span class="tag">噪声下限</span><span class="tag">CircuitNet</span><span class="tag">OpenROAD</span><span class="tag">cs.AR</span>
+      </div>
+      <a href="https://arxiv.org/abs/2612.23670" target="_blank">📄 arXiv</a>
+      &nbsp;<a class="local" href="2612.23670_LeakAudit.pdf">📥 本地PDF</a>
     </div>
   </div>
 </section>
