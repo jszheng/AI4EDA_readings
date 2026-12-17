@@ -7,9 +7,21 @@
 </head>
 <body>
 <section id="cat-physical">
-  <div class="section-title"><span class="icon">📐</span> 物理设计（123篇） <span class="line"></span></div>
+  <div class="section-title"><span class="icon">📐</span> 物理设计（124篇） <span class="line"></span></div>
   <p style="color:var(--muted);font-size:.85rem;margin-bottom:24px;">布局布线、PPA 优化、3D-IC、逻辑综合、布图规划、逆光刻</p>
   <div class="abstracts">
+    <!-- AI4EDA-1217:2612.23665 -->
+    <div class="abs-card">
+      <span class="badge-new">NEW</span>
+      <div class="abs-title">📐 ConformalEDA: Coverage-Guaranteed ML Predictors and Risk-Controlled Decisions in the Physical Design Flow——ConformalEDA：物理设计流程中覆盖度有保证的 ML 预测器与风险可控决策</div>
+      <div class="abs-meta">arXiv:2612.23665 · cs.AR / cs.LG / stat.ML · 15 Dec 2026</div>
+      <div class="abs-body">学习式物理设计预测器通常按精度评分，但流程实际使用它们时要对决策错误率做预算。ConformalEDA 指出共形预测与风险控制在物理设计数据上失效的原因：样本形成完全重复簇（CircuitNet-N14 上高容量回归器的样本级校准对新布局只覆盖 0.505，目标 0.90）；设计族数量很少（K 个可交换族的族级最大规则对未见新族只能给出至多 K/(K+1) 的置信度，只有设计内重校准才恢复覆盖）；标签本身是分布（14 个 OpenROAD 设计在 ±0.5% 时钟周期扰动下，最差负时序裕量标准差是周期扰动的 1.1–9.2 倍）。论文定义 (τ,α) 标签分布覆盖并给出多次采样校准方法；在 43,200 次种子随机布线实验上该校准在所有计数口径均达标，而单次采样或按样本均值校准会失败。在 0.1 预算下，拥塞热点每设计漏报率 0.091、研究流程误中止率 0.088。属「物理设计 / 保角预测与风险可控的 EDA 决策」方向。</div>
+      <div class="abs-links">
+        <a href="https://arxiv.org/abs/2612.23665" target="_blank">📄 arXiv</a>
+        <a class="local" href="../dates/2612.23665_ConformalEDA.pdf">📥 本地PDF</a>
+      </div>
+      <div><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">AI for EDA</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">物理设计</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">保角预测</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">风险控制</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">覆盖率</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">时序裕量</span></div>
+    </div>
     <!-- AI4EDA-1216:2612.22897 -->
     <div class="abs-card">
       <span class="badge-new">NEW</span>
