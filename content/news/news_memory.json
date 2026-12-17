@@ -1,8 +1,34 @@
 {
-  "lastUpdate": "2026-12-16",
+  "lastUpdate": "2026-12-17",
   "cutoffDate": "2026-05-08",
-  "totalItems": 230,
+  "totalItems": 231,
   "items": [
+    {
+      "date": "2026-12-17",
+      "company": "芯原股份 / VeriSilicon / 美通社",
+      "title": "🤖 芯原推出 ZSPAgent：LLM + DSP 架构知识库驱动代码生成 / 优化 / 验证，逐位一致性校验 + 周期精确仿真",
+      "link": "https://www.prnasia.com/story/560925-1.shtml",
+      "keywords": [
+        "芯原",
+        "VeriSilicon",
+        "ZSPAgent",
+        "ZSP DSP",
+        "DSP IP",
+        "AI 智能体",
+        "代码生成",
+        "代码优化",
+        "LLM",
+        "架构知识库",
+        "ZView",
+        "逐位一致性验证",
+        "bit-exact",
+        "周期精确仿真",
+        "Intrinsics",
+        "LLM-agnostic",
+        "美通社",
+        "2026-12-17"
+      ]
+    },
     {
       "date": "2026-12-16",
       "company": "Silvaco Group",
