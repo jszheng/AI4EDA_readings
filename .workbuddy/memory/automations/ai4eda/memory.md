@@ -3,6 +3,10 @@
 自动化脚本：ai4eda 每日文献 & 新闻搜索
 运行节奏：工作日 05:00 (GMT+8)
 
+## 2026-12-17 执行摘要（scope=paper）
+
+> **结果状态**：✅ 论文 +4（AMS-LayoutBench 2612.24915 / AnalogTriage 2612.23942 / LeakAudit 2612.23670 / ConformalEDA 2612.23665）经逐篇 abs 逐字核验 + 真实 PDF（%PDF-1.7 + %%EOF）校验，已增量 commit c71c9f1 / a6f4a44 / 70c07d4 / fb55053 + manifest 修正 a6d21a5 并 push origin/main；manifest papers 493→497，batches 161→162，lastUpdate 2026-12-17。排除 TMRX（无 AI 方法），SPoTT abs 抓取超时跳过不重试。详细一行索引见 `.workbuddy/automations/ai4eda/memory.md`。
+
 ## 2026-12-14 执行摘要（scope=paper）
 > **结果状态**：✅ 论文 +4（2612.18509 QualityAssertions / 2612.15841 VeriTune / 2612.16515 OptiLean / 2612.14358 CoverageSoundness）经逐篇 abs 逐字核验 + 真实 PDF 校验，已增量 commit e3843e4、ba9e6dc、71dfdfa、4c8d905 + manifest 修正 d3fa4e1 并 push origin/main；候选 Axilicon(2612.18767) 因无 AI 方法排除。详细一行索引见 `.workbuddy/automations/ai4eda/memory.md`。
 
