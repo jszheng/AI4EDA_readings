@@ -7,9 +7,21 @@
 </head>
 <body>
 <section id="cat-verify">
-  <div class="section-title"><span class="icon">✅</span> 功能验证（72篇） <span class="line"></span></div>
+  <div class="section-title"><span class="icon">✅</span> 功能验证（73篇） <span class="line"></span></div>
   <p style="color:var(--muted);font-size:.85rem;margin-bottom:24px;">形式验证、UVM、断言生成、测试生成、覆盖率</p>
   <div class="abstracts">
+    <!-- AI4EDA-1218:2612.25480 -->
+    <div class="abs-card">
+      <span class="badge-new">NEW</span>
+      <div class="abs-title">✅ Dovetail: Sound Assume-Guarantee Proofs for Out-of-Order Cores——Dovetail：面向乱序核的可靠假设—保证组合证明</div>
+      <div class="abs-meta">arXiv:2612.25480 · cs.AR / cs.AI / cs.LO · 15 Dec 2026 · Abdullah, Ulitzsch, Vincent Quentin, Song, Shixin, Yan, Mengjia</div>
+      <div class="abs-body">模型检查能保证设计正确性但难以扩展到大型乱序核，组合证明可扩展却需繁琐易错的人工。Dovetail 用 LLM 自动化大型硬件设计的组合证明，并解决可靠性与搜索效率两大挑战：提出 proof graph 数据结构，节点编码引理、边编码假设—保证关系，把证明限定在该结构施加的策略内，使小型可信计算基（TCB）可机械检查并剔除不可靠推理；将图扩展到多周期不变式与设计/证明中循环依赖的可靠推理；搜索算法用频繁的模型检查反馈引导 LLM 智能体增量构建证明图，及早发现并重定向错误候选引理，配合 CEGAR 式智能体 harness 提升实际效率。在 130 万状态位的 RISC-V 乱序核 MegaBOOM 上，25 条设计者断言中完整证明并认证 10 条，另以 2,048 周期具体反例程序证伪 1 条，优于整体式 IC3 仅证明 4 条。属「验证 / LLM + 形式化可信组合证明」方向。</div>
+      <div class="abs-links">
+        <a href="https://arxiv.org/abs/2612.25480" target="_blank">📄 arXiv</a>
+        <a class="local" href="../dates/2612.25480_Dovetail.pdf">📥 本地PDF</a>
+      </div>
+      <div><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">AI for EDA</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">功能验证</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">形式验证</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">LLM智能体</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">假设保证证明</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">可靠性</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">MegaBOOM</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">cs.AR</span></div>
+    </div>
     <!-- AI4EDA-1218:2612.26821 -->
     <div class="abs-card">
       <span class="badge-new">NEW</span>

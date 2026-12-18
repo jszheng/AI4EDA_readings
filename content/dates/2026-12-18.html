@@ -19,10 +19,21 @@
 <body>
 <header>
   <h1>📅 2026-12-18 动态</h1>
-  <p class="subtitle">论文 1 篇 · 论文经 arxiv.org/abs 逐篇核验标题/作者/摘要/分类/提交日期一致，PDF 来自 arxiv.org/pdf 真实下载并校验 %PDF 头与 %%EOF</p>
+  <p class="subtitle">论文 2 篇 · 论文经 arxiv.org/abs 逐篇核验标题/作者/摘要/分类/提交日期一致，PDF 来自 arxiv.org/pdf 真实下载并校验 %PDF 头与 %%EOF</p>
 </header>
 <section>
   <div class="abstracts">
+    <!-- PAPER:2612.25480 -->
+    <div class="abs-card">
+      <div class="src"><span class="dot"></span>arXiv · cs.AR / cs.AI / cs.LO · 15 Dec 2026 · Abdullah, Ulitzsch, Vincent Quentin, Song, Shixin, Yan, Mengjia</div>
+      <h4>✅ Dovetail: Sound Assume-Guarantee Proofs for Out-of-Order Cores——Dovetail：面向乱序核的可靠假设—保证组合证明</h4>
+      <p>模型检查能保证设计正确性但难以扩展到大型乱序核，组合证明可扩展却需繁琐易错的人工。Dovetail 用 LLM 自动化大型硬件设计的组合证明，并解决可靠性与搜索效率两大挑战：提出 proof graph 数据结构，节点编码引理、边编码假设—保证关系，把证明限定在该结构施加的策略内，使小型可信计算基（TCB）可机械检查并剔除不可靠推理；将图扩展到多周期不变式与设计/证明中循环依赖的可靠推理；搜索算法用频繁的模型检查反馈引导 LLM 智能体增量构建证明图，及早发现并重定向错误候选引理，配合 CEGAR 式智能体 harness 提升实际效率。在 130 万状态位的 RISC-V 乱序核 MegaBOOM 上，25 条设计者断言中完整证明并认证 10 条，另以 2,048 周期具体反例程序证伪 1 条，优于整体式 IC3 仅证明 4 条。属「验证 / LLM + 形式化可信组合证明」方向。</p>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+        <span class="tag">AI for EDA</span><span class="tag">功能验证</span><span class="tag">形式验证</span><span class="tag">LLM智能体</span><span class="tag">假设保证证明</span><span class="tag">可靠性</span><span class="tag">MegaBOOM</span><span class="tag">cs.AR</span>
+      </div>
+      <a href="https://arxiv.org/abs/2612.25480" target="_blank">📄 arXiv</a>
+      &nbsp;<a class="local" href="2612.25480_Dovetail.pdf">📥 本地PDF</a>
+    </div>
     <!-- PAPER:2612.26821 -->
     <div class="abs-card">
       <div class="src"><span class="dot"></span>arXiv · cs.AR / cs.CR / cs.SE · 16 Dec 2026 · Li, Yinshuai, Xu, Jinyan, Qiu, Liangwei, Peng, Wei, Zhang, Yinqian</div>
