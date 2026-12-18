@@ -7,9 +7,21 @@
 </head>
 <body>
 <section id="cat-verify">
-  <div class="section-title"><span class="icon">✅</span> 功能验证（71篇） <span class="line"></span></div>
+  <div class="section-title"><span class="icon">✅</span> 功能验证（72篇） <span class="line"></span></div>
   <p style="color:var(--muted);font-size:.85rem;margin-bottom:24px;">形式验证、UVM、断言生成、测试生成、覆盖率</p>
   <div class="abstracts">
+    <!-- AI4EDA-1218:2612.26821 -->
+    <div class="abs-card">
+      <span class="badge-new">NEW</span>
+      <div class="abs-title">✅ Triptych: Benchmarking LLM Agents on RTL Bugs with Linked Root Causes, Assertions, and Stimuli——Triptych：用关联根因、断言与激励三联标注评测 RTL Bug 上的 LLM 智能体</div>
+      <div class="abs-meta">arXiv:2612.26821 · cs.AR / cs.CR / cs.SE · 16 Dec 2026 · Li, Yinshuai, Xu, Jinyan, Qiu, Liangwei, Peng, Wei, Zhang, Yinqian</div>
+      <div class="abs-body">面向 LLM 智能体的 RTL 调试与验证，现有基准通常只给端到端单一结果（如补丁通过率），无法区分故障定位、不变式规格与测试生成哪个环节失败。Triptych 是仓库级基准，为 130 个 RTL bug 逐个标注三联引用：根因语句、可检测违例的断言、正负激励；三者通过联合仿真互相验证，并分别评分定位、断言生成、激励生成三项任务，另在含这些 bug 的 6 个处理器与 SoC 设计上设置设计理解探针。基准共 1,300 个任务实例、122,888 行 RTL。7 个带仓库导航工具的 LLM 智能体定位 buggy 模块平均 F1 达 83.0%，定位到具体语句仅 54.0%；断言生成 61.4%，激励生成 46.5%；三项任务逐 bug 分数的平均 Spearman 相关系数仅 0.11–0.21，单任务得分无法替代其它任务。属「验证 / LLM 智能体 RTL 调试细分能力基准」方向。</div>
+      <div class="abs-links">
+        <a href="https://arxiv.org/abs/2612.26821" target="_blank">📄 arXiv</a>
+        <a class="local" href="../dates/2612.26821_Triptych.pdf">📥 本地PDF</a>
+      </div>
+      <div><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">AI for EDA</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">功能验证</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">RTL调试</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">LLM智能体</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">基准</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">根因定位</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">断言生成</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">激励生成</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">cs.AR</span></div>
+    </div>
     <!-- AI4EDA-1217:2612.23670 -->
     <div class="abs-card">
       <span class="badge-new">NEW</span>
