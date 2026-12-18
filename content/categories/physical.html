@@ -7,9 +7,21 @@
 </head>
 <body>
 <section id="cat-physical">
-  <div class="section-title"><span class="icon">📐</span> 物理设计（125篇） <span class="line"></span></div>
+  <div class="section-title"><span class="icon">📐</span> 物理设计（126篇） <span class="line"></span></div>
   <p style="color:var(--muted);font-size:.85rem;margin-bottom:24px;">布局布线、PPA 优化、3D-IC、逻辑综合、布图规划、逆光刻</p>
   <div class="abstracts">
+    <!-- AI4EDA-1218:2612.23925 -->
+    <div class="abs-card">
+      <span class="badge-new">NEW</span>
+      <div class="abs-title">📐 SRAM Bitcell-Peripheral Co-Optimization Under Array-Level Yield Constraints——阵列级良率约束下的 SRAM 单元—外围电路协同优化</div>
+      <div class="abs-meta">arXiv:2612.23925 · cs.AR · 15 Dec 2026 · Wang, Yikai, Wu, Yiheng, Ma, Junhao, Wang, Can, Huang, Kaiqi, Liu, Zhuohua, Shen, Shan, Xing, Wei W.</div>
+      <div class="abs-body">SRAM 外围电路由大量位单元共享，传统按单单元或最差工艺角定尺寸，从未在真实阵列级良率约束下与位单元联合搜索。两大障碍随位单元数增长：电路规模拖慢每次 SPICE 调用，工艺变化参数在中等规模宏中即达数万维，远超良率代理模型的输入能力。本文提出物理推导的等效电路约简（经全阵列仿真验证：延迟误差 ≤0.28%、平均功耗误差 ≤1.27%），在晶体管级只保留被访问的读写路径——一行、一列与外围电路，使电路规模从 O(row×col) 降到 O(row+col)，工艺变化采样维度同步下降。由此首次可离线训练良率估计器并在线查询，在 90% 良率约束下联合搜索位单元、外围电路与阵列架构；8 种优化算法中最佳方案读取延迟降低 47.8%、面积降低 26.8%。属「物理设计 / 机器学习良率估计驱动的存储阵列协同优化」方向。</div>
+      <div class="abs-links">
+        <a href="https://arxiv.org/abs/2612.23925" target="_blank">📄 arXiv</a>
+        <a class="local" href="../dates/2612.23925_SRAMCoOpt.pdf">📥 本地PDF</a>
+      </div>
+      <div><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">AI for EDA</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">物理设计</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">SRAM</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">良率估计</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">机器学习</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">等效电路约简</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">尺寸优化</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">cs.AR</span></div>
+    </div>
     <!-- AI4EDA-1218:2612.24533 -->
     <div class="abs-card">
       <span class="badge-new">NEW</span>
