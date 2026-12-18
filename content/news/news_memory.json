@@ -1,8 +1,31 @@
 {
-  "lastUpdate": "2026-12-17",
+  "lastUpdate": "2026-12-18",
   "cutoffDate": "2026-05-08",
-  "totalItems": 231,
+  "totalItems": 232,
   "items": [
+    {
+      "date": "2026-12-18",
+      "company": "Cadence / Renesas Electronics（瑞萨电子）",
+      "title": "🚀 Cadence 公布瑞萨对 InnoStack / ChipStack / ViraStack 三大 AI Super Agent 的评估结果：119 用例工时 6,153→398 小时（时间加权 -94%），RTL 升级 2~3 天→<30 分钟",
+      "link": "https://newsroom.cadence.com/press-releases/press-release-details/2026/Cadence-Agentic-AI-Delivers-Major-Engineering-Productivity-Gains-for-Renesas-Automotive-Designs/default.aspx",
+      "keywords": [
+        "Cadence",
+        "Renesas",
+        "瑞萨电子",
+        "AI Super Agents",
+        "InnoStack",
+        "ChipStack",
+        "ViraStack",
+        "agentic AI",
+        "数字实现签核",
+        "RTL升级",
+        "模拟工艺迁移",
+        "119用例",
+        "94%降幅",
+        "2026-12-17",
+        "2026-12-18"
+      ]
+    },
     {
       "date": "2026-12-17",
       "company": "芯原股份 / VeriSilicon / 美通社",
