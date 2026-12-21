@@ -1,8 +1,31 @@
 {
-  "lastUpdate": "2026-12-18",
+  "lastUpdate": "2026-12-21",
   "cutoffDate": "2026-05-08",
-  "totalItems": 232,
+  "totalItems": 233,
   "items": [
+    {
+      "date": "2026-12-21",
+      "company": "逆矩阵（Physis）/ 芯联资本 / 中晶新源",
+      "title": "🧠 逆矩阵联合芯联、中晶新源发布 PhysisSilicon：世界模型 + 强化学习 + DEVSIM 仿真闭环，30V SGT 功率器件比导通电阻 19h51m 降低 51.7%",
+      "link": "https://finance.eastmoney.com/a/202612183959411464.html",
+      "keywords": [
+        "逆矩阵",
+        "Physis",
+        "PhysisSilicon",
+        "芯联资本",
+        "中晶新源",
+        "AI for ChipDesign",
+        "世界模型",
+        "强化学习",
+        "DEVSIM",
+        "功率器件",
+        "SGT",
+        "比导通电阻",
+        "51.7%",
+        "2026-12-18",
+        "2026-12-21"
+      ]
+    },
     {
       "date": "2026-12-18",
       "company": "Cadence / Renesas Electronics（瑞萨电子）",
