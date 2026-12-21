@@ -1,8 +1,32 @@
 {
   "lastUpdate": "2026-12-21",
   "cutoffDate": "2026-05-08",
-  "totalItems": 233,
+  "totalItems": 234,
   "items": [
+    {
+      "date": "2026-12-21",
+      "company": "中国科学院软件研究所 / 中国科学报",
+      "title": "🧪 中科院软件所发布「源生·启蒙」与「源证」平台：四类智能体协同做算子迁移/生成/验证，神经符号融合统一验证 C/Chisel/SystemVerilog 共 3 万行代码",
+      "link": "https://tech.sina.cn/2026-12-21/detail-inkevtpk1320571.d.html",
+      "keywords": [
+        "中国科学院软件研究所",
+        "源生·启蒙",
+        "源证",
+        "形式化验证",
+        "SystemVerilog",
+        "Verilog",
+        "Chisel",
+        "智能体",
+        "神经符号融合",
+        "chiRvFormal",
+        "FirrtlRocq",
+        "QiMeng-LibBench",
+        "88个算子",
+        "150万行Rocq",
+        "2026-12-19",
+        "2026-12-21"
+      ]
+    },
     {
       "date": "2026-12-21",
       "company": "逆矩阵（Physis）/ 芯联资本 / 中晶新源",
