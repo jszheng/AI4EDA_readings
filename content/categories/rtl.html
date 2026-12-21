@@ -7,9 +7,23 @@
 </head>
 <body>
 <section id="cat-rtl">
-  <div class="section-title"><span class="icon">⚡</span> RTL生成（126篇） <span class="line"></span></div>
+  <div class="section-title"><span class="icon">⚡</span> RTL生成（127篇） <span class="line"></span></div>
   <p style="color:var(--muted);font-size:.85rem;margin-bottom:24px;">LLM / AI 辅助 Verilog / RTL 代码生成与调试</p>
   <div class="abstracts">
+    <!-- AI4EDA-1221:2612.28436 -->
+    <div class="abs-card">
+      <span class="badge-new">NEW</span>
+      <div class="abs-title">⚡ RTLStrategist: Task-Adaptive and Revisable Workflow Strategies for Multi-Agent RTL Generation——RTLStrategist：面向多智能体 RTL 生成的任务自适应、可修订工作流策略</div>
+      <div class="abs-meta">arXiv:2612.28436 · cs.AI · 17 Dec 2026 · Liu, Shukai, Zhou, Yu, Xu, Qimin, Wang, Siyu, Chen, Cailian, Guan, Xinping</div>
+      <div class="abs-body">RTL 生成不仅要求语法正确，还须保持接口并满足位宽/符号、复位、周期级时序、协议与存储语义；EDA 接地的智能体虽用仿真、综合与形式反馈修复 RTL，但可靠性同样取决于决定电路表示、证据获取与修复目标的工作流，任务需求与预定义工作流错配会产生非诊断性证据、冗余工具调用或误向修复。RTLStrategist 让工作流设计任务自适应并可依据执行反馈修订：紧凑的 Strategy Planner 预测并修订带类型的 RTL Strategy Sketch（编码语义风险、证据效用、资源、约束与工作流族），更高容量的 Workflow Realizer 把每个策略映射为在预算约束下编排专用智能体与 EDA 工具的 WorkflowSpec；执行失败时，EDA 证据引导当前工作流内的有界内环 RTL 修复或修订策略、重生成 WorkflowSpec 的外环重规划。SFT 学习 schema 合法的初始策略与反馈条件修订，GRPO-CFA 结合组相对 sketch 信用与单字段匹配执行导出的字段局部优势。三个 RTL 基准上取得新 SOTA，宏平均 Pass@1 84.11%，超最佳外部多智能体基线 10.16 个百分点；VerilogEval-v2-ext 上 Pass@1 94.58% 且原始模型 token 减少 60.4%。属「RTL 生成 / 任务自适应可修订工作流 + EDA 反馈闭环的多智能体系统」方向。</div>
+      <div class="abs-links">
+        <a href="https://arxiv.org/abs/2612.28436" target="_blank">📄 arXiv</a>
+        <a class="local" href="../dates/2612.28436_RTLStrategist.pdf">📥 本地PDF</a>
+      </div>
+      <span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">AI for EDA</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">RTL生成</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">多智能体</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">工作流策略</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">EDA反馈闭环</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">GRPO</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">VerilogEval-v2</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">cs.AI</span>
+    </div>
+
+
     <!-- 2612 2612.15841 -->
     <div class="abs-card">
       <span class="badge-new">NEW</span>

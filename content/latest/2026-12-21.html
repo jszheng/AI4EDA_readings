@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="../style.css" />
+  <script src="../toggle.js"></script>  <style>
+    .abstracts { display: flex; flex-direction: column; gap: 14px; margin-top: 4px; }
+    .abs-card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 18px 20px; position: relative; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,.06), 0 1px 2px rgba(0,0,0,.04); margin-bottom: 14px; transition: box-shadow .25s; }
+    .abs-card:hover { box-shadow: 0 4px 12px rgba(0,0,0,.08); }
+    .abs-card .src { font-size: .75rem; color: #94a3b8; margin-bottom: 5px; display: flex; align-items: center; gap: 6px; }
+    .abs-card .dot { width: 6px; height: 6px; border-radius: 50%; background: #0ea5e9; flex-shrink: 0; }
+    .abs-card h4 { font-size: .92rem; font-weight: 600; margin-bottom: 7px; line-height: 1.45; color: #1e293b; }
+    .abs-card p { font-size: .84rem; color: #334155; line-height: 1.6; margin-bottom: 10px; }
+    .abs-card a { color: #0ea5e9; text-decoration: none; font-size: .8rem; font-weight: 500; }
+    .abs-card a:hover { opacity: .75; }
+    .tag { display: inline-block; background: #f1f5f9; color: #475569; font-size: .7rem; padding: 2px 8px; border-radius: 4px; margin-right: 4px; }
+    </style>
+</head>
+<body>
+<header>
+  <h1>📅 2026-12-21 动态</h1>
+  <p class="subtitle">论文 1 篇 · 论文经 arxiv.org/abs 逐篇核验标题/作者/摘要/分类/提交日期一致，PDF 来自 arxiv.org/pdf 真实下载并校验 %PDF 头与 %%EOF</p>
+</header>
+<section>
+  <div class="abstracts">
+    <!-- PAPER:2612.28436 -->
+    <div class="abs-card">
+      <div class="src"><span class="dot"></span>arXiv · cs.AI · 17 Dec 2026 · Liu, Shukai, Zhou, Yu, Xu, Qimin, Wang, Siyu, Chen, Cailian, Guan, Xinping</div>
+      <h4>⚡ RTLStrategist: Task-Adaptive and Revisable Workflow Strategies for Multi-Agent RTL Generation——RTLStrategist：面向多智能体 RTL 生成的任务自适应、可修订工作流策略</h4>
+      <p>RTL 生成不仅要求语法正确，还须保持接口并满足位宽/符号、复位、周期级时序、协议与存储语义；EDA 接地的智能体虽用仿真、综合与形式反馈修复 RTL，但可靠性同样取决于决定电路表示、证据获取与修复目标的工作流，任务需求与预定义工作流错配会产生非诊断性证据、冗余工具调用或误向修复。RTLStrategist 让工作流设计任务自适应并可依据执行反馈修订：紧凑的 Strategy Planner 预测并修订带类型的 RTL Strategy Sketch（编码语义风险、证据效用、资源、约束与工作流族），更高容量的 Workflow Realizer 把每个策略映射为在预算约束下编排专用智能体与 EDA 工具的 WorkflowSpec；执行失败时，EDA 证据引导当前工作流内的有界内环 RTL 修复或修订策略、重生成 WorkflowSpec 的外环重规划。SFT 学习 schema 合法的初始策略与反馈条件修订，GRPO-CFA 结合组相对 sketch 信用与单字段匹配执行导出的字段局部优势。三个 RTL 基准上取得新 SOTA，宏平均 Pass@1 84.11%，超最佳外部多智能体基线 10.16 个百分点；VerilogEval-v2-ext 上 Pass@1 94.58% 且原始模型 token 减少 60.4%。属「RTL 生成 / 任务自适应可修订工作流 + EDA 反馈闭环的多智能体系统」方向。</p>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+        <span class="tag">AI for EDA</span><span class="tag">RTL生成</span><span class="tag">多智能体</span><span class="tag">工作流策略</span><span class="tag">EDA反馈闭环</span><span class="tag">GRPO</span><span class="tag">VerilogEval-v2</span><span class="tag">cs.AI</span>
+      </div>
+      <a href="https://arxiv.org/abs/2612.28436" target="_blank">📄 arXiv</a>
+      &nbsp;<a class="local" href="../dates/2612.28436_RTLStrategist.pdf">📥 本地PDF</a>
+    </div>
+  </div>
+</section>
+</body>
+</html>
