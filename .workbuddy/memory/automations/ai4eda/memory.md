@@ -3,6 +3,9 @@
 自动化脚本：ai4eda 每日文献 & 新闻搜索
 运行节奏：工作日 05:00 (GMT+8)
 
+## 2026-12-21 执行摘要（scope=paper）
+> **结果状态**：✅ 论文 +3（RTLStrategist 2612.28436 / VeriMA 2612.23601 / ATLAS 2612.27623）经逐篇 abs 逐字核验 + 真实 PDF（%PDF-1.7 + %%EOF）校验，已增量 commit 1c71f30 / 625fd0b / dd1f868 并 push origin/main；manifest papers 501→504、dates[12-21].count 3、lastUpdate 2026-12-21（batches 维持 163）；rtl 126→128、agent 62→63。排除 Yield-Aware I/O Planning(2612.27558，无 AI 方法)。详细一行索引见 `.workbuddy/automations/ai4eda/memory.md`。
+
 ## 2026-12-18 执行摘要（scope=paper）
 
 > **结果状态**：✅ 论文 +4（Triptych 2612.26821 / Dovetail 2612.25480 / SPoTT 2612.24533 / SRAMCoOpt 2612.23925）经逐篇 abs 逐字核验 + 真实 PDF（%PDF-1.7 + %%EOF）校验，已增量 commit e9f28dd / b39fb09 / f8f256d / 19033fd 并 push origin/main；manifest papers 497→501、batches 162→163、lastUpdate 2026-12-18。排除 PCBUnit（板级测试）、SEED（CPU 预取器架构）。详细一行索引见 `.workbuddy/automations/ai4eda/memory.md`。
