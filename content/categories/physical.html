@@ -7,9 +7,22 @@
 </head>
 <body>
 <section id="cat-physical">
-  <div class="section-title"><span class="icon">📐</span> 物理设计（126篇） <span class="line"></span></div>
+  <div class="section-title"><span class="icon">📐</span> 物理设计（127篇） <span class="line"></span></div>
   <p style="color:var(--muted);font-size:.85rem;margin-bottom:24px;">布局布线、PPA 优化、3D-IC、逻辑综合、布图规划、逆光刻</p>
   <div class="abstracts">
+    <!-- AI4EDA-1223:2612.36630 -->
+    <div class="abs-card">
+      <span class="badge-new">NEW</span>
+      <div class="abs-title">📐 DeltaMap: Learning Node-Level Decisions from Physical Feedback with Selective Tree Search for Technology Mapping——DeltaMap：基于物理反馈与选择性树搜索学习技术映射节点级决策</div>
+      <div class="abs-meta">arXiv:2612.36630 · cs.AR · 22 Dec 2026 · Liu, Shukai, Wang, Peiyu, Xu, Siyuan, Yuan, Mingxuan, Xu, Qimin, Chen, Cailian</div>
+      <div class="abs-body">技术映射通常依赖综合阶段的面积与延时估计，但这些估计并不能稳定预测物理实现结果；布局布线虽提供直接物理反馈，却成本高昂且需要完整映射，难以对大量耦合的割集-单元（cut-cell）决策进行搜索。作者观察到，仅回看默认映射器的一小部分决策即可显著改善布局线长：据此提出 DeltaMap，选择结构上具影响力的 AIG 节点，并从物理反馈中学习替代的割集-单元选择；电路结构、部分映射特征、近期决策与候选输入几何共同引导选择性树搜索，终端回报训练状态价值，根节点访问分布与加权兄弟比较则将搜索结果转化为局部动作偏好。在有限布局评估预算下，仅允许 15% 的 AND 节点变更，就在 16 个 EPFL 设计上相对 ABC 的 &nf 映射器把布局后半周长线长（HPWL）几何平均降低 9.49%；在 8 个 IWLS'05 设计上，按 HPWL 选出的映射还把布线后最差负时序裕量（WNS）与总负裕量（TNS）违例幅度的几何平均分别降低 20.33% 与 11.18%。属「物理设计 / 物理反馈驱动的学习式技术映射 + 选择性树搜索」方向。</div>
+      <div class="abs-links">
+        <a href="https://arxiv.org/abs/2612.36630" target="_blank">📄 arXiv</a>
+        <a class="local" href="../dates/2612.36630_DeltaMap.pdf">📥 本地PDF</a>
+      </div>
+      <span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">AI for EDA</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">物理设计</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">技术映射</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">物理反馈</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">选择性树搜索</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">布局线长</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">ABC</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">cs.AR</span>
+    </div>
+
     <!-- AI4EDA-1218:2612.23925 -->
     <div class="abs-card">
       <span class="badge-new">NEW</span>
