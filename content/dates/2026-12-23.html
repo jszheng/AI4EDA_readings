@@ -19,7 +19,7 @@
 <body>
 <header>
   <h1>📅 2026-12-23 动态</h1>
-  <p class="subtitle">论文 1 篇 · 行业动态 0 条 · 论文经 arxiv.org/abs 逐篇核验标题/作者/摘要/分类/提交日期一致，PDF 来自 arxiv.org/pdf 真实下载并校验 %PDF 头与 %%EOF</p>
+  <p class="subtitle">论文 2 篇 · 行业动态 0 条 · 论文经 arxiv.org/abs 逐篇核验标题/作者/摘要/分类/提交日期一致，PDF 来自 arxiv.org/pdf 真实下载并校验 %PDF 头与 %%EOF</p>
 </header>
 <section>
   <div class="abstracts">
@@ -33,6 +33,17 @@
       </div>
       <a href="https://arxiv.org/abs/2612.36630" target="_blank">📄 arXiv</a>
       &nbsp;<a class="local" href="2612.36630_DeltaMap.pdf">📥 本地PDF</a>
+    </div>
+    <!-- PAPER:2612.36377 -->
+    <div class="abs-card">
+      <div class="src"><span class="dot"></span>arXiv · cs.AR · 22 Dec 2026 · Dong, Shaohua</div>
+      <h4>🤖 Chip Design by Conversation: A 125 mm^2 NPU Array from RTL to Layout——对话式芯片设计：从 RTL 到版图的 125 mm² NPU 阵列</h4>
+      <p>本文报告一次完全通过对话完成的芯片实现：一位无芯片设计背景的人仅用与 LLM（Anthropic Claude Opus 5.5）聊天、且仅使用开源工具，由模型编写并验证 Transformer NPU 的 RTL，并用 Yosys 与 OpenROAD 驱动其 GEMM 阵列从 RTL 到 GDSII 的四级层次化实现。该阵列在 125 mm² 的 ASAP7 裸片上含 262,144 个 MAC，由单个 tile 复制 128 次构成；最终版图在慢/典型角满足 700 MHz setup、快角满足 hold，在提取寄生参数下顶层零 transition / 电容 / 扇出 / 布线 DRC 违例。作者指出最难的不是生成设计而是收敛：时序收敛后顶层仍余 553 个 max-transition 违例，首轮修复降至 347，第二轮结合驱动单元升尺寸与完整重实现降至 286（其中 271 个为上轮未违例的新违例），随后仅对实测违例点插入缓冲的两轮增量修复将其依次降至 7 与 0。结果是标称角下的收敛，而非流片就绪：在均匀片上偏差降额下顶层 hold 在约 0.4% 处失败。文中给出保证 LLM 编写的流程代码可安全运行（每次数小时、数百 GB 内存）的护栏及流片前仍需完成的检查清单，代码与 GDS 已公开。属「AI Agent / 对话式 LLM 驱动开源全流程 RTL→GDSII 实现与物理收敛」方向。</p>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+        <span class="tag">AI for EDA</span><span class="tag">智能体</span><span class="tag">对话式芯片设计</span><span class="tag">RTL到GDSII</span><span class="tag">OpenROAD</span><span class="tag">Yosys</span><span class="tag">时序收敛</span><span class="tag">ASAP7</span><span class="tag">cs.AR</span>
+      </div>
+      <a href="https://arxiv.org/abs/2612.36377" target="_blank">📄 arXiv</a>
+      &nbsp;<a class="local" href="2612.36377_ChipDesignByConversation.pdf">📥 本地PDF</a>
     </div>
   </div>
 </section>
