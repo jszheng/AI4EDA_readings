@@ -1,8 +1,30 @@
 {
   "lastUpdate": "2026-12-23",
   "cutoffDate": "2026-05-08",
-  "totalItems": 235,
+  "totalItems": 236,
   "items": [
+    {
+      "date": "2026-12-21",
+      "company": "OpenAI",
+      "title": "🚀 OpenAI 推出 Voyager 计划及首个模型 GPT-Ada：芯片设计居能力首位，从零生成 64 位乱序 RISC-V CPU 核，GDPx 芯片设计得分 37.1 为 Claude Fable 5.2 的两倍以上",
+      "link": "https://openai.com/index/voyager/",
+      "keywords": [
+        "OpenAI",
+        "Voyager",
+        "GPT-Ada",
+        "芯片设计",
+        "64位RISC-V",
+        "乱序执行",
+        "RTL",
+        "EDA",
+        "Spike",
+        "GDPx",
+        "SemiAnalysis",
+        "37.1",
+        "5.0倍",
+        "2026-12-21"
+      ]
+    },
     {
       "date": "2026-12-22",
       "company": "MiniMax / 华大九天 / 概伦电子 / 鸿芯微纳 / 芯和半导体 / EDA国创中心",
