@@ -166,6 +166,7 @@ window.SITE_MANIFEST = {
   ],
 
   dates: [
+    { date: "2026-12-24", title: "2026-12-24", count: 4, file: "content/dates/2026-12-24.html" },
     { date: "2026-12-23", title: "2026-12-23", count: 4, file: "content/dates/2026-12-23.html" },
     { date: "2026-12-21", title: "2026-12-21", count: 5, file: "content/dates/2026-12-21.html" },
     { date: "2026-12-18", title: "2026-12-18", count: 5, file: "content/dates/2026-12-18.html" },
