@@ -4,14 +4,15 @@
  */
 window.SITE_MANIFEST = {
   stats: {
-    papers: 506,
+    papers: 507,
     batches: 163,
     news: 277,
-    lastUpdate: "2026-12-23"
+    lastUpdate: "2026-12-24"
   },
 
   /* 侧边栏「按日期」视图 */
   latest: [
+    { date: "2026-12-24", title: "🔥 12-24 最新",  file: "content/latest/2026-12-24.html" },
     { date: "2026-12-23", title: "🔥 12-23 最新",  file: "content/latest/2026-12-23.html" },
     { date: "2026-12-21", title: "🔥 12-21 最新",  file: "content/latest/2026-12-21.html" },
     { date: "2026-12-18", title: "🔥 12-18 最新",  file: "content/latest/2026-12-18.html" },
