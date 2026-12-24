@@ -19,7 +19,7 @@
 <body>
 <header>
   <h1>📅 2026-12-24 动态</h1>
-  <p class="subtitle">论文 2 篇 · 行业动态 0 条 · 论文经 arxiv.org/abs 逐篇核验标题/作者/摘要/分类/提交日期一致，PDF 来自 arxiv.org/pdf 真实下载并校验 %PDF 头与 %%EOF</p>
+  <p class="subtitle">论文 3 篇 · 行业动态 0 条 · 论文经 arxiv.org/abs 逐篇核验标题/作者/摘要/分类/提交日期一致，PDF 来自 arxiv.org/pdf 真实下载并校验 %PDF 头与 %%EOF</p>
 </header>
 <section>
   <div class="abstracts">
@@ -44,6 +44,17 @@
       </div>
       <a href="https://arxiv.org/abs/2612.36650" target="_blank">📄 arXiv</a>
       &nbsp;<a class="local" href="../dates/2612.36650_MNSNet_IRDrop.pdf">📥 本地PDF</a>
+    </div>
+    <!-- PAPER:2612.35839 -->
+    <div class="abs-card">
+      <div class="src"><span class="dot"></span>arXiv · cs.LG / cs.AR · 21 Dec 2026 · Chen, Ruogu, Han, Jie</div>
+      <h4>📐 ScorePlace: Physical-Feedback Score-Based Diffusion for Timing-Aware Chip Placement——ScorePlace：物理反馈驱动的时序感知芯片布局分数扩散模型</h4>
+      <p>基于扩散的生成式布局器以电路图为输入，学习每个电路布局解的分布，单一模型即可生成多样布局并泛化到未见电路；但现有方法从离线合成数据集学习分布，而这些数据集由紧凑度、线长等代理目标优化得到，近期基准表明代理目标与布线后时序相关性很弱。ScorePlace 无需外部训练数据，从实测时序反馈学习生成式布局分布：自主生成候选，用廉价宏级特征分配固定的全局布线后评估预算，并按实测布线时序、线长与拥塞上的 Pareto 支配性与多样性对候选加权，再由分数扩散模型从反馈加权档案学习。训练完成后同一模型可为未见电路生成宏布局，或在不重训的情况下精化既有布局器的宏输出。在 6 个留出 ChiPBench 设计上，ScorePlace 在 4 个设计取得最佳平均布线后 WNS、5 个设计取得最佳 TNS；在 4 个未见 ICCAD2015 电路上精化解析布局时两项指标均改善；已被 DATE 2027 接收。属「物理设计 / 实测物理反馈门控的分数扩散时序感知布局」方向。</p>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+        <span class="tag">AI for EDA</span><span class="tag">物理设计</span><span class="tag">芯片布局</span><span class="tag">扩散模型</span><span class="tag">时序感知</span><span class="tag">物理反馈</span><span class="tag">ChiPBench</span><span class="tag">DATE2027</span><span class="tag">cs.LG</span>
+      </div>
+      <a href="https://arxiv.org/abs/2612.35839" target="_blank">📄 arXiv</a>
+      &nbsp;<a class="local" href="../dates/2612.35839_ScorePlace.pdf">📥 本地PDF</a>
     </div>
   </div>
 </section>

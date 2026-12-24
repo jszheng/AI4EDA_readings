@@ -7,9 +7,22 @@
 </head>
 <body>
 <section id="cat-physical">
-  <div class="section-title"><span class="icon">📐</span> 物理设计（128篇） <span class="line"></span></div>
+  <div class="section-title"><span class="icon">📐</span> 物理设计（129篇） <span class="line"></span></div>
   <p style="color:var(--muted);font-size:.85rem;margin-bottom:24px;">布局布线、PPA 优化、3D-IC、逻辑综合、布图规划、逆光刻</p>
   <div class="abstracts">
+    <!-- AI4EDA-1224:2612.35839 -->
+    <div class="abs-card">
+      <span class="badge-new">NEW</span>
+      <div class="abs-title">📐 ScorePlace: Physical-Feedback Score-Based Diffusion for Timing-Aware Chip Placement——ScorePlace：物理反馈驱动的时序感知芯片布局分数扩散模型</div>
+      <div class="abs-meta">arXiv:2612.35839 · cs.LG / cs.AR · 21 Dec 2026 · Chen, Ruogu, Han, Jie</div>
+      <div class="abs-body">基于扩散的生成式布局器以电路图为输入，学习每个电路布局解的分布，单一模型即可生成多样布局并泛化到未见电路；但现有方法从离线合成数据集学习分布，而这些数据集由紧凑度、线长等代理目标优化得到，近期基准表明代理目标与布线后时序相关性很弱。ScorePlace 无需外部训练数据，从实测时序反馈学习生成式布局分布：自主生成候选，用廉价宏级特征分配固定的全局布线后评估预算，并按实测布线时序、线长与拥塞上的 Pareto 支配性与多样性对候选加权，再由分数扩散模型从反馈加权档案学习。训练完成后同一模型可为未见电路生成宏布局，或在不重训的情况下精化既有布局器的宏输出。在 6 个留出 ChiPBench 设计上，ScorePlace 在 4 个设计取得最佳平均布线后 WNS、5 个设计取得最佳 TNS；在 4 个未见 ICCAD2015 电路上精化解析布局时两项指标均改善；已被 DATE 2027 接收。属「物理设计 / 实测物理反馈门控的分数扩散时序感知布局」方向。</div>
+      <div class="abs-links">
+        <a href="https://arxiv.org/abs/2612.35839" target="_blank">📄 arXiv</a>
+        <a class="local" href="../dates/2612.35839_ScorePlace.pdf">📥 本地PDF</a>
+      </div>
+      <span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">AI for EDA</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">物理设计</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">芯片布局</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">扩散模型</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">时序感知</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">物理反馈</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">ChiPBench</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">DATE2027</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">cs.LG</span>
+    </div>
+
     <!-- AI4EDA-1224:2612.36650 -->
     <div class="abs-card">
       <span class="badge-new">NEW</span>
