@@ -3,6 +3,12 @@
 自动化脚本：ai4eda 每日文献 & 新闻搜索
 运行节奏：工作日 05:00 (GMT+8)
 
+## 2026-12-24 执行摘要（scope=paper）
+> **结果状态**：✅ 论文 +4（ROOT 2612.36620 / MNS-Net 2612.36650 / ScorePlace 2612.35839 / AgenticDTCO 2612.34201）经逐篇 arxiv abs 实时逐字核验 + 真实 PDF（%PDF-1.7 + %%EOF）校验，已逐篇增量 commit b234baa / 827b80d / 1589ac0 / 2029cb3 + memory index 1920c9b 并 push origin/main；manifest papers 506→510、dates[12-24].count 4、lastUpdate 2026-12-24（batches/news 维持 163/277）；rtl 128→129、physical 127→129、agent 64→65。详细一行索引见 `.workbuddy/automations/ai4eda/memory.md`。
+
+## 2026-12-23 执行摘要（scope=paper）
+> **结果状态**：✅ 论文 +2（DeltaMap 2612.36630 / Chip Design by Conversation 2612.36377）经逐篇 arxiv abs 实时逐字核验 + 真实 PDF（%PDF-1.7 + %%EOF）校验，已增量 commit 602fd17 / 8a5afcb + memory index 1fd573b 并 push origin/main；manifest papers 504→506、dates[12-23].count 2、lastUpdate 2026-12-23（batches 维持 163）；physical 126→127、agent 63→64。排除 MetaEDA-Bench(2612.35130，8.69MB PDF 限速下载不完整)、ROOT(2612.36620，abs 抓取失败)。详细一行索引见 `.workbuddy/automations/ai4eda/memory.md`。
+
 ## 2026-12-21 执行摘要（scope=paper）
 > **结果状态**：✅ 论文 +3（RTLStrategist 2612.28436 / VeriMA 2612.23601 / ATLAS 2612.27623）经逐篇 abs 逐字核验 + 真实 PDF（%PDF-1.7 + %%EOF）校验，已增量 commit 1c71f30 / 625fd0b / dd1f868 并 push origin/main；manifest papers 501→504、dates[12-21].count 3、lastUpdate 2026-12-21（batches 维持 163）；rtl 126→128、agent 62→63。排除 Yield-Aware I/O Planning(2612.27558，无 AI 方法)。详细一行索引见 `.workbuddy/automations/ai4eda/memory.md`。
 
