@@ -7,9 +7,21 @@
 </head>
 <body>
 <section id="cat-analog">
-  <div class="section-title"><span class="icon">🔬</span> 模拟与架构（81篇） <span class="line"></span></div>
+  <div class="section-title"><span class="icon">🔬</span> 模拟与架构（82篇） <span class="line"></span></div>
   <p style="color:var(--muted);font-size:.85rem;margin-bottom:24px;">模拟 IC、FPGA、体系结构、电路仿真、多物理场</p>
   <div class="abstracts">
+    <!-- AI4EDA-1225:2612.38761 -->
+    <div class="abs-card">
+      <span class="badge-new">NEW</span>
+      <div class="abs-title">🔬 AnaGlyph: Contrastive Representation Learning for a Topology-Aware LLM on Analog Circuit Netlists——AnaGlyph：面向模拟电路网表拓扑感知 LLM 的对比表示学习</div>
+      <div class="abs-meta">arXiv:2612.38761 · cs.LG / cs.AR · 23 Dec 2026 · Mohsen Ahmadzadeh, Jiaqi Wang, Georges Gielen</div>
+      <div class="abs-body">基于 LLM 的模拟 EDA 可支持网表生成、文档、检索、纠错与尺寸设计支持，但受制于表示错配：SPICE 原生网表的功能语义由拓扑与器件角色承载，通用语言模型却主要将其当作 token 序列；器件重命名或行重排等无害编辑会大幅改变表层文本而不改变电路，而开路、短路、极性引脚交换或器件突变等小幅局部编辑则可能保持文本相似却破坏连通性。AnaGlyph 在原生 SPICE 网表上适配 Qwen3-14B 解码器，采用拓扑对比学习、网表-文本对齐与仅响应语言建模：对比训练拉近保拓扑视图、推远无关电路与破坏拓扑的变体。语料由 1,045 条电路记录扩展为约 58k 对比视图与 8k 文本产物。在统一评测协议下，相对仅响应 SFT，拓扑等价 F1 从 10.8% 提升至 62.9%，意图检索 R@1 从 12.4% 提升至 35.8%，NetlistQA 可靠准确率从 65.9% 提升至 83.7%；训练数据中 16 个电路族的受控生成 pass@1 从 40.3% 提升至 57.8%，合法功能变更成对排序 21/24 正确，独立作者问题可靠准确率 79.2%（SFT 为 64.6%）。属「模拟与架构 / 拓扑感知对比学习驱动的模拟网表 LLM」方向。</div>
+      <div class="abs-links">
+        <a href="https://arxiv.org/abs/2612.38761" target="_blank">📄 arXiv</a>
+        <a class="local" href="../dates/2612.38761_AnaGlyph.pdf">📥 本地PDF</a>
+      </div>
+      <span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">AI for EDA</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">模拟与架构</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">模拟网表</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">对比学习</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">拓扑感知</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">Qwen3-14B</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">SPICE</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">cs.LG</span>
+    </div>
     <!-- AI4EDA-1217:2612.23942 -->
     <div class="abs-card">
       <span class="badge-new">NEW</span>
