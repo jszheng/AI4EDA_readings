@@ -1,3 +1,45 @@
+# AI4EDA 新闻段自动化运行记录 — 2026-12-25
+
+## 2026-12-25 · 新闻段（scope=news，自动化触发，unattended）
+
+- 收录 0 条（+0），未触发超时截断，也非「无法核验跳过」；联网正常，逐源核验后当日无 12-24~25 新的、URL 200 且内容吻合的 AI4EDA 行业动态（公司/产品/合作/融资），按「宁可 +0~1 条」不写入新闻卡、不做空提交。
+- 核验结果：SemiEngineering 首页/feed/WP API 最新 12-23、Synopsys 官方新闻页最新 12-18、Silvaco 最新 12-15（已收）、NVIDIA 博客 RSS 最新 12-17、Cadence 新闻室 JS 列表为空、WIR 栏目页 200 无 #169。
+- 排除：MiniMax×4 家国产 EDA 与 OpenAI Voyager/GPT-Ada（12-23 已收同事件，12-24 各稿均复盘）、南京大学×华为 arXiv 论文报道（学术论文非公司动态）、Cadence×瑞萨 94% 与西门子收购 Breker（已收）、瑞萨×Atom 人形机器人芯片/三星电机玻璃基板/SK 海力士基金（非 EDA）、各观点与年度回顾文。
+- 计数未变：manifest.stats.news=277、dates[12-25].count=2（当日论文段 2 论文卡）、news_memory.json 236 条/lastUpdate=12-23、新闻页 219 卡。已在 .workbuddy/automations/ai4eda/memory.md 顶部索引追加一行并显式路径提交推送。
+
+---
+
+# AI4EDA 新闻段自动化运行记录 — 2026-12-24
+
+## 2026-12-24 · 新闻段（scope=news，自动化触发，unattended）
+
+- 收录 0 条（+0），未触发超时截断，也非「无法核验跳过」；联网正常，逐源核验后当日无 12-23~24 新的、URL 200 且内容吻合的 AI4EDA 行业动态（公司/产品/合作/融资），按「宁可 +0~1 条」不写入任何新闻卡，避免重复或幻觉。
+- 核验结果：SemiEngineering WIR#168（200，datePublished 2026-12-18，子项 Silvaco FTCO/BIS 管制等均已收录或属政策）、Physics Matters More In AI-Driven EDA（200，12-22 观点文）、WIR#169（404）；Synopsys 官方新闻页最新为 12-18 四十周年（已排除），Siemens 新闻中心最新 12-17，NVIDIA 博客 RSS 最新 12-17，Cadence 新闻室列表为 JS 动态空内容。
+- 排除：MiniMax×4 家国产 EDA 及 Analog Design Bench（12-23 已收同事件，官方 blog/每经/腾讯/中新网稿均为复盘）、OpenAI Voyager/GPT-Ada（12-23 已收）、逆矩阵 PhysisSilicon（12-21 已收）、ChipAgents $50M A1（旧轮次，7-31 已收更大 A2）、ARM AGI CPU（芯片产品非 EDA）、每日经济新闻 12-24「AI4Chip」访谈（观点）、12-24 CEIA 芯和半导体演讲预告（微信隐藏链接无法 HTTP 核验）。
+- 计数未变：manifest.stats.news=277、news_memory.json 236 条/lastUpdate=12-23/cutoffDate=2026-05-08、新闻页 219 卡/TOC 99；当日 date/latest 论文段 4 论文卡保持，subtitle 不改。补正论文段遗漏：manifest.dates 顶部插入 12-24（count=4），显式路径 git add manifest.js → commit 85c23df → push origin/main 成功（无 git add .）。已在 .workbuddy/automations/ai4eda/memory.md 顶部索引追加一行。
+
+---
+
+# AI4EDA 新闻段自动化运行记录 — 2026-12-23
+
+## 2026-12-23 · 新闻段（scope=news，自动化触发，unattended）
+
+- 收录 2 条行业动态，均 URL HTTP 200 + 页面标题/日期/正文逐项比对 + 去重 + 非 arXiv/征稿：① MiniMax 12-22 联合华大九天、概伦电子、鸿芯微纳、芯和半导体及 EDA 国创中心达成战略合作（中证网 12-23 08:59 稿 + 腾讯新闻 200，分工涵盖芯片设计智能体/模拟/数字/封装；M4 已结合国产 EDA 完成百万门级加速器并在双 FPGA 平台通过硬件验证）；② OpenAI 12-21 推出 Voyager 计划及首个模型 GPT-Ada（openai.com/index/voyager/ 200，芯片设计居能力首位：从零生成 64 位乱序 RISC-V CPU 核，90% 合格设计平均估算吞吐 5.0× 参考核，GDPx 37.1 vs Claude Fable 5.2 15.6）。排除：SemiEngineering Blog Review Dec 23（观点汇总）、MetaEDA-Bench（学术论文报道，论文段已因 PDF 不完整跳过）、逆矩阵 PhysisSilicon（12-21 已收）、Synopsys 40 周年/CES 2027（非新 AI4EDA 实质公告）、芯和半导体签约单方稿（与①同公司同事件）。
+- 当日 date/latest 已由论文段创建（2 论文卡）→ 各追加 2 新闻卡（共 4 卡）并更新 subtitle；papers/index 跳转已指 12-23，无需重做。计数：manifest.news 275→277、dates[12-23].count 2→4；新闻页卡片 217→219、TOC 97→99；JSON totalItems 234→236、lastUpdate→12-23；cutoffDate 维持 2026-05-08（仅追加，legacy 旧条目保留未动）。
+- 提交：显式路径 git add（5 文件，无 git add .）→ 逐条增量 commit c8b9375 / e182165 + 新闻页计数修正 647427f → push origin/main 成功。全程约 8 分钟未触发超时截断；联网正常，无幻觉。已在 .workbuddy/automations/ai4eda/memory.md 顶部索引追加一行。
+
+---
+
+# AI4EDA 新闻段自动化运行记录 — 2026-12-21
+
+## 2026-12-21 · 新闻段（scope=news，自动化触发，unattended）
+
+- 收录 2 条行业动态，均 URL HTTP 200 + 页面标题/日期/数字逐项比对 + 去重 + 非 arXiv/征稿：① 逆矩阵×芯联×中晶新源 12-18 发布 PhysisSilicon 世界模型驱动 AI for ChipDesign 框架（SGT 比导通电阻 -51.7%）；② 中科院软件所 12-19 发布源生·启蒙 / 源证平台（智能体 + 神经符号融合统一验证 C/Chisel/SV）。排除 Synopsys×OpenAI 9-30 旧事件复盘、easyeda-agent 同类已收、Cadence 瑞萨与 Siemens 3D IC 旧闻。
+- 当日 date/latest 已由论文段创建（3 论文卡）→ 各追加 2 新闻卡（共 5 卡）并更新 subtitle；papers/index 跳转已指 12-21，无需重做。计数：manifest.news 273→275、dates[12-21].count 3→5；新闻页卡片 215→217、TOC 95→97；JSON totalItems 232→234、lastUpdate→12-21；cutoffDate 维持 2026-05-08。
+- 提交：显式路径 git add（5 文件，无 git add .）→ 逐条增量 commit 6a0fac0 / b343567 → push origin/main 成功。全程约 4 分钟未触发超时截断；联网正常，无幻觉。已在 .workbuddy/automations/ai4eda/memory.md 顶部索引追加一行。
+
+---
+
 # AI4EDA 新闻段自动化运行记录 — 2026-12-18
 
 ## 2026-12-18 · 新闻段（scope=news，自动化触发，unattended）
