@@ -1,3 +1,14 @@
+# AI4EDA 新闻段自动化运行记录 — 2026-12-28
+
+## 2026-12-28 · 新闻段（scope=news，自动化触发，unattended）
+
+- 收录 0 条（+0），未触发超时截断，也非「无法核验跳过」；联网正常，逐源核验后当日无 12-24~28 新的、URL 200 且内容吻合的 AI4EDA 行业动态（公司/产品/合作/融资），按「宁可 +0~1 条」不写入新闻卡、不做空提交。
+- 核验结果：SemiEngineering WP API 最新 12-23（WIR#169 未出），Synopsys 官方新闻页最新 12-18、Silvaco 最新 12-15（已收）、NVIDIA 博客 RSS 最新 12-17、Cadence 新闻室 JS 列表为空/403、Siemens 官方新闻页 404。
+- 排除：MiniMax×4 家国产 EDA 与 OpenAI Voyager/GPT-Ada（12-23 已收同事件，12-24~28 各中英文稿均为复盘）、Cadence×瑞萨 94%（12-18 已收）、嘉立创 EDA 专业版 CLI/MCP（12-08 已收，12-28 经济参考报/证券时报稿为复盘）、燧原关联交易与高盛目标价（资本/研报）、南大华为 arXiv 论文报道（学术论文）、BIS 断供传闻（政策未证实）、SK 海力士 HBM4E 与地平线×比亚迪（非 EDA）、各观点与年度回顾文。
+- 计数未变：manifest.stats.news=277、dates[12-28].count=4（当日论文段 4 论文卡，papers/index 跳转已指 12-28）、news_memory.json 236 条/lastUpdate=12-23、新闻页 219 卡。已在 .workbuddy/automations/ai4eda/memory.md 顶部索引追加一行并显式路径提交推送。
+
+---
+
 # AI4EDA 新闻段自动化运行记录 — 2026-12-25
 
 ## 2026-12-25 · 新闻段（scope=news，自动化触发，unattended）
