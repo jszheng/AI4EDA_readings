@@ -7,9 +7,22 @@
 </head>
 <body>
 <section id="cat-verify">
-  <div class="section-title"><span class="icon">✅</span> 功能验证（73篇） <span class="line"></span></div>
+  <div class="section-title"><span class="icon">✅</span> 功能验证（74篇） <span class="line"></span></div>
   <p style="color:var(--muted);font-size:.85rem;margin-bottom:24px;">形式验证、UVM、断言生成、测试生成、覆盖率</p>
   <div class="abstracts">
+    <!-- AI4EDA-1228:2612.40530 -->
+    <div class="abs-card">
+      <span class="badge-new">NEW</span>
+      <div class="abs-title">✅ StimForge: Branched Simulator-in-the-Loop Reinforcement Learning for Coverage Closure——StimForge：面向覆盖收敛的分支式仿真器内环强化学习</div>
+      <div class="abs-meta">arXiv:2612.40530 · cs.AR · 24 Dec 2026 · Abdollahi, Armin, Ashrafi, Negin, Kamal, Mehdi, Pedram, Massoud</div>
+      <div class="abs-body">覆盖收敛（编写并精炼激励直至被测设计覆盖率达标）是硬件验证中最耗人力的环节之一。基于仿真反馈的强化学习（RL）语言模型已能生成并改进 testbench，但标准 RL 独立采样多条收敛运行，将仿真预算均匀分配，且仅以最终成败奖励每条运行中的所有 testbench。StimForge 提出仿真器内环 RL：读取覆盖率报告决定仿真预算投向，在覆盖率停滞的迭代处分叉收敛运行，并在整棵分叉树上归一化奖励，使共享 testbench 获得所有经过它的运行结果的信用。方法模型无关，每个训练设计最多 66 次仿真，推理成本与基座模型相同。在 8 个最大 30B 的开源模型上均提升 CVDP-ECov 表现：Pass@1 提升 3.3–10.4 点（平均 6.6 点），Cov@1 平均提升 5.4 点；最强 4B testbench 模型 Pass@1 从 69.2%→76.4%、Cov@1 从 90.4%→92.1%。同等仿真预算下停滞引导分叉达 76.4% Pass@1，优于独立运行 71.6% 与随机/token 熵/最低覆盖率分叉 73.3%–74.5%；树相对信用较按运行信用再高 4.1 点。属「功能验证 / 覆盖率报告驱动的分支式仿真器内环强化学习」方向。</div>
+      <div class="abs-links">
+        <a href="https://arxiv.org/abs/2612.40530" target="_blank">📄 arXiv</a>
+        <a class="local" href="../dates/2612.40530_StimForge.pdf">📥 本地PDF</a>
+      </div>
+      <span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">AI for EDA</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">功能验证</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">覆盖收敛</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">强化学习</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">仿真器内环</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">testbench生成</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">CVDP-ECov</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">cs.AR</span>
+    </div>
+
     <!-- AI4EDA-1218:2612.25480 -->
     <div class="abs-card">
       <span class="badge-new">NEW</span>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="../style.css" />
+  <script src="../toggle.js"></script>  <style>
+    .abstracts { display: flex; flex-direction: column; gap: 14px; margin-top: 4px; }
+    .abs-card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 18px 20px; position: relative; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,.06), 0 1px 2px rgba(0,0,0,.04); margin-bottom: 14px; transition: box-shadow .25s; }
+    .abs-card:hover { box-shadow: 0 4px 12px rgba(0,0,0,.08); }
+    .abs-card .src { font-size: .75rem; color: #94a3b8; margin-bottom: 5px; display: flex; align-items: center; gap: 6px; }
+    .abs-card .dot { width: 6px; height: 6px; border-radius: 50%; background: #0ea5e9; flex-shrink: 0; }
+    .abs-card h4 { font-size: .92rem; font-weight: 600; margin-bottom: 7px; line-height: 1.45; color: #1e293b; }
+    .abs-card p { font-size: .84rem; color: #334155; line-height: 1.6; margin-bottom: 10px; }
+    .abs-card a { color: #0ea5e9; text-decoration: none; font-size: .8rem; font-weight: 500; }
+    .abs-card a:hover { opacity: .75; }
+    .tag { display: inline-block; background: #f1f5f9; color: #475569; font-size: .7rem; padding: 2px 8px; border-radius: 4px; margin-right: 4px; }
+    </style>
+</head>
+<body>
+<header>
+  <h1>📅 2026-12-28 动态</h1>
+  <p class="subtitle">论文 1 篇 · 行业动态 0 条 · 论文经 arxiv.org/abs 逐篇核验标题/作者/摘要/分类/提交日期一致，PDF 来自 arxiv.org/pdf 真实下载并校验 %PDF 头与 %%EOF</p>
+</header>
+<section>
+  <div class="abstracts">
+    <!-- PAPER:2612.40530 -->
+    <div class="abs-card">
+      <div class="src"><span class="dot"></span>arXiv · cs.AR · 24 Dec 2026 · Armin Abdollahi, Negin Ashrafi, Mehdi Kamal, Massoud Pedram</div>
+      <h4>✅ StimForge: Branched Simulator-in-the-Loop Reinforcement Learning for Coverage Closure——StimForge：面向覆盖收敛的分支式仿真器内环强化学习</h4>
+      <p>覆盖收敛（编写并精炼激励直至被测设计覆盖率达标）是硬件验证中最耗人力的环节之一。基于仿真反馈的强化学习（RL）语言模型已能生成并改进 testbench，但标准 RL 独立采样多条收敛运行，将仿真预算均匀分配，且仅以最终成败奖励每条运行中的所有 testbench。StimForge 提出仿真器内环 RL：读取覆盖率报告决定仿真预算投向，在覆盖率停滞的迭代处分叉收敛运行，并在整棵分叉树上归一化奖励，使共享 testbench 获得所有经过它的运行结果的信用。方法模型无关，每个训练设计最多 66 次仿真，推理成本与基座模型相同。在 8 个最大 30B 的开源模型上均提升 CVDP-ECov 表现：Pass@1 提升 3.3–10.4 点（平均 6.6 点），Cov@1 平均提升 5.4 点；最强 4B testbench 模型 Pass@1 从 69.2%→76.4%、Cov@1 从 90.4%→92.1%。同等仿真预算下停滞引导分叉达 76.4% Pass@1，优于独立运行 71.6% 与随机/token 熵/最低覆盖率分叉 73.3%–74.5%；树相对信用较按运行信用再高 4.1 点。属「功能验证 / 覆盖率报告驱动的分支式仿真器内环强化学习」方向。</p>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+        <span class="tag">AI for EDA</span><span class="tag">功能验证</span><span class="tag">覆盖收敛</span><span class="tag">强化学习</span><span class="tag">仿真器内环</span><span class="tag">testbench生成</span><span class="tag">CVDP-ECov</span><span class="tag">cs.AR</span>
+      </div>
+      <a href="https://arxiv.org/abs/2612.40530" target="_blank">📄 arXiv</a>
+      &nbsp;<a class="local" href="2612.40530_StimForge.pdf">📥 本地PDF</a>
+    </div>
+  </div>
+</section>
+</body>
+</html>
