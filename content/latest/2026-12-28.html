@@ -19,7 +19,7 @@
 <body>
 <header>
   <h1>📅 2026-12-28 动态</h1>
-  <p class="subtitle">论文 1 篇 · 行业动态 0 条 · 论文经 arxiv.org/abs 逐篇核验标题/作者/摘要/分类/提交日期一致，PDF 来自 arxiv.org/pdf 真实下载并校验 %PDF 头与 %%EOF</p>
+  <p class="subtitle">论文 2 篇 · 行业动态 0 条 · 论文经 arxiv.org/abs 逐篇核验标题/作者/摘要/分类/提交日期一致，PDF 来自 arxiv.org/pdf 真实下载并校验 %PDF 头与 %%EOF</p>
 </header>
 <section>
   <div class="abstracts">
@@ -33,6 +33,17 @@
       </div>
       <a href="https://arxiv.org/abs/2612.40530" target="_blank">📄 arXiv</a>
       &nbsp;<a class="local" href="../dates/2612.40530_StimForge.pdf">📥 本地PDF</a>
+    </div>
+    <!-- PAPER:2612.40506 -->
+    <div class="abs-card">
+      <div class="src"><span class="dot"></span>arXiv · cs.AR · 24 Dec 2026 · Armin Abdollahi, Negin Ashrafi, Mehdi Kamal, Massoud Pedram</div>
+      <h4>⚡ HiVa-GRPO: Calibrated Hints and Harder Variants for Reinforcement Learning of Verilog Generation——HiVa-GRPO：面向 Verilog 生成强化学习的校准提示与加难变体</h4>
+      <p>可验证奖励强化学习（RLVR）已成为训练 LLM 编写 Verilog 的主流范式，GRPO 最为常用；但 GRPO 仅从奖励有差异的 rollout 组学习，而已验证 Verilog 语料中大量题目要么全通过（无梯度）、要么全失败（部分信用奖励至多偏好稍好的错误设计），现有流程直接丢弃这些零梯度样本。HiVa-GRPO 在两种情形下恢复学习信号：对策略无法解决的题目给出校准后的提示规格降低难度；对已掌握的题目构造带独立参考设计与 testbench 的更难变体，且须经仿真检查后才接纳。所有提示与变体均依策略校准，仅增加训练分组，完整保留原版 GRPO 更新。仅用 600 道训练题应用于 CodeV-R1，HiVa-GRPO 在 VerilogEval v2 达 71.3% pass@1、RTLLM v2 达 71.2% pass@1，创 7B Verilog 模型新 SOTA；另三种经 RL/偏好优化训练的 Verilog 模型各提升 1.9–4.7 点 pass@1，通用代码模型提升约 10 点，在相同 rollout 数下超过原版 GRPO。属「RTL 生成 / 校准提示与加难变体驱动的 GRPO 可验证奖励强化学习」方向。</p>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+        <span class="tag">AI for EDA</span><span class="tag">RTL生成</span><span class="tag">Verilog生成</span><span class="tag">GRPO</span><span class="tag">强化学习</span><span class="tag">可验证奖励</span><span class="tag">VerilogEval-v2</span><span class="tag">RTLLM-v2</span><span class="tag">cs.AR</span>
+      </div>
+      <a href="https://arxiv.org/abs/2612.40506" target="_blank">📄 arXiv</a>
+      &nbsp;<a class="local" href="../dates/2612.40506_HiVa_GRPO.pdf">📥 本地PDF</a>
     </div>
   </div>
 </section>
