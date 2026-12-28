@@ -7,9 +7,22 @@
 </head>
 <body>
 <section id="cat-analog">
-  <div class="section-title"><span class="icon">🔬</span> 模拟与架构（82篇） <span class="line"></span></div>
+  <div class="section-title"><span class="icon">🔬</span> 模拟与架构（83篇） <span class="line"></span></div>
   <p style="color:var(--muted);font-size:.85rem;margin-bottom:24px;">模拟 IC、FPGA、体系结构、电路仿真、多物理场</p>
   <div class="abstracts">
+    <!-- AI4EDA-1228:2612.41230 -->
+    <div class="abs-card">
+      <span class="badge-new">NEW</span>
+      <div class="abs-title">🔬 Machine learning for analog IC design: a label-free neural operator trained on electrostatic energy——模拟 IC 设计的机器学习：基于静电能训练的无标签神经算子</div>
+      <div class="abs-meta">arXiv:2612.41230 · cs.CE · 24 Dec 2026 · Qian, Chengcheng, Wang, Gang, Xu, Lutianze, Feng, Xue</div>
+      <div class="abs-body">模拟集成电路版图后仿真决定流片成败，其可信度取决于寄生参数提取精度；电荷存储与转移关键节点的寄生电容会严重劣化电性能。精确场求解器慢，而学习式提取器需费力标注、缺乏误差保证与物理约束。本文试图消除试错闭环中几何、规则、电量与工程经验之间的跨语言翻译，将几何、材料与静电方程统一表达为静电能——其极小值给出电容——并让神经算子在无标签条件下学习该极小化，使同一能量泛函同时充当训练损失、电容读数与版图梯度。在 CapBench（SkyWater 130nm、NanGate 45nm）上，总电容误差约 0.9%，低于使用全部标签的监督模型 1.75%–3.86%，与场求解器间分歧相当；直接应用于未标注真实版图时，留出设计读数仅比同网格有限元解高 1.3%；沿算子能量梯度调整开源 ADC 中电容阵列布线，使最高位电容比值偏差从 0.34% 降至 0.08%。属「模拟与架构 / 物理能量泛函驱动的无标签神经算子寄生电容提取与版图优化」方向。</div>
+      <div class="abs-links">
+        <a href="https://arxiv.org/abs/2612.41230" target="_blank">📄 arXiv</a>
+        <a class="local" href="../dates/2612.41230_ElectrostaticNeuralOperator.pdf">📥 本地PDF</a>
+      </div>
+      <span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">AI for EDA</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">模拟与架构</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">寄生电容提取</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">神经算子</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">无标签学习</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">静电能</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">CapBench</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">cs.CE</span>
+    </div>
+
     <!-- AI4EDA-1225:2612.38761 -->
     <div class="abs-card">
       <span class="badge-new">NEW</span>
