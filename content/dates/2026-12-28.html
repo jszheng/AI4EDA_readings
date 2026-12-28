@@ -19,7 +19,7 @@
 <body>
 <header>
   <h1>📅 2026-12-28 动态</h1>
-  <p class="subtitle">论文 2 篇 · 行业动态 0 条 · 论文经 arxiv.org/abs 逐篇核验标题/作者/摘要/分类/提交日期一致，PDF 来自 arxiv.org/pdf 真实下载并校验 %PDF 头与 %%EOF</p>
+  <p class="subtitle">论文 3 篇 · 行业动态 0 条 · 论文经 arxiv.org/abs 逐篇核验标题/作者/摘要/分类/提交日期一致，PDF 来自 arxiv.org/pdf 真实下载并校验 %PDF 头与 %%EOF</p>
 </header>
 <section>
   <div class="abstracts">
@@ -44,6 +44,17 @@
       </div>
       <a href="https://arxiv.org/abs/2612.40506" target="_blank">📄 arXiv</a>
       &nbsp;<a class="local" href="2612.40506_HiVa_GRPO.pdf">📥 本地PDF</a>
+    </div>
+    <!-- PAPER:2612.40697 -->
+    <div class="abs-card">
+      <div class="src"><span class="dot"></span>arXiv · cs.AR / cs.AI · 24 Dec 2026 · Yan Tan, Xiangchen Meng, Zijun Jiang, Yangdi Lyu</div>
+      <h4>⚡ DeRTL: Decoupling Design Reasoning from Implementation for Agentic RTL Generation——DeRTL：面向智能体式 RTL 生成的设计推理与实现解耦</h4>
+      <p>用 LLM 生成多模块 RTL 设计必须保证跨模块边界行为一致；现有流程把规格推理与 RTL 实现纠缠在单步生成中，跨模块传播的集成失败掩盖了根因。DeRTL 通过三类契约将设计推理与 RTL 实现解耦：从自然语言规格推导结构、协议与功能契约，显式化模块接口、交互时序与功能行为，为每个模块提供聚焦的生成上下文；经多 IR 静态 lint 后，验证过的契约被编译为可执行中间表示（IR）作为参考模型，基于 SMT 的有界可达性分析在协议约束下生成测试，并逐周期比对 RTL 输出与 IR；发生集成失败时重放各实例的已记录输入，将故障定位到模块逻辑或实例连接后再修复。在含三个及以上模块的 ChipVerilog 任务上，DeRTL 跨三个 LLM 取得 52.94%–58.82% pass@5，而直接生成为 0%。属「RTL 生成 / 契约解耦的可执行 IR 参考模型与故障定位智能体」方向。</p>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+        <span class="tag">AI for EDA</span><span class="tag">RTL生成</span><span class="tag">多模块设计</span><span class="tag">智能体</span><span class="tag">契约驱动</span><span class="tag">SMT</span><span class="tag">可执行IR</span><span class="tag">ChipVerilog</span><span class="tag">cs.AR</span>
+      </div>
+      <a href="https://arxiv.org/abs/2612.40697" target="_blank">📄 arXiv</a>
+      &nbsp;<a class="local" href="2612.40697_DeRTL.pdf">📥 本地PDF</a>
     </div>
   </div>
 </section>

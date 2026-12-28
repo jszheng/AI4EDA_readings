@@ -7,9 +7,22 @@
 </head>
 <body>
 <section id="cat-rtl">
-  <div class="section-title"><span class="icon">⚡</span> RTL生成（130篇） <span class="line"></span></div>
+  <div class="section-title"><span class="icon">⚡</span> RTL生成（131篇） <span class="line"></span></div>
   <p style="color:var(--muted);font-size:.85rem;margin-bottom:24px;">LLM / AI 辅助 Verilog / RTL 代码生成与调试</p>
   <div class="abstracts">
+    <!-- AI4EDA-1228:2612.40697 -->
+    <div class="abs-card">
+      <span class="badge-new">NEW</span>
+      <div class="abs-title">⚡ DeRTL: Decoupling Design Reasoning from Implementation for Agentic RTL Generation——DeRTL：面向智能体式 RTL 生成的设计推理与实现解耦</div>
+      <div class="abs-meta">arXiv:2612.40697 · cs.AR / cs.AI · 24 Dec 2026 · Tan, Yan, Meng, Xiangchen, Jiang, Zijun, Lyu, Yangdi</div>
+      <div class="abs-body">用 LLM 生成多模块 RTL 设计必须保证跨模块边界行为一致；现有流程把规格推理与 RTL 实现纠缠在单步生成中，跨模块传播的集成失败掩盖了根因。DeRTL 通过三类契约将设计推理与 RTL 实现解耦：从自然语言规格推导结构、协议与功能契约，显式化模块接口、交互时序与功能行为，为每个模块提供聚焦的生成上下文；经多 IR 静态 lint 后，验证过的契约被编译为可执行中间表示（IR）作为参考模型，基于 SMT 的有界可达性分析在协议约束下生成测试，并逐周期比对 RTL 输出与 IR；发生集成失败时重放各实例的已记录输入，将故障定位到模块逻辑或实例连接后再修复。在含三个及以上模块的 ChipVerilog 任务上，DeRTL 跨三个 LLM 取得 52.94%–58.82% pass@5，而直接生成为 0%。属「RTL 生成 / 契约解耦的可执行 IR 参考模型与故障定位智能体」方向。</div>
+      <div class="abs-links">
+        <a href="https://arxiv.org/abs/2612.40697" target="_blank">📄 arXiv</a>
+        <a class="local" href="../dates/2612.40697_DeRTL.pdf">📥 本地PDF</a>
+      </div>
+      <span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">AI for EDA</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">RTL生成</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">多模块设计</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">智能体</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">契约驱动</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">SMT</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">可执行IR</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">ChipVerilog</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">cs.AR</span>
+    </div>
+
     <!-- AI4EDA-1228:2612.40506 -->
     <div class="abs-card">
       <span class="badge-new">NEW</span>
