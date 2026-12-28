@@ -3,6 +3,9 @@
 自动化脚本：ai4eda 每日文献 & 新闻搜索
 运行节奏：工作日 05:00 (GMT+8)
 
+## 2026-12-28 执行摘要（scope=paper）
+> **结果状态**：✅ 论文 +4（StimForge 2612.40530 / HiVa-GRPO 2612.40506 / DeRTL 2612.40697 / ElectrostaticNeuralOperator 2612.41230）经逐篇 arxiv abs 实时逐字核验 + 真实 PDF（%PDF-1.7 + %%EOF）校验，逐篇增量 commit 678af3b / 58dd9d5 / ee36933 / c785cf8 并 push origin/main；manifest papers 512→516、dates[12-28].count=4、lastUpdate 2026-12-28（batches/news 维持 163/277）；verify 73→74、rtl 129→131、analog 82→83。详细一行索引见 `.workbuddy/automations/ai4eda/memory.md`。
+
 ## 2026-12-25 执行摘要（scope=paper）
 > **结果状态**：✅ 论文 +2（AnaGlyph 2612.38761 / EvoFFT 2612.38323）经逐篇 arxiv abs 实时逐字核验 + 真实 PDF（%PDF-1.7 + %%EOF）校验，逐篇增量 commit 76d15da / 9bfc60f 并 push origin/main；manifest papers 510→512、dates[12-25].count 2、lastUpdate 2026-12-25（batches/news 维持 163/277）；analog 81→82、physical 129→130。排除 OpenPDK(2612.38515，无 AI 方法)、Making Heterogeneity Count(2612.39325，AI-HPC 解析评估器非 EDA 工具链)。详细一行索引见 `.workbuddy/automations/ai4eda/memory.md`。
 
