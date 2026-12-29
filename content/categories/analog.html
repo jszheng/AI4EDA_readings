@@ -7,10 +7,23 @@
 </head>
 <body>
 <section id="cat-analog">
-  <div class="section-title"><span class="icon">🔬</span> 模拟与架构（84篇） <span class="line"></span></div>
+  <div class="section-title"><span class="icon">🔬</span> 模拟与架构（85篇） <span class="line"></span></div>
   <p style="color:var(--muted);font-size:.85rem;margin-bottom:24px;">模拟 IC、FPGA、体系结构、电路仿真、多物理场</p>
   <div class="abstracts">
-        <!-- AI4EDA-1229:2612.40264 -->
+            <!-- AI4EDA-1229:2612.35410 -->
+    <div class="abs-card">
+      <span class="badge-new">NEW</span>
+      <div class="abs-title">🔬 BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout——BeyondDRC：以物理应力测试对比 LLM 智能体与人类专家的模拟 IC 版图基准</div>
+      <div class="abs-meta">arXiv:2612.35410 · cs.AI · 21 Dec 2026 · Xintian Li, Zhishuai Zhang, Lu Jie</div>
+      <div class="abs-body">通过 DRC、LVS、寄生提取与后布局 SPICE 仿真等基础验证，已是 LLM 生成模拟 IC 版图的通行成功标准；但「已验证」的智能体版图在布局相关与可靠性效应下仍可能失效或严重退化。BeyondDRC 是开放基准，包含 30 个 SkyWater SKY130A 模拟电路，并以 248 小时全定制人类专家参考版图为锚；其 Stress-Win% 用五项确定性一阶物理应力测试（通孔冗余、电迁移、电阻衬底耦合、工艺梯度、阱邻近效应）构建严格 Pareto 胜率。对 9 个 LLM 智能体的 270 次运行显示：前沿模型基础验证通过率 86.7%–100%，而全部 6 个非前沿模型在大型电路（&gt;60 器件）上全军覆没；在留出应力评估下，94.5% 通过的智能体版图至少在一项应力测试上落后于人类专家，通孔冗余遗漏近乎普遍，即便排除通孔仍有 45.9% 落后于其余四项之一，人类专家在 Stress-Win% 上领先最强智能体 15.0 个百分点。干预实验表明纯视觉反馈无法降低应力损失，环内应力诊断求解耗时长且易局部补丁式应对，简洁版图指南则在零应力求解成本下显著缩小差距。属「模拟与架构 / 面向物理可靠性的模拟版图智能体压力测试基准」方向。</div>
+      <div class="abs-links">
+        <a href="https://arxiv.org/abs/2612.35410" target="_blank">📄 arXiv</a>
+        <a class="local" href="../dates/2612.35410_BeyondDRC.pdf">📥 本地PDF</a>
+      </div>
+      <span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">AI for EDA</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">模拟与架构</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">模拟版图</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">LLM智能体</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">基准评测</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">可靠性</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">SKY130</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">cs.AI</span>
+    </div>
+
+<!-- AI4EDA-1229:2612.40264 -->
     <div class="abs-card">
       <span class="badge-new">NEW</span>
       <div class="abs-title">🔬 From Netlist to Schematic: A CDK with AI Reasoning and AI-Native Tools——GUARD：从网表到原理图的 AI 推理电路设计套件（CDK）</div>
