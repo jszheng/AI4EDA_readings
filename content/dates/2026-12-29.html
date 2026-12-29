@@ -19,7 +19,7 @@
 <body>
 <header>
   <h1>📅 2026-12-29 动态</h1>
-  <p class="subtitle">论文 2 篇 · 行业动态 0 条 · 论文经 arxiv.org/abs 逐篇核验标题/作者/摘要/分类/提交日期一致，PDF 来自 arxiv.org/pdf 真实下载并校验 %PDF 头与 %%EOF</p>
+  <p class="subtitle">论文 3 篇 · 行业动态 0 条 · 论文经 arxiv.org/abs 逐篇核验标题/作者/摘要/分类/提交日期一致，PDF 来自 arxiv.org/pdf 真实下载并校验 %PDF 头与 %%EOF</p>
 </header>
 <section>
   <div class="abstracts">
@@ -44,6 +44,17 @@
       </div>
       <a href="https://arxiv.org/abs/2612.37414" target="_blank">📄 arXiv</a>
       &nbsp;<a class="local" href="2612.37414_RTL_PSC_Repair.pdf">📥 本地PDF</a>
+    </div>
+    <!-- PAPER:2612.36133 -->
+    <div class="abs-card">
+      <div class="src"><span class="dot"></span>arXiv · cs.LG / cs.AI / cs.CL · 22 Dec 2026 · Arash Hassibi, Pouria Mistani, Soheil Nazar Shahsavani</div>
+      <h4>📐 NILES: A Circuit Language for Foundation Models in Generative Physical Design——NILES：面向生成式物理设计基础模型的电路语言</h4>
+      <p>NILES 将已实现电路表示为对齐的 token 序列（类比分子图的 SMILES）：序列遍历中带扇出分支定界符与重汇聚环路配对标记，对齐轨道承载相对指针、逻辑功能、电气表征与物理实现；单一语法即可描述标准单元内部、已布线线网与互连网表子图，使 Transformer 从同一对齐序列读取电路结构与物理特性，无需独立图编码器。NILESformer 由此类三个 Transformer（cell2vec、net2vec、netlist2vec）构成，在优化设计及经商用布局布线工具评估的受控扰动上训练，联合学习单元变体先验与时序/功耗/漏电/面积的可微预测器；并以掩码离散扩散逐步求解单元变体 token 实现子图尺寸调整，用先验提候选、预测器引导优化，避免逐一组合枚举工具分析。在工业级 7nm 模块未见阶段上，时序中位误差 0.29ps，作为可微仿真器在 98% 可枚举子图上找到尺寸目标全局最优，四张 A100 上每秒处理 666 次子图尺寸调用；嵌入商用布局布线工具后，可修复 67%–71% 时序约束收紧 10% 的阶段。属「物理设计 / 电路语言基础模型与可微时序预测驱动的单元尺寸优化」方向。</p>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+        <span class="tag">AI for EDA</span><span class="tag">物理设计</span><span class="tag">电路基础模型</span><span class="tag">生成式设计</span><span class="tag">单元尺寸优化</span><span class="tag">可微预测</span><span class="tag">离散扩散</span><span class="tag">cs.LG</span>
+      </div>
+      <a href="https://arxiv.org/abs/2612.36133" target="_blank">📄 arXiv</a>
+      &nbsp;<a class="local" href="2612.36133_NILES.pdf">📥 本地PDF</a>
     </div>
   </div>
 </section>
