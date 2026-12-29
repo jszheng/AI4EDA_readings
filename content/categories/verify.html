@@ -7,10 +7,23 @@
 </head>
 <body>
 <section id="cat-verify">
-  <div class="section-title"><span class="icon">✅</span> 功能验证（74篇） <span class="line"></span></div>
+  <div class="section-title"><span class="icon">✅</span> 功能验证（75篇） <span class="line"></span></div>
   <p style="color:var(--muted);font-size:.85rem;margin-bottom:24px;">形式验证、UVM、断言生成、测试生成、覆盖率</p>
   <div class="abstracts">
-    <!-- AI4EDA-1228:2612.40530 -->
+        <!-- AI4EDA-1229:2612.37414 -->
+    <div class="abs-card">
+      <span class="badge-new">NEW</span>
+      <div class="abs-title">✅ From Detection to Fixing: A Root-Cause-Driven Agentic Repair Framework for RTL Power Side-Channel Leakage——从检测到修复：根因驱动的 RTL 功耗侧信道泄漏智能体修复框架</div>
+      <div class="abs-meta">arXiv:2612.37414 · cs.CR · 22 Dec 2026 · Yingjie Xia, Hao Tong, Li Kuang, Jiaji He, Qian Peng</div>
+      <div class="abs-body">RTL 功耗侧信道（PSC）泄漏评估可发现芯片设计中的泄漏弱点，但自动修复受限：泄漏观测不揭示根因、LLM 缺乏 PSC 修复知识、修复本身可能引入新泄漏。本文提出根因驱动的智能体修复框架：先以泄漏传播图分析做根因定位，反向追踪秘密相关路径并把泄漏观测聚合为修复根因，以降低面积开销；再从既有研究与修复案例构建 PSC 修复安全规则库，经局部 RTL 校验精炼适用条件与约束，用以引导规划、修复和审查智能体；最后采用验证反馈机制，对每个修复后设计重做功能回归、综合与泄漏再评估，迭代至无残留泄漏或达预算上限。在全部 4 个受测核上，修复后设计通过整核 TVLA，且映射面积较各核最小 TVLA 通过基线降低 4.4%–38.9%；对修复后 AES 的 FPGA 实测表明，10 万条功耗迹下首密钥字节无法被一阶相关功耗分析（CPA）恢复。属「功能验证 / 根因定位与闭环验证驱动的 RTL 功耗侧信道智能体修复」方向。</div>
+      <div class="abs-links">
+        <a href="https://arxiv.org/abs/2612.37414" target="_blank">📄 arXiv</a>
+        <a class="local" href="../dates/2612.37414_RTL_PSC_Repair.pdf">📥 本地PDF</a>
+      </div>
+      <span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">AI for EDA</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">功能验证</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">RTL修复</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">功耗侧信道</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">智能体</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">泄漏传播图</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">TVLA</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">cs.CR</span>
+    </div>
+
+<!-- AI4EDA-1228:2612.40530 -->
     <div class="abs-card">
       <span class="badge-new">NEW</span>
       <div class="abs-title">✅ StimForge: Branched Simulator-in-the-Loop Reinforcement Learning for Coverage Closure——StimForge：面向覆盖收敛的分支式仿真器内环强化学习</div>
