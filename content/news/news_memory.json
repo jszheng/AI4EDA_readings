@@ -1,8 +1,30 @@
 {
-  "lastUpdate": "2026-12-23",
+  "lastUpdate": "2026-12-29",
   "cutoffDate": "2026-05-08",
-  "totalItems": 236,
+  "totalItems": 237,
   "items": [
+    {
+      "date": "2026-12-28",
+      "company": "EdaDesk / easyeda-agent (zhoushoujianwork)",
+      "title": "🛠️ EdaDesk 1.2.0 正式版发布并内置 easyeda-agent v1.28.0：新增跨页网络审计、PCB 下单前 DFM 检查与 2–4 层离线规划",
+      "link": "https://eda.daboluo.cc/",
+      "keywords": [
+        "EdaDesk",
+        "1.2.0",
+        "easyeda-agent",
+        "v1.28.0",
+        "嘉立创EDA专业版",
+        "AI电路设计",
+        "原理图",
+        "PCB",
+        "MCP",
+        "DFM",
+        "跨页网络审计",
+        "0 DRC",
+        "2026-12-27",
+        "2026-12-28"
+      ]
+    },
     {
       "date": "2026-12-21",
       "company": "OpenAI",
