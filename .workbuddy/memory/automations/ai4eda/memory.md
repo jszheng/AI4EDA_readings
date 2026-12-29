@@ -3,6 +3,9 @@
 自动化脚本：ai4eda 每日文献 & 新闻搜索
 运行节奏：工作日 05:00 (GMT+8)
 
+## 2026-12-29 执行摘要（scope=paper）
+> **结果状态**：✅ 论文 +4（GUARD 2612.40264 / RTL PSC Repair 2612.37414 / NILES 2612.36133 / BeyondDRC 2612.35410）经逐篇 arxiv abs 实时逐字核验 + 真实 PDF（%PDF-1.7 + %%EOF）校验，逐篇增量 commit 82813ca / 0b23715 / 856da0b / 86582d9 + latest 页 PDF 路径修正 a160e50 并 push origin/main；manifest papers 516→520、dates[12-29].count=4、lastUpdate 2026-12-29（batches/news 维持 163/277）；analog 83→85、verify 74→75、physical 130→131。详细一行索引见 `.workbuddy/automations/ai4eda/memory.md`。
+
 ## 2026-12-28 执行摘要（scope=paper）
 > **结果状态**：✅ 论文 +4（StimForge 2612.40530 / HiVa-GRPO 2612.40506 / DeRTL 2612.40697 / ElectrostaticNeuralOperator 2612.41230）经逐篇 arxiv abs 实时逐字核验 + 真实 PDF（%PDF-1.7 + %%EOF）校验，逐篇增量 commit 678af3b / 58dd9d5 / ee36933 / c785cf8 并 push origin/main；manifest papers 512→516、dates[12-28].count=4、lastUpdate 2026-12-28（batches/news 维持 163/277）；verify 73→74、rtl 129→131、analog 82→83。详细一行索引见 `.workbuddy/automations/ai4eda/memory.md`。
 
