@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="../style.css" />
+  <script src="../toggle.js"></script>  <style>
+    .abstracts { display: flex; flex-direction: column; gap: 14px; margin-top: 4px; }
+    .abs-card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 18px 20px; position: relative; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,.06), 0 1px 2px rgba(0,0,0,.04); margin-bottom: 14px; transition: box-shadow .25s; }
+    .abs-card:hover { box-shadow: 0 4px 12px rgba(0,0,0,.08); }
+    .abs-card .src { font-size: .75rem; color: #94a3b8; margin-bottom: 5px; display: flex; align-items: center; gap: 6px; }
+    .abs-card .dot { width: 6px; height: 6px; border-radius: 50%%; background: #0ea5e9; flex-shrink: 0; }
+    .abs-card h4 { font-size: .92rem; font-weight: 600; margin-bottom: 7px; line-height: 1.45; color: #1e293b; }
+    .abs-card p { font-size: .84rem; color: #334155; line-height: 1.6; margin-bottom: 10px; }
+    .abs-card a { color: #0ea5e9; text-decoration: none; font-size: .8rem; font-weight: 500; }
+    .abs-card a:hover { opacity: .75; }
+    .tag { display: inline-block; background: #f1f5f9; color: #475569; font-size: .7rem; padding: 2px 8px; border-radius: 4px; margin-right: 4px; }
+    </style>
+</head>
+<body>
+<header>
+  <h1>📅 2026-12-29 动态</h1>
+  <p class="subtitle">论文 1 篇 · 行业动态 0 条 · 论文经 arxiv.org/abs 逐篇核验标题/作者/摘要/分类/提交日期一致，PDF 来自 arxiv.org/pdf 真实下载并校验 %PDF 头与 %%EOF</p>
+</header>
+<section>
+  <div class="abstracts">
+    <!-- PAPER:2612.40264 -->
+    <div class="abs-card">
+      <div class="src"><span class="dot"></span>arXiv · cs.AI · 24 Dec 2026 · Silicon Team</div>
+      <h4>🔬 From Netlist to Schematic: A CDK with AI Reasoning and AI-Native Tools——GUARD：从网表到原理图的 AI 推理电路设计套件（CDK）</h4>
+      <p>网表只规定端子连接关系，原理图绘制仍依赖工程师手工完成。GUARD 是一套把模拟网表自动转换为已验证原理图的电路设计套件（CDK）：确定性引擎负责器件摆放、连线布线与从图形重建连通性；当存在多种合理布局时，基础模型在受约束的结构选择集合上充当决策策略，引擎随即重绘并对照输入网表与已验证草稿进行校验。在 152 个电路上 GUARD 全部通过连通性与几何检查；在 GUARD 与 Weave 均通过且显式绘出所有合法连接的 85 个电路上，GUARD 的交叉数减少 80.7%、折弯总数减少 77.8%。直接绘图时 GPT-6.2-Sol 仅 89.5% 电路通过；配合确定性布线，受测三模型两种模式均超过 91%。在 113 个存在未决选择的电路上，策略门控阻止了 26 次回退并在 GPT-6.3-Astra 下改进 23 个电路；支持导出交互式 SVG，并可基于目标 PDK 符号经 SKILL 生成 Cadence Virtuoso 可编辑 OpenAccess 原理图。属「模拟与架构 / 基础模型策略与确定性引擎协同的网表到原理图生成」方向。</p>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+        <span class="tag">AI for EDA</span><span class="tag">模拟与架构</span><span class="tag">原理图生成</span><span class="tag">电路设计套件</span><span class="tag">基础模型策略</span><span class="tag">确定性布线</span><span class="tag">Cadence Virtuoso</span><span class="tag">cs.AI</span>
+      </div>
+      <a href="https://arxiv.org/abs/2612.40264" target="_blank">📄 arXiv</a>
+      &nbsp;<a class="local" href="2612.40264_GUARD_CDK.pdf">📥 本地PDF</a>
+    </div>
+  </div>
+</section>
+</body>
+</html>

@@ -7,10 +7,23 @@
 </head>
 <body>
 <section id="cat-analog">
-  <div class="section-title"><span class="icon">🔬</span> 模拟与架构（83篇） <span class="line"></span></div>
+  <div class="section-title"><span class="icon">🔬</span> 模拟与架构（84篇） <span class="line"></span></div>
   <p style="color:var(--muted);font-size:.85rem;margin-bottom:24px;">模拟 IC、FPGA、体系结构、电路仿真、多物理场</p>
   <div class="abstracts">
-    <!-- AI4EDA-1228:2612.41230 -->
+        <!-- AI4EDA-1229:2612.40264 -->
+    <div class="abs-card">
+      <span class="badge-new">NEW</span>
+      <div class="abs-title">🔬 From Netlist to Schematic: A CDK with AI Reasoning and AI-Native Tools——GUARD：从网表到原理图的 AI 推理电路设计套件（CDK）</div>
+      <div class="abs-meta">arXiv:2612.40264 · cs.AI · 24 Dec 2026 · Silicon Team</div>
+      <div class="abs-body">网表只规定端子连接关系，原理图绘制仍依赖工程师手工完成。GUARD 是一套把模拟网表自动转换为已验证原理图的电路设计套件（CDK）：确定性引擎负责器件摆放、连线布线与从图形重建连通性；当存在多种合理布局时，基础模型在受约束的结构选择集合上充当决策策略，引擎随即重绘并对照输入网表与已验证草稿进行校验。在 152 个电路上 GUARD 全部通过连通性与几何检查；在 GUARD 与 Weave 均通过且显式绘出所有合法连接的 85 个电路上，GUARD 的交叉数减少 80.7%、折弯总数减少 77.8%。直接绘图时 GPT-6.2-Sol 仅 89.5% 电路通过；配合确定性布线，受测三模型两种模式均超过 91%。在 113 个存在未决选择的电路上，策略门控阻止了 26 次回退并在 GPT-6.3-Astra 下改进 23 个电路；支持导出交互式 SVG，并可基于目标 PDK 符号经 SKILL 生成 Cadence Virtuoso 可编辑 OpenAccess 原理图。属「模拟与架构 / 基础模型策略与确定性引擎协同的网表到原理图生成」方向。</div>
+      <div class="abs-links">
+        <a href="https://arxiv.org/abs/2612.40264" target="_blank">📄 arXiv</a>
+        <a class="local" href="../dates/2612.40264_GUARD_CDK.pdf">📥 本地PDF</a>
+      </div>
+      <span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">AI for EDA</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">模拟与架构</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">原理图生成</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">电路设计套件</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">基础模型策略</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">确定性布线</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">Cadence Virtuoso</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">cs.AI</span>
+    </div>
+
+<!-- AI4EDA-1228:2612.41230 -->
     <div class="abs-card">
       <span class="badge-new">NEW</span>
       <div class="abs-title">🔬 Machine learning for analog IC design: a label-free neural operator trained on electrostatic energy——模拟 IC 设计的机器学习：基于静电能训练的无标签神经算子</div>
