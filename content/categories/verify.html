@@ -7,9 +7,23 @@
 </head>
 <body>
 <section id="cat-verify">
-  <div class="section-title"><span class="icon">✅</span> 功能验证（75篇） <span class="line"></span></div>
+  <div class="section-title"><span class="icon">✅</span> 功能验证（76篇） <span class="line"></span></div>
   <p style="color:var(--muted);font-size:.85rem;margin-bottom:24px;">形式验证、UVM、断言生成、测试生成、覆盖率</p>
   <div class="abstracts">
+    <!-- AI4EDA-1230:2612.42514 -->
+    <div class="abs-card">
+      <span class="badge-new">NEW</span>
+      <div class="abs-title">✅ ScalePattern: Scalable Rule-Labeled Test Pattern Synthesis from Natural-Language Design Rules——ScalePattern：从自然语言设计规则可扩展合成带规则标注的测试图样</div>
+      <div class="abs-meta">arXiv:2612.42514 · cs.AR · 26 Dec 2026 · Zixiao Wang, Chaofan Wang, Yifan Shi, Tao Wang, Gaohua Hu, Qianmin Yu, Yibo Lin, Tianshu Hou, Bei Yu</div>
+      <div class="abs-body">用自然语言设计规则手册（DRM）验证 DRC deck 需要大量带规则标注的 PASS/VIOLATION 测试库，手工编写耗时易错，现有自动生成方法难跨异构规则泛化；直接让 LLM 写脚本虽扩大覆盖，却会偏离精确规则边界、token 成本高、在弱模型上退化且代码难审计。ScalePattern 围绕「符号 Squish Pattern（SSP）」构建——一种无坐标、人类可审计的多层版图族表示：离线 DRM 知识库与规则依赖图引导 LLM 规划器合成并扩展拓扑多样的 SSP，再在离散 database-unit（DBU）网格上用精确整数 CP-SAT 实现，结合边界优先的裕量最小化与零额外 LLM 成本的几何多样化。在 179 条 ASAP7 7nm 与 100 条困难商用 14nm 规则上，Calibre 下 ASAP7 零裕量（0-DBU）边界命中率维持 77.8%–79.8%（直接前沿智能体为 28.5%），物理多样性扩大 4.1×–5.6×，每个已验证版图的在线 token 成本降低 7.4×–12.7×，并使直接合成失败的 35B 开放权重模型导出 177/179 条规则。属「功能验证 / 符号表示与精确约束求解结合的 DRC 规则测试图样生成」方向。</div>
+      <div class="abs-links">
+        <a href="https://arxiv.org/abs/2612.42514" target="_blank">📄 arXiv</a>
+        <a class="local" href="../dates/2612.42514_ScalePattern.pdf">📥 本地PDF</a>
+      </div>
+      <span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">AI for EDA</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">功能验证</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">DRC</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">测试图样生成</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">LLM规划</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">CP-SAT</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">ASAP7</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">cs.AR</span>
+    </div>
+
+
         <!-- AI4EDA-1229:2612.37414 -->
     <div class="abs-card">
       <span class="badge-new">NEW</span>
