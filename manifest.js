@@ -4,14 +4,15 @@
  */
 window.SITE_MANIFEST = {
   stats: {
-    papers: 520,
+    papers: 521,
     batches: 163,
     news: 278,
-    lastUpdate: "2026-12-29"
+    lastUpdate: "2026-12-30"
   },
 
   /* 侧边栏「按日期」视图 */
   latest: [
+    { date: "2026-12-30", title: "🔥 12-30 最新",  file: "content/latest/2026-12-30.html" },
     { date: "2026-12-29", title: "🔥 12-29 最新",  file: "content/latest/2026-12-29.html" },
     { date: "2026-12-28", title: "🔥 12-28 最新",  file: "content/latest/2026-12-28.html" },
     { date: "2026-12-25", title: "🔥 12-25 最新",  file: "content/latest/2026-12-25.html" },
@@ -169,6 +170,7 @@ window.SITE_MANIFEST = {
   ],
 
   dates: [
+    { date: "2026-12-30", title: "2026-12-30", count: 1, file: "content/dates/2026-12-30.html" },
     { date: "2026-12-29", title: "2026-12-29", count: 5, file: "content/dates/2026-12-29.html" },
     { date: "2026-12-28", title: "2026-12-28", count: 4, file: "content/dates/2026-12-28.html" },
     { date: "2026-12-25", title: "2026-12-25", count: 2, file: "content/dates/2026-12-25.html" },

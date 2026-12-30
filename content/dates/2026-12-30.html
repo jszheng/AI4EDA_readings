@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="../style.css" />
+  <script src="../toggle.js"></script>  <style>
+    .abstracts { display: flex; flex-direction: column; gap: 14px; margin-top: 4px; }
+    .abs-card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 18px 20px; position: relative; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,.06), 0 1px 2px rgba(0,0,0,.04); margin-bottom: 14px; transition: box-shadow .25s; }
+    .abs-card:hover { box-shadow: 0 4px 12px rgba(0,0,0,.08); }
+    .abs-card .src { font-size: .75rem; color: #94a3b8; margin-bottom: 5px; display: flex; align-items: center; gap: 6px; }
+    .abs-card .dot { width: 6px; height: 6px; border-radius: 50%; background: #0ea5e9; flex-shrink: 0; }
+    .abs-card h4 { font-size: .92rem; font-weight: 600; margin-bottom: 7px; line-height: 1.45; color: #1e293b; }
+    .abs-card p { font-size: .84rem; color: #334155; line-height: 1.6; margin-bottom: 10px; }
+    .abs-card a { color: #0ea5e9; text-decoration: none; font-size: .8rem; font-weight: 500; }
+    .abs-card a:hover { opacity: .75; }
+    .tag { display: inline-block; background: #f1f5f9; color: #475569; font-size: .7rem; padding: 2px 8px; border-radius: 4px; margin-right: 4px; }
+    </style>
+</head>
+<body>
+<header>
+  <h1>📅 2026-12-30 动态</h1>
+  <p class="subtitle">论文 论文 1 篇 · 行业动态 0 条 · 论文经 arxiv.org/abs 逐篇核验标题/作者/摘要/分类/提交日期一致，PDF 来自 arxiv.org/pdf 真实下载并校验 %PDF 头与 %%EOF</p>
+</header>
+<section>
+  <div class="abstracts">
+    <!-- PAPER:2612.42749 -->
+    <div class="abs-card">
+      <div class="src"><span class="dot"></span>arXiv · cs.AR / cs.AI · 26 Dec 2026 · Haoyu Wang, Zixuan Li, Fan Hu, Xinyue Wu, Xiaotian Zhao, Xinfei Guo</div>
+      <h4>📐 EvoPart-Agent: Artifact-Grounded Agentic Refinement for Multi-Fidelity 3D-IC Partitioning——EvoPart-Agent：工件接地、多保真反馈驱动的 3D-IC 分区智能体精化</h4>
+      <p>3D IC 的逻辑到层分配精化需要超越结构割目标优化物理质量：结构代理便宜但物理保真有限，精细评估则计算昂贵。EvoPart-Agent 是以工件为锚的智能体，其大语言模型结合电路结构与实测反馈，把专家策略适配到具体设计以作决策；多保真评估在合法化前筛选候选精化，仅接受合法且目标改进的方案，并设计经独立验证的规则更新接口支持跨搜索复用。在 7 个开发设计（各 4 个基线分区）上，后合法化双层半周长线长（BiHPWL）平均降低 1.849%，优于独立 LLM、随机搜索与固定启发式对照；best-of-four 相对最佳经典初始化降低 1.171%。布线后相对对应初始分区，布线线长、最坏负建立裕量与总负建立裕量分别平均改善 0.729%、5.627% 与 11.528%。属「物理设计 / 工件接地 LLM 智能体多保真反馈驱动 3D-IC 分区精化」方向。</p>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+        <span class="tag">AI for EDA</span><span class="tag">物理设计</span><span class="tag">3D-IC</span><span class="tag">分区精化</span><span class="tag">LLM智能体</span><span class="tag">多保真评估</span><span class="tag">cs.AR</span>
+      </div>
+      <a href="https://arxiv.org/abs/2612.42749" target="_blank">📄 arXiv</a>
+      &nbsp;<a class="local" href="2612.42749_EvoPartAgent.pdf">📥 本地PDF</a>
+    </div>
+  </div>
+</section>
+</body>
+</html>
