@@ -1,7 +1,7 @@
 {
-  "lastUpdate": "2026-12-29",
+  "lastUpdate": "2026-12-30",
   "cutoffDate": "2026-05-08",
-  "totalItems": 237,
+  "totalItems": 238,
   "items": [
     {
       "date": "2026-12-28",
@@ -5221,6 +5221,28 @@
         "虚拟原型",
         "设计收敛",
         "2026-10-21"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "company": "中诚华隆",
+      "title": "🧠 中诚华隆披露 AI4Chip「华隆芯加速智能体」首期内部测算：数字前后端 92→54 人日（-41.3%），MCP/API/CLI 接入 VCS/Questa/Design Compiler/PrimeTime/OpenROAD",
+      "link": "https://news.qq.com/rain/a/20261229A0EO7200",
+      "keywords": [
+        "中诚华隆",
+        "AI4Chip",
+        "华隆芯加速智能体",
+        "EDA Agent",
+        "MCP",
+        "VCS",
+        "Questa",
+        "Design Compiler",
+        "PrimeTime",
+        "OpenROAD",
+        "RTL/UVM",
+        "PPA优化",
+        "41.3%",
+        "2026-12-29"
       ]
     }
   ]
