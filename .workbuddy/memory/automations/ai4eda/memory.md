@@ -575,3 +575,7 @@
 - 计数：papers 476→480、batches 155→156、dates[12-09].count=4、lastUpdate→2026-12-09；verify/physical/agent 分类各 +1/+2/+1。
 - 提交：显式路径 git add；4 次增量 commit（7e4fe96、5493c0c、18d69de、27c4177）已 push origin/main；另有一次 memory 索引提交。
 - 全程约 10 分钟，未触发 20 分钟超时截断；无幻觉、无占位 PDF。
+
+## 2026-12-30 · 论文段（scope=paper）执行摘要
+
+> 论文 +3（EvoPart-Agent 2612.42749、ScalePattern 2612.42514、Agentic SoC Survey 2612.44367），均经 arxiv.org/abs 逐字核验 + 真实 PDF（%PDF-1.7/%%EOF/startxref 交叉引用流）校验；逐篇增量 commit ebad2f3 / 44d8515 / 8429545 并 push origin/main。manifest.papers 520→523、lastUpdate 2026-12-30、dates[12-30].count=3（batches/news 维持 163/278）；physical 131→132、verify 75→76、agent 65→66。Vibe-Attention(2612.43926) abs 核验通过但 PDF 下载拼接损坏，按铁律跳过并删除残缺文件。详细一行索引见精简版 `.workbuddy/automations/ai4eda/memory.md`。
