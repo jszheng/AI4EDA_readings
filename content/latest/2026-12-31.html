@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="../style.css" />
+  <script src="../toggle.js"></script>
+  <style>
+    .abstracts { display: flex; flex-direction: column; gap: 14px; margin-top: 4px; }
+    .abs-card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 18px 20px; position: relative; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,.06), 0 1px 2px rgba(0,0,0,.04); margin-bottom: 14px; transition: box-shadow .25s; }
+    .abs-card:hover { box-shadow: 0 4px 12px rgba(0,0,0,.08); }
+    .abs-card .src { font-size: .75rem; color: #94a3b8; margin-bottom: 5px; display: flex; align-items: center; gap: 6px; }
+    .abs-card .dot { width: 6px; height: 6px; border-radius: 50%; background: #0ea5e9; flex-shrink: 0; }
+    .abs-card h4 { font-size: .92rem; font-weight: 600; margin-bottom: 7px; line-height: 1.45; color: #1e293b; }
+    .abs-card p { font-size: .84rem; color: #334155; line-height: 1.6; margin-bottom: 10px; }
+    .abs-card a { color: #0ea5e9; text-decoration: none; font-size: .8rem; font-weight: 500; }
+    .abs-card a:hover { opacity: .75; }
+    .tag { display: inline-block; background: #f1f5f9; color: #475569; font-size: .7rem; padding: 2px 8px; border-radius: 4px; margin-right: 4px; }
+    </style>
+</head>
+<body>
+<header>
+  <h1>📅 2026-12-31 动态</h1>
+  <p class="subtitle">论文 1 篇 · 行业动态 0 条 · 论文经 arxiv.org/abs 逐篇核验标题/作者/摘要/分类/提交日期一致，PDF 来自 arxiv.org/pdf 真实下载并校验 %PDF 头与 %%EOF</p>
+</header>
+<section>
+  <div class="abstracts">
+    <!-- PAPER:2612.44003 -->
+    <div class="abs-card">
+      <div class="src"><span class="dot"></span>arXiv · cs.AI · 27 Dec 2026 · Geng Hejia, Gu Yimin, Cai Congxing, Luo Roger</div>
+      <h4>🤖 AgentEDA-Bench: Evaluating the Professional Knowledge and Reasoning of AI Agents in Chip Design——AgentEDA-Bench：评测芯片设计中 AI 智能体的专业知识与推理能力</h4>
+      <p>电路生成器可能每个输出都正确却在某个位宽上违例。AgentEDA-Bench 在 140 项硬件与设计自动化任务上评测 8 个智能体系统（通过数 19–117）：4 个系统在 14 个生成器的全部 181 个隐藏配置上生成正确逻辑；加入时序与面积约束后，其中 3 个系统各有 11 个可接受生成器、第 4 个仅 4 个。对 786 份运行日志的分析显示，模型仅把 59% 的设计原则与 7% 的工具/流程细节归因正确；在同行通过的任务上，对领先四系统的独立复核仍有 76 项失败中的 37 项未解决。基准还区分总分相近的系统：Astra 6.2 与 Fable 5.2 总通过数仅差 2，却在 40 项任务上判定不同；另按前期结果筛选 100 项高难度任务单独报告，并区分实测失败与对失败原因的解读。属「AI Agent / 面向芯片设计的专业知识与工程推理智能体基准」方向。</p>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+        <span class="tag">AI for EDA</span><span class="tag">AI Agent</span><span class="tag">芯片设计基准</span><span class="tag">电路生成器</span><span class="tag">时序面积约束</span><span class="tag">cs.AI</span>
+      </div>
+      <a href="https://arxiv.org/abs/2612.44003" target="_blank">📄 arXiv</a>
+      &nbsp;<a class="local" href="../dates/2612.44003_AgentEDABench.pdf">📥 本地PDF</a>
+    </div>
+
+  </div>
+</section>
+</body>
+</html>
