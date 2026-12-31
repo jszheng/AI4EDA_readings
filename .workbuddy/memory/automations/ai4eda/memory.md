@@ -579,3 +579,7 @@
 ## 2026-12-30 · 论文段（scope=paper）执行摘要
 
 > 论文 +3（EvoPart-Agent 2612.42749、ScalePattern 2612.42514、Agentic SoC Survey 2612.44367），均经 arxiv.org/abs 逐字核验 + 真实 PDF（%PDF-1.7/%%EOF/startxref 交叉引用流）校验；逐篇增量 commit ebad2f3 / 44d8515 / 8429545 并 push origin/main。manifest.papers 520→523、lastUpdate 2026-12-30、dates[12-30].count=3（batches/news 维持 163/278）；physical 131→132、verify 75→76、agent 65→66。Vibe-Attention(2612.43926) abs 核验通过但 PDF 下载拼接损坏，按铁律跳过并删除残缺文件。详细一行索引见精简版 `.workbuddy/automations/ai4eda/memory.md`。
+
+## 2026-12-31 · 论文段（scope=paper）执行摘要
+
+> 论文 +4（AgentEDA-Bench 2612.44003、Vibe-Attention 2612.43926、Recursive Self-Improvement for Chip Design 2612.46393、Arch2Sim 2612.45817），全部归入 agent 分类。四篇均经 arxiv.org/abs 实时逐字核验标题/作者/摘要/分类/提交日期一致，PDF 从 export.arxiv.org/pdf 真实下载并校验 %PDF-1.7/%%EOF/startxref 交叉引用流（4.16/4.18/6.37/0.71MB）；新建 12-31 date/latest 页（仅 4 论文卡），papers/index 跳转改指 12-31；agent 66→70；manifest.papers 523→527、dates[12-31].count=4、lastUpdate 2026-12-31（batches/news 维持 163/279）。逐篇增量提交 6b1f3d6 / ab9ea86 / 5f2e875 / 9b41a28 并 push origin/main；Vibe-Attention 补齐 12-30 因 PDF 损坏跳过的缺漏。详细一行索引见精简版 .workbuddy/automations/ai4eda/memory.md。
