@@ -31,16 +31,17 @@
 <body>
 <header>
   <h1>🌍 行业动态</h1>
-  <p class="subtitle" style="margin-top:4px;font-size:.8rem;">最后更新：2026-12-30 · 页面于 2026-11-08 重新整理（去重 + 移除 180 天前陈旧条目 + 时间倒序） · 行业动态（去重后 221 条）</p>
+  <p class="subtitle" style="margin-top:4px;font-size:.8rem;">最后更新：2026-12-31 · 页面于 2026-11-08 重新整理（去重 + 移除 180 天前陈旧条目 + 时间倒序） · 行业动态（去重后 222 条）</p>
   <div class="stats">
     <div class="stat">    <div class="num">417</div><div class="label">论文收录</div></div>
     <div class="stat"><div class="num">142</div><div class="label">更新批次</div></div>
-    <div class="stat"><div class="num">220</div><div class="label">行业动态（去重后）</div></div>
+    <div class="stat"><div class="num">221</div><div class="label">行业动态（去重后）</div></div>
   </div>
 </header>
 <details class="toc">
-  <summary>📑 目录（点击展开 / 收起，共 101 条）</summary>
+  <summary>📑 目录（点击展开 / 收起，共 102 条）</summary>
   <nav>
+  <a href="#2026-12-31">2026-12-30 — 🛠️ EDA-Q v4.0.0 发布：超导芯片拓扑驱动原生 Qt 工作台 + PDK Skill / MCP / Verifier 智能体工具链</a>
   <a href="#2026-12-30">2026-12-29 — 🧠 中诚华隆披露 AI4Chip「华隆芯加速智能体」首期内部测算：92→54 人日（-41.3%），MCP/API/CLI 接入主流 EDA 工具</a>
   <a href="#2026-12-29">2026-12-28 — 🛠️ EdaDesk 1.2.0 正式版发布并内置 easyeda-agent v1.28.0：跨页网络审计、下单前 DFM 检查与 2–4 层 PCB 离线规划</a>
   <a href="#2026-12-23">2026-12-21 — 🚀 OpenAI 推出 Voyager 计划及首个模型 GPT-Ada：从零生成 64 位乱序 RISC-V CPU 核，GDPx 得分 37.1</a>
@@ -145,6 +146,31 @@
   </nav>
 </details>
 <div class="container">
+
+<section id="2026-12-31">
+  <div class="section-title"><span class="icon">🌍</span> 2026-12-31 <span class="badge-new">1条行业动态</span> <span class="line"></span></div>
+  <div class="date-group">
+    <div class="date-header" onclick="toggleDate(this)">
+      <h3>2026-12-31 行业动态（1条）</h3>
+      <span class="badge-count">1</span>
+      <span class="toggle">▼</span>
+    </div>
+    <div class="date-body">
+      <div class="abstracts">
+    <!-- NEWS: EDA-Q v4.0.0（2026-12-30 GitHub Releases 正式发布，发布页/API/README 均 HTTP 200，正文要点逐项比对一致） -->
+    <div class="abs-card">
+      <div class="src"><span class="dot"></span>EDA-Q (Q-transmon-xmon) · 2026-12-30 v4.0.0 正式发布 · GitHub Releases / API / README 均 HTTP 200，内容逐项比对一致</div>
+      <h4>🛠️ EDA-Q v4.0.0 发布：超导芯片拓扑驱动设计的原生 Qt 工作台，PDK Skill + Python/CLI/MCP 智能体工具与反馈驱动 Verifier 闭环</h4>
+      <p>12 月 30 日，开源项目 EDA-Q（Q-transmon-xmon）发布 v4.0.0 正式版，把拓扑驱动的超导芯片设计带入原生 Qt 工作台、Python 脚本与智能体工具链。用户可从量子比特与耦合器拓扑图出发，在工艺配置下放置布线并导出 GDSII / OASIS 掩膜，逐步检查连通性；工作台提供中英双语、明暗主题、2D 版图检查与可选 3D 装配视图，也可直接浏览内置的 36 量子比特倒装芯片参考设计（Q36）。新版内置版本化工艺 Flip-Chip V1 及其 <strong>PDK Skill</strong>、四种读出变体与 Q36 设计评审（载板保留 89 个筛选标记，供工程评审而非量产签核）。智能体自动化方面，通过 Python、CLI 与 <strong>MCP</strong> 提供共享工具 schema、本地 Harness 经验与<strong>反馈驱动的 Verifier 检查</strong>，为 Codex、Claude Code、OpenCode、ZCode、DeepSeek Harness、Kimi Code 等 12 种客户端提供配置路径与已测试工作流，源码包附带 .agents/skills/flipchip-v1-pdk 与 agent 指令；几何到物理侧提供电路分析、Ansys / COMSOL / Palace 电磁适配器及 QSteer 优化（原生求解需另配后端）。属「开源 EDA 工具智能体化版本发布（MIT 代码许可）」行业动态，非 arXiv 论文通知 / 学术征稿。</p>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+        <span class="tag">EDA-Q</span><span class="tag">超导芯片</span><span class="tag">MCP</span><span class="tag">PDK Skill</span><span class="tag">Agent Harness</span><span class="tag">Verifier</span><span class="tag">GDSII</span><span class="tag">2026-12-30</span>
+      </div>
+      <a href="https://github.com/Q-transmon-xmon/EDA-Q/releases/tag/v4.0.0" target="_blank">📄 GitHub Releases v4.0.0（已核验 HTTP 200，正文要点逐项比对一致）</a>
+    </div>
+      </div>
+    </div>
+  </div>
+</section>
 
 <section id="2026-12-30">
   <div class="section-title"><span class="icon">🌍</span> 2026-12-30 <span class="badge-new">1条行业动态</span> <span class="line"></span></div>

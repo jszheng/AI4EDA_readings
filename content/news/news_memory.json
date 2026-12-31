@@ -1,8 +1,34 @@
 {
-  "lastUpdate": "2026-12-30",
+  "lastUpdate": "2026-12-31",
   "cutoffDate": "2026-05-08",
-  "totalItems": 238,
+  "totalItems": 239,
   "items": [
+    {
+      "date": "2026-12-31",
+      "company": "EDA-Q (Q-transmon-xmon)",
+      "title": "🛠️ EDA-Q v4.0.0 发布：超导芯片拓扑驱动设计的原生 Qt 工作台，PDK Skill + Python/CLI/MCP 智能体工具与反馈驱动 Verifier 闭环",
+      "link": "https://github.com/Q-transmon-xmon/EDA-Q/releases/tag/v4.0.0",
+      "keywords": [
+        "EDA-Q",
+        "v4.0.0",
+        "Q-transmon-xmon",
+        "超导芯片",
+        "Flip-Chip V1",
+        "PDK Skill",
+        "Q36",
+        "MCP",
+        "Harness",
+        "Verifier",
+        "GDSII",
+        "OASIS",
+        "Ansys",
+        "COMSOL",
+        "Palace",
+        "QSteer",
+        "2026-12-30",
+        "2026-12-31"
+      ]
+    },
     {
       "date": "2026-12-28",
       "company": "EdaDesk / easyeda-agent (zhoushoujianwork)",
