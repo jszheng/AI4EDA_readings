@@ -7,9 +7,21 @@
 </head>
 <body>
 <section id="cat-agent">
-  <div class="section-title"><span class="icon">🤖</span> AI Agent（70篇） <span class="line"></span></div>
+  <div class="section-title"><span class="icon">🤖</span> AI Agent（71篇） <span class="line"></span></div>
   <p style="color:var(--muted);font-size:.85rem;margin-bottom:24px;">智能体框架、多智能体、EDA 自动化流水线</p>
   <div class="abstracts">
+    <!-- AI4EDA-0101:2612.47315 -->
+    <div class="abs-card">
+      <span class="badge-new">NEW</span>
+      <div class="abs-title">🤖 SailDSE: Selective and Adaptive Intervention with LLMs for Hardware Design Space Exploration——SailDSE：面向硬件设计空间探索的 LLM 选择式自适应干预</div>
+      <div class="abs-meta">arXiv:2612.47315 · cs.AR / cs.AI / cs.LG · 29 Dec 2026 · Xinhang Guo, Yujie Li, Chenyu Wang, Zishen Wan</div>
+      <div class="abs-body">LLM 可以引导硬件设计空间探索（DSE），但其价值随搜索状态而变：部分 LLM 调用相对纯数值优化几乎不带来改进，却白白消耗 token。SailDSE 依据观测到的搜索进展与剩余预算，调度有界次数的 LLM 干预：每个检查点在「继续数值搜索」「一次性 LLM 引导」「有界智能体会话」三者间选择，并把返回的引导复用于后续轮次。在三个真实 Timeloop 工作负载上，SailDSE 的 anytime 质量在每项任务上均优于贝叶斯优化（BO），提升 47–76%；最终设计在能耗、周期、面积或其组合上比 BO 优 26–39%。与近期 LLM 智能体方法相比，SailDSE 达到相近平均质量而 LLM 成本降低 43%。结果表明，选择性 LLM 引导既优于纯数值搜索，也比智能体驱动搜索更经济。属「AI Agent / 按搜索进展自适应调度 LLM 干预的硬件设计空间探索」方向。</div>
+      <div class="abs-links">
+        <a href="https://arxiv.org/abs/2612.47315" target="_blank">📄 arXiv</a>
+        <a class="local" href="../dates/2612.47315_SailDSE.pdf">📥 本地PDF</a>
+      </div>
+      <span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">AI for EDA</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">AI Agent</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">设计空间探索</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">LLM自适应干预</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">Timeloop</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">贝叶斯优化</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">cs.AR</span>
+    </div>
     <!-- AI4EDA-1231:2612.45817 -->
     <div class="abs-card">
       <span class="badge-new">NEW</span>
