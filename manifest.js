@@ -4,10 +4,10 @@
  */
 window.SITE_MANIFEST = {
   stats: {
-    papers: 527,
+    papers: 528,
     batches: 163,
     news: 280,
-    lastUpdate: "2026-12-31"
+    lastUpdate: "2027-01-01"
   },
 
   /* 侧边栏「按日期」视图 */

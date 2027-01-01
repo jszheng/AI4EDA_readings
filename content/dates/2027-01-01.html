@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="../style.css" />
+  <script src="../toggle.js"></script>
+  <style>
+    .abstracts { display: flex; flex-direction: column; gap: 14px; margin-top: 4px; }
+    .abs-card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 18px 20px; position: relative; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,.06), 0 1px 2px rgba(0,0,0,.04); margin-bottom: 14px; transition: box-shadow .25s; }
+    .abs-card:hover { box-shadow: 0 4px 12px rgba(0,0,0,.08); }
+    .abs-card .src { font-size: .75rem; color: #94a3b8; margin-bottom: 5px; display: flex; align-items: center; gap: 6px; }
+    .abs-card .dot { width: 6px; height: 6px; border-radius: 50%; background: #0ea5e9; flex-shrink: 0; }
+    .abs-card h4 { font-size: .92rem; font-weight: 600; margin-bottom: 7px; line-height: 1.45; color: #1e293b; }
+    .abs-card p { font-size: .84rem; color: #334155; line-height: 1.6; margin-bottom: 10px; }
+    .abs-card a { color: #0ea5e9; text-decoration: none; font-size: .8rem; font-weight: 500; }
+    .abs-card a:hover { opacity: .75; }
+    .tag { display: inline-block; background: #f1f5f9; color: #475569; font-size: .7rem; padding: 2px 8px; border-radius: 4px; margin-right: 4px; }
+    </style>
+</head>
+<body>
+<header>
+  <h1>📅 2027-01-01 动态</h1>
+  <p class="subtitle">论文 1 篇 · 论文经 arxiv.org/abs 逐篇核验标题/作者/摘要/分类/提交日期一致，PDF 来自 arxiv.org/pdf 真实下载并校验 %PDF 头与 %%EOF</p>
+</header>
+<section>
+  <div class="abstracts">
+    <!-- PAPER:2612.48893 -->
+    <div class="abs-card">
+      <div class="src"><span class="dot"></span>arXiv · cs.AR · 30 Dec 2026 · Qihang Wu, Atmadip Dey, Nicolas Bohm Agostini, Ankur M Limaye, Fabrizio Ferrandi, Antonino Tumeo, Aman Arora, Vidya A. Chhabria</div>
+      <h4>⚡ EvolveHLS: Evolving HLS Algorithms with LLMs Across Design Families——EvolveHLS：用 LLM 跨设计族演化高层综合算法</h4>
+      <p>高层综合（HLS）编译器的分配、调度与绑定依赖固定人工启发式，超参数调优仅调整暴露参数，启发式代码本身仍「一刀切」，限制了 QoR 上限。EvolveHLS 是首个在仓库尺度演化 HLS 编译器启发式代码的框架：以智能体式流程结合蒙特卡洛树搜索（MCTS），逐阶段演化开源编译器 PandA-Bambu 的启发式代码并调优超参数。为避免每个设计都承担高昂演化成本，它提出跨设计迁移方法：离线一次性构建「设计族」，仅对每个设计族中的一个代表设计演化，再把演化出的算法应用于同族全部设计；未见设计只需运行一次原始编译器即可归类，无需调优、演化或额外 token。在 30 个 PolyBench 基准上，设计专属 EvolveHLS 的平均加权时延-面积代价较原始编译器降低 45.1%（每设计 39.3 小时）；同等 11.4 小时预算下较 OpenTuner 超参数调优降低 10.8%。面向未见设计，设计族专属 EvolveHLS 在每设计 23.3 分钟内把平均代价降低 29.9%，比设计专属演化快 101×、约为 OpenTuner 的 30×；取四个族代表中最优算法时约快 12× 且平均代价更低。属「RTL 生成 / HLS 编译器启发式代码智能体演化与跨设计族迁移」方向。</p>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+        <span class="tag">AI for EDA</span><span class="tag">HLS</span><span class="tag">LLM智能体</span><span class="tag">MCTS</span><span class="tag">编译器启发式演化</span><span class="tag">PandA-Bambu</span><span class="tag">cs.AR</span>
+      </div>
+      <a href="https://arxiv.org/abs/2612.48893" target="_blank">📄 arXiv</a>
+      &nbsp;<a class="local" href="2612.48893_EvolveHLS.pdf">📥 本地PDF</a>
+    </div>
+  </div>
+</section>
+</body>
+</html>

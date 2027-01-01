@@ -7,9 +7,21 @@
 </head>
 <body>
 <section id="cat-rtl">
-  <div class="section-title"><span class="icon">⚡</span> RTL生成（131篇） <span class="line"></span></div>
+  <div class="section-title"><span class="icon">⚡</span> RTL生成（132篇） <span class="line"></span></div>
   <p style="color:var(--muted);font-size:.85rem;margin-bottom:24px;">LLM / AI 辅助 Verilog / RTL 代码生成与调试</p>
   <div class="abstracts">
+    <!-- AI4EDA-0101:2612.48893 -->
+    <div class="abs-card">
+      <span class="badge-new">NEW</span>
+      <div class="abs-title">⚡ EvolveHLS: Evolving HLS Algorithms with LLMs Across Design Families——EvolveHLS：用 LLM 跨设计族演化高层综合算法</div>
+      <div class="abs-meta">arXiv:2612.48893 · cs.AR · 30 Dec 2026 · Qihang Wu, Atmadip Dey, Nicolas Bohm Agostini, Ankur M Limaye, Fabrizio Ferrandi, Antonino Tumeo, Aman Arora, Vidya A. Chhabria</div>
+      <div class="abs-body">高层综合（HLS）编译器的分配、调度与绑定依赖固定人工启发式，超参数调优仅调整暴露参数，启发式代码本身仍「一刀切」，限制了 QoR 上限。EvolveHLS 是首个在仓库尺度演化 HLS 编译器启发式代码的框架：以智能体式流程结合蒙特卡洛树搜索（MCTS），逐阶段演化开源编译器 PandA-Bambu 的启发式代码并调优超参数。为避免每个设计都承担高昂演化成本，它提出跨设计迁移方法：离线一次性构建「设计族」，仅对每个设计族中的一个代表设计演化，再把演化出的算法应用于同族全部设计；未见设计只需运行一次原始编译器即可归类，无需调优、演化或额外 token。在 30 个 PolyBench 基准上，设计专属 EvolveHLS 的平均加权时延-面积代价较原始编译器降低 45.1%（每设计 39.3 小时）；同等 11.4 小时预算下较 OpenTuner 超参数调优降低 10.8%。面向未见设计，设计族专属 EvolveHLS 在每设计 23.3 分钟内把平均代价降低 29.9%，比设计专属演化快 101×、约为 OpenTuner 的 30×；取四个族代表中最优算法时约快 12× 且平均代价更低。属「RTL 生成 / HLS 编译器启发式代码智能体演化与跨设计族迁移」方向。</div>
+      <div class="abs-links">
+        <a href="https://arxiv.org/abs/2612.48893" target="_blank">📄 arXiv</a>
+        <a class="local" href="../dates/2612.48893_EvolveHLS.pdf">📥 本地PDF</a>
+      </div>
+      <span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">AI for EDA</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">HLS</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">LLM智能体</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">MCTS</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">编译器启发式演化</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">PandA-Bambu</span><span style="color:var(--accent);font-size:.75rem;padding:3px 8px;border:1px solid var(--accent);border-radius:8px;">cs.AR</span>
+    </div>
     <!-- AI4EDA-1228:2612.40697 -->
     <div class="abs-card">
       <span class="badge-new">NEW</span>
