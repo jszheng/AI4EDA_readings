@@ -1,7 +1,7 @@
 {
-  "lastUpdate": "2026-12-31",
+  "lastUpdate": "2027-01-01",
   "cutoffDate": "2026-05-08",
-  "totalItems": 239,
+  "totalItems": 240,
   "items": [
     {
       "date": "2026-12-31",
@@ -5269,6 +5269,26 @@
         "PPA优化",
         "41.3%",
         "2026-12-29"
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "company": "广立微",
+      "title": "🧠 广立微披露 AI for EDA 产品矩阵：SemiMind 半导体大模型平台接入 DE-G / INF-AI，SemiAgent 数字员工与 Agentic DFT 智能体平台落地",
+      "link": "https://news.10jqka.com.cn/20261231/c683486864.shtml",
+      "keywords": [
+        "广立微",
+        "301095",
+        "SemiMind",
+        "SemiAgent",
+        "Agentic DFT",
+        "DE-G",
+        "INF-AI",
+        "EDA智能体",
+        "良率诊断",
+        "可测试性设计",
+        "投资者关系活动记录表",
+        "2026-12-31"
       ]
     }
   ]
