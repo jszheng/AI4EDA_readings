@@ -583,3 +583,7 @@
 ## 2026-12-31 · 论文段（scope=paper）执行摘要
 
 > 论文 +4（AgentEDA-Bench 2612.44003、Vibe-Attention 2612.43926、Recursive Self-Improvement for Chip Design 2612.46393、Arch2Sim 2612.45817），全部归入 agent 分类。四篇均经 arxiv.org/abs 实时逐字核验标题/作者/摘要/分类/提交日期一致，PDF 从 export.arxiv.org/pdf 真实下载并校验 %PDF-1.7/%%EOF/startxref 交叉引用流（4.16/4.18/6.37/0.71MB）；新建 12-31 date/latest 页（仅 4 论文卡），papers/index 跳转改指 12-31；agent 66→70；manifest.papers 523→527、dates[12-31].count=4、lastUpdate 2026-12-31（batches/news 维持 163/279）。逐篇增量提交 6b1f3d6 / ab9ea86 / 5f2e875 / 9b41a28 并 push origin/main；Vibe-Attention 补齐 12-30 因 PDF 损坏跳过的缺漏。详细一行索引见精简版 .workbuddy/automations/ai4eda/memory.md。
+
+## 2027-01-01 · 论文段（scope=paper）执行摘要
+
+> 论文 +2（EvolveHLS 2612.48893→rtl、SailDSE 2612.47315→agent），均经 arxiv.org/abs 逐字核验标题/作者/摘要/分类/提交日期一致 + export.arxiv.org/pdf 真实下载校验 %PDF-1.7/%EOF/startxref（1.65/3.73MB）；新建 01-01 date/latest 页各 2 论文卡、papers/index 跳转改指 01-01；rtl 131→132、agent 70→71；manifest.papers 527→529、dates[01-01].count=2、lastUpdate 2027-01-01（batches/news 维持 163/280）。逐篇增量提交 5e6248c / f268df2 + memory index 177a66e 均已 push origin/main；排除 SeamForge(2612.47360 非 EDA)、PhotonBench(光子)、SwizzleFFT(无 AI)。详细一行索引见精简版 `.workbuddy/automations/ai4eda/memory.md`。
