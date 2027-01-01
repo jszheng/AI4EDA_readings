@@ -31,16 +31,17 @@
 <body>
 <header>
   <h1>🌍 行业动态</h1>
-  <p class="subtitle" style="margin-top:4px;font-size:.8rem;">最后更新：2027-01-01 · 页面于 2026-11-08 重新整理（去重 + 移除 180 天前陈旧条目 + 时间倒序） · 行业动态（去重后 223 条）</p>
+  <p class="subtitle" style="margin-top:4px;font-size:.8rem;">最后更新：2027-01-01 · 页面于 2026-11-08 重新整理（去重 + 移除 180 天前陈旧条目 + 时间倒序） · 行业动态（去重后 224 条）</p>
   <div class="stats">
     <div class="stat">    <div class="num">417</div><div class="label">论文收录</div></div>
     <div class="stat"><div class="num">142</div><div class="label">更新批次</div></div>
-    <div class="stat"><div class="num">223</div><div class="label">行业动态（去重后）</div></div>
+    <div class="stat"><div class="num">224</div><div class="label">行业动态（去重后）</div></div>
   </div>
 </header>
 <details class="toc">
-  <summary>📑 目录（点击展开 / 收起，共 103 条）</summary>
+  <summary>📑 目录（点击展开 / 收起，共 104 条）</summary>
   <nav>
+  <a href="#2027-01-01">2027-01-01 — 🛠️ LayoutEditor Release 20270101：流式 AI 控制台 + 面向 Cursor / Claude / Codex 的 6 项 EDA Agent Skills，覆盖版图绘制、DRC 与 DRC Deck 编写</a>
   <a href="#2027-01-01">2026-12-31 — 🧠 广立微披露 AI for EDA 产品矩阵：SemiMind 半导体大模型平台接入 DE-G / INF-AI，SemiAgent 数字员工与 Agentic DFT 智能体平台落地</a>
   <a href="#2026-12-31">2026-12-30 — 🛠️ EDA-Q v4.0.0 发布：超导芯片拓扑驱动原生 Qt 工作台 + PDK Skill / MCP / Verifier 智能体工具链</a>
   <a href="#2026-12-30">2026-12-29 — 🧠 中诚华隆披露 AI4Chip「华隆芯加速智能体」首期内部测算：92→54 人日（-41.3%），MCP/API/CLI 接入主流 EDA 工具</a>
@@ -149,11 +150,11 @@
 <div class="container">
 
 <section id="2027-01-01">
-  <div class="section-title"><span class="icon">🌍</span> 2027-01-01 <span class="badge-new">1条行业动态</span> <span class="line"></span></div>
+  <div class="section-title"><span class="icon">🌍</span> 2027-01-01 <span class="badge-new">2条行业动态</span> <span class="line"></span></div>
   <div class="date-group">
     <div class="date-header" onclick="toggleDate(this)">
-      <h3>2027-01-01 行业动态（1条）</h3>
-      <span class="badge-count">1</span>
+      <h3>2027-01-01 行业动态（2条）</h3>
+      <span class="badge-count">2</span>
       <span class="toggle">▼</span>
     </div>
     <div class="date-body">
@@ -167,6 +168,16 @@
         <span class="tag">广立微</span><span class="tag">SemiMind</span><span class="tag">SemiAgent</span><span class="tag">Agentic DFT</span><span class="tag">EDA智能体</span><span class="tag">良率分析</span><span class="tag">可测试性设计</span><span class="tag">2026-12-31</span>
       </div>
       <a href="https://news.10jqka.com.cn/20261231/c683486864.shtml" target="_blank">📄 原文（已核验 HTTP 200，正文要点逐项比对一致）</a>
+    </div>
+    <!-- NEWS: LayoutEditor 20270101 发布（2027-01-01 · URL HTTP 200 且正文逐项比对一致） -->
+    <div class="abs-card">
+      <div class="src"><span class="dot"></span>LayoutEditor · 2027-01-01 发布说明（开发版 20261222 转为正式版本）· layouteditor.org HTTP 200，正文逐项比对一致</div>
+      <h4>🛠️ LayoutEditor Release 20270101：流式 AI 控制台 + 面向 Cursor / Claude / Codex 的 6 项 EDA Agent Skills，覆盖版图绘制、DRC 与 DRC Deck 编写</h4>
+      <p>1 月 1 日，LayoutEditor 公布 Release 20270101（由开发版 20261222 转正，提供 Windows / macOS / Linux 安装包）。新版在画布下方加入<strong>流式 AI 控制台</strong>：以自然语言提问可逐字输出答案并随时中止，默认挂载当前设计、手册、绘图、新建单元、视图、截图、文本文档、DRC 与脚本等常用工具，按需扩展；OpenAI 模型走 Responses API、Anthropic 走带 prompt caching 的 Messages API，建议模型包括 gpt-6.2-sol、gemini-4-neon、claude-sonnet-5-5、grok-4.7 与 deepseek-flash。「Language models」对话框可将 LayoutEditor 接入 Cursor、Claude Code、Claude Desktop、Codex、Gemini CLI、VS Code 与 LM Studio（不开放网络端口，由外部程序在本地启动编辑器），并附带 <strong>inspect-design、draw-structure、fix-drc、write-drc-deck、write-macro、build-schematic</strong> 六项 Agent Skills；OpenAccess 可按形状记录读取（写回需完整许可），宏在运行前做检查以免失败影响设计。同期 PCB 库扩充至 101 个带默认封装元件，analogLib 补齐 ngspice / LTspice 器件模型与工作点、传输函数、噪声仿真，参数化图形库新增圆弧、方螺旋、光栅、Euler bend 等 11 种形状，.ledrc 与 PVS / Assura 规则转换、GDS/OASIS 文本视图和 C++ 宏能力同步增强。属「EDA 版图工具智能体化版本发布」行业动态，非 arXiv 论文通知 / 学术征稿。</p>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+        <span class="tag">LayoutEditor</span><span class="tag">AI Console</span><span class="tag">Agent Skills</span><span class="tag">Cursor</span><span class="tag">Claude Code</span><span class="tag">DRC</span><span class="tag">OpenAccess</span><span class="tag">GDSII</span><span class="tag">2027-01-01</span>
+      </div>
+      <a href="https://layouteditor.org/release/20270101" target="_blank">📄 原文（已核验 HTTP 200，正文要点逐项比对一致）</a>
     </div>
       </div>
     </div>

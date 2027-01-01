@@ -1,7 +1,7 @@
 {
   "lastUpdate": "2027-01-01",
   "cutoffDate": "2026-05-08",
-  "totalItems": 240,
+  "totalItems": 241,
   "items": [
     {
       "date": "2026-12-31",
@@ -5289,6 +5289,30 @@
         "可测试性设计",
         "投资者关系活动记录表",
         "2026-12-31"
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "company": "LayoutEditor",
+      "title": "🛠️ LayoutEditor Release 20270101：流式 AI 控制台 + 面向 Cursor / Claude / Codex 的 6 项 EDA Agent Skills，覆盖版图绘制、DRC 与 DRC Deck 编写",
+      "link": "https://layouteditor.org/release/20270101",
+      "keywords": [
+        "LayoutEditor",
+        "Release 20270101",
+        "20261222",
+        "AI Console",
+        "Agent Skills",
+        "Cursor",
+        "Claude Code",
+        "Codex",
+        "Gemini CLI",
+        "inspect-design",
+        "fix-drc",
+        "write-drc-deck",
+        "OpenAccess",
+        "GDSII",
+        "OASIS",
+        "2027-01-01"
       ]
     }
   ]
